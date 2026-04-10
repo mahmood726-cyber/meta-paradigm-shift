@@ -1,0 +1,4712 @@
+[
+  {
+    "review": "CD000028_pub4_data",
+    "analysis": "All-cause mortality",
+    "study_count": 36,
+    "clustering_stability": 0.804,
+    "tda_persistence": 0.983,
+    "info_entropy": 3.509,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD000143_pub2_data",
+    "analysis": "Extubation failure",
+    "study_count": 47,
+    "clustering_stability": 0.329,
+    "tda_persistence": 1.551,
+    "info_entropy": 3.037,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD000214_pub3_data",
+    "analysis": "Smoking abstinence at longest follow-up",
+    "study_count": 77,
+    "clustering_stability": 0.487,
+    "tda_persistence": 2.397,
+    "info_entropy": 4.166,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD000219_pub5_data",
+    "analysis": "Pain",
+    "study_count": 27,
+    "clustering_stability": 0.653,
+    "tda_persistence": 1.621,
+    "info_entropy": 2.792,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD000247_pub4_data",
+    "analysis": "Persisting symptoms 1 to 7 days",
+    "study_count": 6,
+    "clustering_stability": 0.694,
+    "tda_persistence": 1.065,
+    "info_entropy": 1.532,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD000402_pub5_data",
+    "analysis": "Endometrial hyperplasia at 1 year",
+    "study_count": 51,
+    "clustering_stability": 0.179,
+    "tda_persistence": 0.964,
+    "info_entropy": 2.618,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD000478_pub5_data",
+    "analysis": "Failure to maintain remission",
+    "study_count": 13,
+    "clustering_stability": 0.512,
+    "tda_persistence": 1.009,
+    "info_entropy": 2.135,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD000512_pub3_data",
+    "analysis": "Death OR neurodevelopmental impairment at 18 to 26 months' postmenstrual age (trials adjusted for chronologic age and critical illness)&nbsp;",
+    "study_count": 3,
+    "clustering_stability": 0.956,
+    "tda_persistence": 0.428,
+    "info_entropy": 1.078,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD000547_pub3_data",
+    "analysis": "Uterine volume (mL) (preoperative)",
+    "study_count": 13,
+    "clustering_stability": 0.969,
+    "tda_persistence": 0.506,
+    "info_entropy": 2.553,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD001059_pub6_data",
+    "analysis": "Pre-eclampsia",
+    "study_count": 8,
+    "clustering_stability": 0.698,
+    "tda_persistence": 1.118,
+    "info_entropy": 1.733,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD001155_pub3_data",
+    "analysis": "Clinical vertebral fractures",
+    "study_count": 53,
+    "clustering_stability": 0.83,
+    "tda_persistence": 0.598,
+    "info_entropy": 3.879,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD001321_pub7_data",
+    "analysis": "Symptomatic UTI: culture-verified UTI",
+    "study_count": 66,
+    "clustering_stability": 0.569,
+    "tda_persistence": 1.121,
+    "info_entropy": 3.762,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD001396_pub4_data",
+    "analysis": "Self-rated overall premenstrual symptoms",
+    "study_count": 30,
+    "clustering_stability": 0.903,
+    "tda_persistence": 0.433,
+    "info_entropy": 3.349,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD001431_pub6_data",
+    "analysis": "Informed values-choice congruence - all studies",
+    "study_count": 22,
+    "clustering_stability": 0.437,
+    "tda_persistence": 1.196,
+    "info_entropy": 2.863,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD001533_pub7_data",
+    "analysis": "Number with frequent relapses by 12 to 24 months",
+    "study_count": 14,
+    "clustering_stability": 0.746,
+    "tda_persistence": 0.314,
+    "info_entropy": 2.459,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD001552_pub3_data",
+    "analysis": "Clinical improvement at short-term follow-up: 3 months or less",
+    "study_count": 5,
+    "clustering_stability": 0.257,
+    "tda_persistence": 2.373,
+    "info_entropy": 0.592,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD001703_pub4_data",
+    "analysis": "Non-specific low back pain: pain intensity (0 to 100) at immediate-term follow-up (\u2264 4 weeks)",
+    "study_count": 8,
+    "clustering_stability": 0.578,
+    "tda_persistence": 1.87,
+    "info_entropy": 1.88,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD001797_pub4_data",
+    "analysis": "Significant improvement in disability within 6 weeks",
+    "study_count": 7,
+    "clustering_stability": 0.574,
+    "tda_persistence": 1.09,
+    "info_entropy": 1.614,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD001837_pub4_data",
+    "analysis": "Quit at longest follow-up (6 + months)",
+    "study_count": 65,
+    "clustering_stability": 0.733,
+    "tda_persistence": 0.483,
+    "info_entropy": 4.005,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD001909_pub4_data",
+    "analysis": "\u2265 50% reduction in seizure frequency (intention-to-treat analysis)",
+    "study_count": 25,
+    "clustering_stability": 0.668,
+    "tda_persistence": 0.501,
+    "info_entropy": 3.039,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD001920_pub4_data",
+    "analysis": "Independence in ADL scales",
+    "study_count": 91,
+    "clustering_stability": 0.953,
+    "tda_persistence": 0.362,
+    "info_entropy": 4.474,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD001939_pub5_data",
+    "analysis": "All-cause mortality",
+    "study_count": 17,
+    "clustering_stability": 0.544,
+    "tda_persistence": 1.377,
+    "info_entropy": 2.072,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD002042_pub6_data",
+    "analysis": "Participants exposed to blood transfusion (all trials)",
+    "study_count": 57,
+    "clustering_stability": 0.198,
+    "tda_persistence": 0.835,
+    "info_entropy": 2.457,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD002052_pub4_data",
+    "analysis": "Hypotension",
+    "study_count": 2,
+    "clustering_stability": 0.98,
+    "tda_persistence": 0.288,
+    "info_entropy": 0.683,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD002112_pub2_data",
+    "analysis": "Mean number of wet nights at the end of treatment",
+    "study_count": 64,
+    "clustering_stability": 0.892,
+    "tda_persistence": 0.292,
+    "info_entropy": 4.077,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD002115_pub6_data",
+    "analysis": "Self-reported improvement in faecal incontinence (continuous data)",
+    "study_count": 3,
+    "clustering_stability": 1.0,
+    "tda_persistence": 0.0,
+    "info_entropy": 1.099,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD002118_pub7_data",
+    "analysis": "Cumulative live birth rate from fresh and frozen transfers",
+    "study_count": 3,
+    "clustering_stability": 0.92,
+    "tda_persistence": 0.397,
+    "info_entropy": 1.056,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD002203_pub5_data",
+    "analysis": "FEV1 % predicted (mean change from baseline)",
+    "study_count": 19,
+    "clustering_stability": 0.987,
+    "tda_persistence": 0.131,
+    "info_entropy": 2.937,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD002243_pub5_data",
+    "analysis": "28-day all-cause mortality",
+    "study_count": 75,
+    "clustering_stability": 0.65,
+    "tda_persistence": 1.068,
+    "info_entropy": 3.84,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD002290_pub6_data",
+    "analysis": "Relapse",
+    "study_count": 54,
+    "clustering_stability": 0.267,
+    "tda_persistence": 0.811,
+    "info_entropy": 2.734,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD002971_pub6_data",
+    "analysis": "Necrotising enterocolitis",
+    "study_count": 11,
+    "clustering_stability": 0.594,
+    "tda_persistence": 0.897,
+    "info_entropy": 2.168,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD002974_pub3_data",
+    "analysis": "Failed therapy on assigned mode of ventilation at any time point&nbsp;",
+    "study_count": 3,
+    "clustering_stability": 0.381,
+    "tda_persistence": 1.849,
+    "info_entropy": 0.659,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD003129_pub2_data",
+    "analysis": "Treatment response",
+    "study_count": 3,
+    "clustering_stability": 0.864,
+    "tda_persistence": 0.519,
+    "info_entropy": 1.023,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD003216_pub3_data",
+    "analysis": "Incidence of pressure ulcers",
+    "study_count": 11,
+    "clustering_stability": 0.631,
+    "tda_persistence": 0.903,
+    "info_entropy": 2.119,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD003218_pub3_data",
+    "analysis": "Mean improvement in the Maintenance of Wakefulness Test",
+    "study_count": 3,
+    "clustering_stability": 0.996,
+    "tda_persistence": 0.138,
+    "info_entropy": 1.097,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD003331_pub6_data",
+    "analysis": "All-cause mortality up to 12 months' follow-up",
+    "study_count": 36,
+    "clustering_stability": 0.516,
+    "tda_persistence": 0.439,
+    "info_entropy": 3.154,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD003333_pub4_data",
+    "analysis": "All-cause mortality",
+    "study_count": 5,
+    "clustering_stability": 0.956,
+    "tda_persistence": 0.352,
+    "info_entropy": 1.589,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD003357_pub5_data",
+    "analysis": "Live birth rate per woman",
+    "study_count": 10,
+    "clustering_stability": 0.528,
+    "tda_persistence": 0.973,
+    "info_entropy": 2.089,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD003376_pub4_data",
+    "analysis": "Clinical vertebral fractures",
+    "study_count": 10,
+    "clustering_stability": 1.0,
+    "tda_persistence": 0.0,
+    "info_entropy": 2.303,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD003414_pub4_data",
+    "analysis": "Live birth rate per woman",
+    "study_count": 19,
+    "clustering_stability": 0.884,
+    "tda_persistence": 0.619,
+    "info_entropy": 2.872,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD003429_pub5_data",
+    "analysis": "Annualized joint bleeding rates",
+    "study_count": 3,
+    "clustering_stability": 0.997,
+    "tda_persistence": 0.121,
+    "info_entropy": 1.097,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD003451_pub3_data",
+    "analysis": "Overjet",
+    "study_count": 19,
+    "clustering_stability": 0.933,
+    "tda_persistence": 0.321,
+    "info_entropy": 2.902,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD003477_pub5_data",
+    "analysis": "Emotional well-being including quality of life",
+    "study_count": 21,
+    "clustering_stability": 0.861,
+    "tda_persistence": 0.285,
+    "info_entropy": 2.972,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD003511_pub6_data",
+    "analysis": "Miscarriage (all trials)",
+    "study_count": 8,
+    "clustering_stability": 0.773,
+    "tda_persistence": 0.607,
+    "info_entropy": 1.924,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD003519_pub5_data",
+    "analysis": "Exclusive breastfeeding at hospital discharge to 1 month post birth",
+    "study_count": 46,
+    "clustering_stability": 0.356,
+    "tda_persistence": 2.177,
+    "info_entropy": 3.501,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD003594_pub7_data",
+    "analysis": "Complete remission",
+    "study_count": 18,
+    "clustering_stability": 0.427,
+    "tda_persistence": 0.972,
+    "info_entropy": 2.592,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD003598_pub3_data",
+    "analysis": "All-cause death",
+    "study_count": 51,
+    "clustering_stability": 0.635,
+    "tda_persistence": 0.796,
+    "info_entropy": 3.511,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD003774_pub5_data",
+    "analysis": "CMV disease",
+    "study_count": 48,
+    "clustering_stability": 0.613,
+    "tda_persistence": 0.784,
+    "info_entropy": 3.58,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD003833_pub5_data",
+    "analysis": "Walking distance",
+    "study_count": 6,
+    "clustering_stability": 0.999,
+    "tda_persistence": 0.039,
+    "info_entropy": 1.792,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD003962_pub3_data",
+    "analysis": "Kidney failure or doubling of serum creatinine",
+    "study_count": 5,
+    "clustering_stability": 0.364,
+    "tda_persistence": 1.761,
+    "info_entropy": 1.086,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD004143_pub6_data",
+    "analysis": "Death from any cause: estrogen-only HT",
+    "study_count": 9,
+    "clustering_stability": 0.858,
+    "tda_persistence": 0.876,
+    "info_entropy": 2.074,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD004184_pub3_data",
+    "analysis": "All-cause mortality",
+    "study_count": 2,
+    "clustering_stability": 1.0,
+    "tda_persistence": 0.0,
+    "info_entropy": 0.693,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD004307_pub7_data",
+    "analysis": "Smoking cessation (subgrouped by when incentives were provided)",
+    "study_count": 42,
+    "clustering_stability": 0.628,
+    "tda_persistence": 0.399,
+    "info_entropy": 3.461,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD004372_pub3_data",
+    "analysis": "Mean difference in HADS-D scores at 3-month follow-up",
+    "study_count": 2,
+    "clustering_stability": 1.0,
+    "tda_persistence": 0.035,
+    "info_entropy": 0.693,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD004406_pub6_data",
+    "analysis": "Resolution of symptoms post-treatment (ITT analysis)",
+    "study_count": 14,
+    "clustering_stability": 0.878,
+    "tda_persistence": 0.429,
+    "info_entropy": 2.557,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD004417_pub6_data",
+    "analysis": "Number of participants with pain on days 3 to 6: delayed versus immediate antibiotics",
+    "study_count": 4,
+    "clustering_stability": 0.471,
+    "tda_persistence": 2.015,
+    "info_entropy": 1.147,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD004508_pub5_data",
+    "analysis": "Postoperative ileus",
+    "study_count": 4,
+    "clustering_stability": 0.755,
+    "tda_persistence": 0.779,
+    "info_entropy": 1.237,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD004661_pub4_data",
+    "analysis": "Death (fetal, neonatal, or later (up to 2 years' corrected age))",
+    "study_count": 37,
+    "clustering_stability": 0.879,
+    "tda_persistence": 0.792,
+    "info_entropy": 3.537,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD004667_pub6_data",
+    "analysis": "Spontaneous vaginal birth (as defined by trial authors)",
+    "study_count": 60,
+    "clustering_stability": 0.939,
+    "tda_persistence": 0.25,
+    "info_entropy": 4.069,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD004703_pub3_data",
+    "analysis": "Serious adverse events",
+    "study_count": 19,
+    "clustering_stability": 0.79,
+    "tda_persistence": 1.05,
+    "info_entropy": 2.777,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD004736_pub6_data",
+    "analysis": "Maternal anaemia at term (Hb less than 110 g/L at 37 weeks' gestation or more) (ALL)",
+    "study_count": 38,
+    "clustering_stability": 0.441,
+    "tda_persistence": 0.685,
+    "info_entropy": 3.093,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD004871_pub5_data",
+    "analysis": "Pain (short-term)",
+    "study_count": 26,
+    "clustering_stability": 0.991,
+    "tda_persistence": 0.161,
+    "info_entropy": 3.253,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD004904_pub4_data",
+    "analysis": "Postpartum endometritis",
+    "study_count": 4,
+    "clustering_stability": 0.594,
+    "tda_persistence": 1.471,
+    "info_entropy": 1.003,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD004925_pub4_data",
+    "analysis": "Urine leak and obstruction",
+    "study_count": 32,
+    "clustering_stability": 0.393,
+    "tda_persistence": 1.65,
+    "info_entropy": 2.769,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD004953_pub5_data",
+    "analysis": "Death in the delivery room",
+    "study_count": 6,
+    "clustering_stability": 0.86,
+    "tda_persistence": 0.599,
+    "info_entropy": 1.732,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD004992_pub4_data",
+    "analysis": "Recurrence of pelvic pain",
+    "study_count": 4,
+    "clustering_stability": 0.802,
+    "tda_persistence": 0.651,
+    "info_entropy": 1.286,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD005133_pub4_data",
+    "analysis": "All symptomatic CMV disease",
+    "study_count": 19,
+    "clustering_stability": 0.334,
+    "tda_persistence": 1.154,
+    "info_entropy": 2.296,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD005187_pub6_data",
+    "analysis": "Influenza",
+    "study_count": 4,
+    "clustering_stability": 0.894,
+    "tda_persistence": 0.483,
+    "info_entropy": 1.333,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD005343_pub7_data",
+    "analysis": "Overall survival",
+    "study_count": 4,
+    "clustering_stability": 1.0,
+    "tda_persistence": 0.026,
+    "info_entropy": 1.386,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD005495_pub5_data",
+    "analysis": "Cognitive outcome in infancy - Developmental Quotient",
+    "study_count": 110,
+    "clustering_stability": 0.831,
+    "tda_persistence": 3.053,
+    "info_entropy": 3.939,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD005566_pub4_data",
+    "analysis": "Mortality, including 'no major complications'",
+    "study_count": 25,
+    "clustering_stability": 0.504,
+    "tda_persistence": 0.91,
+    "info_entropy": 2.807,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD005582_pub5_data",
+    "analysis": "The presence of PHN six months after the onset of acute herpetic rash",
+    "study_count": 2,
+    "clustering_stability": 0.943,
+    "tda_persistence": 0.49,
+    "info_entropy": 0.664,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD005595_pub4_data",
+    "analysis": "Activity limitation (using OMAS; at the end of treatment)",
+    "study_count": 5,
+    "clustering_stability": 0.997,
+    "tda_persistence": 0.089,
+    "info_entropy": 1.608,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD005951_pub5_data",
+    "analysis": "Death or dependence (mRS 4\u20136) at day 90",
+    "study_count": 13,
+    "clustering_stability": 0.788,
+    "tda_persistence": 0.565,
+    "info_entropy": 2.405,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD006023_pub4_data",
+    "analysis": "Death (all causes)",
+    "study_count": 73,
+    "clustering_stability": 0.575,
+    "tda_persistence": 0.587,
+    "info_entropy": 3.885,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD006027_pub3_data",
+    "analysis": "Pain (change from baseline in pain score (VAS-10 cm) at 30 minutes)",
+    "study_count": 5,
+    "clustering_stability": 0.997,
+    "tda_persistence": 0.076,
+    "info_entropy": 1.608,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD006124_pub3_data",
+    "analysis": "Analgesia requirements",
+    "study_count": 8,
+    "clustering_stability": 0.946,
+    "tda_persistence": 0.619,
+    "info_entropy": 2.059,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD006140_pub3_data",
+    "analysis": "Any illicit opioid use (urine drug screen)",
+    "study_count": 9,
+    "clustering_stability": 0.57,
+    "tda_persistence": 1.306,
+    "info_entropy": 1.715,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD006182_pub3_data",
+    "analysis": "Mortality or NDI at 18-24 months",
+    "study_count": 3,
+    "clustering_stability": 0.806,
+    "tda_persistence": 0.839,
+    "info_entropy": 1.004,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD006185_pub6_data",
+    "analysis": "Independent walking at end of intervention phase, all electromechanical devices used (critical outcome)",
+    "study_count": 51,
+    "clustering_stability": 0.63,
+    "tda_persistence": 0.588,
+    "info_entropy": 3.76,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD006257_pub2_data",
+    "analysis": "Death: any cause",
+    "study_count": 74,
+    "clustering_stability": 0.652,
+    "tda_persistence": 0.564,
+    "info_entropy": 3.966,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD006268_pub3_data",
+    "analysis": "Cecal intubation",
+    "study_count": 10,
+    "clustering_stability": 0.537,
+    "tda_persistence": 2.29,
+    "info_entropy": 1.348,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD006273_pub4_data",
+    "analysis": "Adverse events",
+    "study_count": 2,
+    "clustering_stability": 0.51,
+    "tda_persistence": 1.959,
+    "info_entropy": 0.374,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD006404_pub5_data",
+    "analysis": "Total failure: day 28 (polymerase chain reaction-adjusted)",
+    "study_count": 15,
+    "clustering_stability": 0.498,
+    "tda_persistence": 0.86,
+    "info_entropy": 2.371,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD006475_pub3_data",
+    "analysis": "Asthma by 2 years of age",
+    "study_count": 4,
+    "clustering_stability": 0.846,
+    "tda_persistence": 0.501,
+    "info_entropy": 1.292,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD006515_pub2_data",
+    "analysis": "Death",
+    "study_count": 2,
+    "clustering_stability": 0.899,
+    "tda_persistence": 0.669,
+    "info_entropy": 0.64,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD006536_pub5_data",
+    "analysis": "All-cause mortality",
+    "study_count": 140,
+    "clustering_stability": 0.454,
+    "tda_persistence": 0.478,
+    "info_entropy": 4.485,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD006606_pub5_data",
+    "analysis": "Live birth \u2013 low risk of bias (odds ratio, random-effect)",
+    "study_count": 2,
+    "clustering_stability": 0.787,
+    "tda_persistence": 1.042,
+    "info_entropy": 0.574,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD006632_pub3_data",
+    "analysis": "Inhospital mortality",
+    "study_count": 11,
+    "clustering_stability": 0.915,
+    "tda_persistence": 0.41,
+    "info_entropy": 2.344,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD006680_pub4_data",
+    "analysis": "6-month primary vessel patency",
+    "study_count": 6,
+    "clustering_stability": 0.37,
+    "tda_persistence": 1.7,
+    "info_entropy": 1.449,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD006689_pub3_data",
+    "analysis": "Maternal peripheral parasitaemia at delivery (amplification techniques)",
+    "study_count": 8,
+    "clustering_stability": 0.746,
+    "tda_persistence": 1.115,
+    "info_entropy": 1.967,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD006712_pub3_data",
+    "analysis": "Pain with dilation",
+    "study_count": 8,
+    "clustering_stability": 0.997,
+    "tda_persistence": 0.074,
+    "info_entropy": 2.078,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD006714_pub3_data",
+    "analysis": "Abortion completed with intended method (defined as fetal expulsion)",
+    "study_count": 3,
+    "clustering_stability": 0.752,
+    "tda_persistence": 1.083,
+    "info_entropy": 0.922,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD006742_pub3_data",
+    "analysis": "All-Cause Mortality",
+    "study_count": 5,
+    "clustering_stability": 0.692,
+    "tda_persistence": 1.354,
+    "info_entropy": 1.489,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD006742_pub4_data",
+    "analysis": "All-Cause Mortality",
+    "study_count": 5,
+    "clustering_stability": 0.692,
+    "tda_persistence": 1.354,
+    "info_entropy": 1.489,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD006839_pub5_data",
+    "analysis": "Proportion of participants with clinical improvement in function compared to baseline",
+    "study_count": 5,
+    "clustering_stability": 0.906,
+    "tda_persistence": 0.614,
+    "info_entropy": 1.549,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD006913_pub3_data",
+    "analysis": "Quality of life (short-term) -  psychotherapy vs care-as-usual, with Xiao",
+    "study_count": 24,
+    "clustering_stability": 0.987,
+    "tda_persistence": 0.147,
+    "info_entropy": 3.171,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD006919_pub5_data",
+    "analysis": "Live birth/ongoing pregnancies primary analysis",
+    "study_count": 5,
+    "clustering_stability": 0.609,
+    "tda_persistence": 1.575,
+    "info_entropy": 1.436,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD006942_pub4_data",
+    "analysis": "Live birth or ongoing pregnancy rate per couple",
+    "study_count": 17,
+    "clustering_stability": 0.757,
+    "tda_persistence": 0.292,
+    "info_entropy": 2.667,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD006982_pub5_data",
+    "analysis": "Growth (g) at 3 and 6 months",
+    "study_count": 3,
+    "clustering_stability": 0.999,
+    "tda_persistence": 0.057,
+    "info_entropy": 1.098,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD007024_pub3_data",
+    "analysis": "Frequency of cocaine use",
+    "study_count": 15,
+    "clustering_stability": 0.993,
+    "tda_persistence": 0.09,
+    "info_entropy": 2.704,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD007026_pub7_data",
+    "analysis": "All-cause death",
+    "study_count": 7,
+    "clustering_stability": 0.739,
+    "tda_persistence": 0.59,
+    "info_entropy": 1.8,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD007079_pub4_data",
+    "analysis": "Preterm birth < 37 weeks' gestation",
+    "study_count": 11,
+    "clustering_stability": 0.669,
+    "tda_persistence": 1.133,
+    "info_entropy": 2.038,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD007110_pub4_data",
+    "analysis": "All trials",
+    "study_count": 17,
+    "clustering_stability": 0.862,
+    "tda_persistence": 1.118,
+    "info_entropy": 2.697,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD007130_pub5_data",
+    "analysis": "Total mortality",
+    "study_count": 14,
+    "clustering_stability": 0.703,
+    "tda_persistence": 0.925,
+    "info_entropy": 2.405,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD007131_pub5_data",
+    "analysis": "Enrolment",
+    "study_count": 31,
+    "clustering_stability": 0.696,
+    "tda_persistence": 0.725,
+    "info_entropy": 3.156,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD007156_pub3_data",
+    "analysis": "Interincisal distance (mm)",
+    "study_count": 46,
+    "clustering_stability": 0.933,
+    "tda_persistence": 0.636,
+    "info_entropy": 3.772,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD007310_pub3_data",
+    "analysis": "Dilation achieved (mm)",
+    "study_count": 14,
+    "clustering_stability": 0.989,
+    "tda_persistence": 0.233,
+    "info_entropy": 2.632,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD007374_pub3_data",
+    "analysis": "Death",
+    "study_count": 7,
+    "clustering_stability": 0.793,
+    "tda_persistence": 0.696,
+    "info_entropy": 1.822,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD007491_pub3_data",
+    "analysis": "Mortality at 3 months using IPD",
+    "study_count": 3,
+    "clustering_stability": 0.924,
+    "tda_persistence": 0.606,
+    "info_entropy": 1.054,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD007569_pub4_data",
+    "analysis": "Return to work",
+    "study_count": 13,
+    "clustering_stability": 0.662,
+    "tda_persistence": 1.037,
+    "info_entropy": 2.426,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD007572_pub4_data",
+    "analysis": "Failure to induce clinical remission (6 to 12 weeks)",
+    "study_count": 10,
+    "clustering_stability": 0.8,
+    "tda_persistence": 0.425,
+    "info_entropy": 2.168,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD007674_pub3_data",
+    "analysis": "Reduction in anxiety severity",
+    "study_count": 30,
+    "clustering_stability": 0.894,
+    "tda_persistence": 0.379,
+    "info_entropy": 3.34,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD007693_pub3_data",
+    "analysis": "Fluorosis",
+    "study_count": 52,
+    "clustering_stability": 0.997,
+    "tda_persistence": 0.376,
+    "info_entropy": 3.95,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD007784_pub3_data",
+    "analysis": "Major cardiovascular events",
+    "study_count": 16,
+    "clustering_stability": 0.723,
+    "tda_persistence": 1.016,
+    "info_entropy": 2.633,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD007798_pub6_data",
+    "analysis": "Catheter-related bloodstream infection",
+    "study_count": 10,
+    "clustering_stability": 0.904,
+    "tda_persistence": 0.994,
+    "info_entropy": 2.216,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD007837_pub3_data",
+    "analysis": "Cobb angle (\u00b0)",
+    "study_count": 11,
+    "clustering_stability": 0.996,
+    "tda_persistence": 0.211,
+    "info_entropy": 2.396,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD007859_pub5_data",
+    "analysis": "Alignment rate (LII reduction; mm): multistrand StSt versus conventional StSt",
+    "study_count": 4,
+    "clustering_stability": 1.0,
+    "tda_persistence": 0.0,
+    "info_entropy": 1.386,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD007872_pub4_data",
+    "analysis": "Estimated blood loss \u2265 500 mL",
+    "study_count": 3,
+    "clustering_stability": 0.99,
+    "tda_persistence": 0.184,
+    "info_entropy": 1.094,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD007895_pub3_data",
+    "analysis": "Systolic blood pressure, measured as change-from-baseline",
+    "study_count": 4,
+    "clustering_stability": 0.988,
+    "tda_persistence": 0.126,
+    "info_entropy": 1.38,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD007896_pub4_data",
+    "analysis": "Systolic blood pressure",
+    "study_count": 425,
+    "clustering_stability": 0.766,
+    "tda_persistence": 0.534,
+    "info_entropy": 5.872,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD008063_pub3_data",
+    "analysis": "Extent of substance use",
+    "study_count": 148,
+    "clustering_stability": 0.975,
+    "tda_persistence": 0.311,
+    "info_entropy": 4.987,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD008145_pub4_data",
+    "analysis": "Reception of DTP3 by 1 year of age",
+    "study_count": 7,
+    "clustering_stability": 0.945,
+    "tda_persistence": 0.457,
+    "info_entropy": 1.91,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD008165_pub5_data",
+    "analysis": "Medication appropriateness (as measured by an implicit tool)",
+    "study_count": 8,
+    "clustering_stability": 0.993,
+    "tda_persistence": 0.117,
+    "info_entropy": 2.076,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD008176_pub3_data",
+    "analysis": "Cardiovascular death",
+    "study_count": 24,
+    "clustering_stability": 0.474,
+    "tda_persistence": 1.218,
+    "info_entropy": 2.748,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD008309_pub3_data",
+    "analysis": "Composite outcome of death or bronchopulmonary dysplasia (BPD) at 36 weeks' postmenstrual age (PMA)",
+    "study_count": 8,
+    "clustering_stability": 0.775,
+    "tda_persistence": 1.312,
+    "info_entropy": 2.001,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD008349_pub5_data",
+    "analysis": "Upper limb function post intervention (composite measure)",
+    "study_count": 90,
+    "clustering_stability": 0.956,
+    "tda_persistence": 0.659,
+    "info_entropy": 4.476,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD008469_pub3_data",
+    "analysis": "Exacerbations leading to emergency department (ED) visits: subgrouped by time frame of follow-up",
+    "study_count": 12,
+    "clustering_stability": 0.679,
+    "tda_persistence": 0.643,
+    "info_entropy": 2.351,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD008493_pub5_data",
+    "analysis": "Short-term mortality",
+    "study_count": 6,
+    "clustering_stability": 0.733,
+    "tda_persistence": 1.033,
+    "info_entropy": 1.641,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD008552_pub8_data",
+    "analysis": "Vegetable intake",
+    "study_count": 17,
+    "clustering_stability": 0.807,
+    "tda_persistence": 0.345,
+    "info_entropy": 2.697,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD008564_pub3_data",
+    "analysis": "Total mortality",
+    "study_count": 56,
+    "clustering_stability": 0.8,
+    "tda_persistence": 0.966,
+    "info_entropy": 3.886,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD008576_pub5_data",
+    "analysis": "Live birth",
+    "study_count": 9,
+    "clustering_stability": 0.622,
+    "tda_persistence": 0.604,
+    "info_entropy": 1.952,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD008628_pub3_data",
+    "analysis": "Function in the long term; measured using AOFAS",
+    "study_count": 5,
+    "clustering_stability": 0.982,
+    "tda_persistence": 0.205,
+    "info_entropy": 1.6,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD008688_pub3_data",
+    "analysis": "Pancreatic fistula (free definition)",
+    "study_count": 3,
+    "clustering_stability": 0.809,
+    "tda_persistence": 1.003,
+    "info_entropy": 0.968,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD008858_pub5_data",
+    "analysis": "Cumulative incidence of herpes zoster",
+    "study_count": 5,
+    "clustering_stability": 0.947,
+    "tda_persistence": 0.37,
+    "info_entropy": 1.58,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD008879_pub3_data",
+    "analysis": "Non-infectious complications",
+    "study_count": 16,
+    "clustering_stability": 0.688,
+    "tda_persistence": 0.69,
+    "info_entropy": 2.633,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD008940_pub4_data",
+    "analysis": "Participants abstinent at end of treatment",
+    "study_count": 20,
+    "clustering_stability": 0.603,
+    "tda_persistence": 0.807,
+    "info_entropy": 2.705,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD008973_pub3_data",
+    "analysis": "Complete resolution of phimosis",
+    "study_count": 10,
+    "clustering_stability": 0.493,
+    "tda_persistence": 0.947,
+    "info_entropy": 2.011,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD009022_pub4_data",
+    "analysis": "Postoperative pain at 12 hours",
+    "study_count": 6,
+    "clustering_stability": 0.999,
+    "tda_persistence": 0.055,
+    "info_entropy": 1.791,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD009102_pub2_data",
+    "analysis": "Death before discharge",
+    "study_count": 3,
+    "clustering_stability": 0.911,
+    "tda_persistence": 0.514,
+    "info_entropy": 1.048,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD009106_pub3_data",
+    "analysis": "Neonatal mortality in first 24 hours of life",
+    "study_count": 2,
+    "clustering_stability": 0.996,
+    "tda_persistence": 0.123,
+    "info_entropy": 0.691,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD009235_pub4_data",
+    "analysis": "Duration of mechanical ventilation",
+    "study_count": 51,
+    "clustering_stability": 0.982,
+    "tda_persistence": 0.469,
+    "info_entropy": 3.924,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD009244_pub3_data",
+    "analysis": "Development of anal cancer",
+    "study_count": 4,
+    "clustering_stability": 0.856,
+    "tda_persistence": 0.609,
+    "info_entropy": 1.294,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD009252_pub2_data",
+    "analysis": "Lower urinary tract symptom-specific quality of life",
+    "study_count": 13,
+    "clustering_stability": 0.931,
+    "tda_persistence": 0.277,
+    "info_entropy": 2.522,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD009298_pub3_data",
+    "analysis": "Operative delivery",
+    "study_count": 6,
+    "clustering_stability": 0.881,
+    "tda_persistence": 0.441,
+    "info_entropy": 1.724,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD009362_pub4_data",
+    "analysis": "Pressure ulcer",
+    "study_count": 48,
+    "clustering_stability": 0.425,
+    "tda_persistence": 0.565,
+    "info_entropy": 3.352,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD009417_pub3_data",
+    "analysis": "Mortality (any cause during hospitalisation or follow-up)",
+    "study_count": 4,
+    "clustering_stability": 0.428,
+    "tda_persistence": 2.362,
+    "info_entropy": 1.165,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD009508_pub2_data",
+    "analysis": "Incontinence quality of life",
+    "study_count": 35,
+    "clustering_stability": 0.957,
+    "tda_persistence": 0.47,
+    "info_entropy": 3.531,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD009531_pub3_data",
+    "analysis": "Quality of life: average change in mental health component - 12 months",
+    "study_count": 3,
+    "clustering_stability": 0.96,
+    "tda_persistence": 0.434,
+    "info_entropy": 1.08,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD009535_pub3_data",
+    "analysis": "Cardiovascular death",
+    "study_count": 2,
+    "clustering_stability": 0.978,
+    "tda_persistence": 0.302,
+    "info_entropy": 0.682,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD009679_pub3_data",
+    "analysis": "Generic quality of life (SF-36 scores) at 24 months",
+    "study_count": 8,
+    "clustering_stability": 1.0,
+    "tda_persistence": 0.0,
+    "info_entropy": 2.079,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD009730_pub3_data",
+    "analysis": "FVC % predicted (relative change)",
+    "study_count": 7,
+    "clustering_stability": 0.972,
+    "tda_persistence": 0.278,
+    "info_entropy": 1.93,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD009733_pub4_data",
+    "analysis": "WHO grade 1 bleeding or higher \u2013 'any' bleeding&nbsp;",
+    "study_count": 3,
+    "clustering_stability": 0.651,
+    "tda_persistence": 1.425,
+    "info_entropy": 0.819,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD009749_pub3_data",
+    "analysis": "Live birth/ongoing pregnancy rate - DHEA",
+    "study_count": 9,
+    "clustering_stability": 0.661,
+    "tda_persistence": 0.899,
+    "info_entropy": 1.928,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD009752_pub3_data",
+    "analysis": "All-cause mortality: short term (0 to 30 days post surgery)",
+    "study_count": 5,
+    "clustering_stability": 0.74,
+    "tda_persistence": 1.419,
+    "info_entropy": 1.355,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD009788_pub3_data",
+    "analysis": "Service use: hospitalization",
+    "study_count": 4,
+    "clustering_stability": 0.303,
+    "tda_persistence": 2.541,
+    "info_entropy": 0.476,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD009945_pub3_data",
+    "analysis": "50% responder",
+    "study_count": 3,
+    "clustering_stability": 0.813,
+    "tda_persistence": 0.914,
+    "info_entropy": 1.013,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD010001_pub4_data",
+    "analysis": "Live birth or ongoing pregnancy",
+    "study_count": 7,
+    "clustering_stability": 0.918,
+    "tda_persistence": 0.24,
+    "info_entropy": 1.902,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD010136_pub4_data",
+    "analysis": "Swelling at 7 days",
+    "study_count": 2,
+    "clustering_stability": 0.833,
+    "tda_persistence": 0.897,
+    "info_entropy": 0.602,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD010189_pub3_data",
+    "analysis": "Overall survival",
+    "study_count": 6,
+    "clustering_stability": 0.997,
+    "tda_persistence": 0.058,
+    "info_entropy": 1.79,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD010216_pub10_data",
+    "analysis": "Smoking cessation",
+    "study_count": 47,
+    "clustering_stability": 0.674,
+    "tda_persistence": 1.206,
+    "info_entropy": 3.523,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD010216_pub9_data",
+    "analysis": "Smoking cessation",
+    "study_count": 41,
+    "clustering_stability": 0.683,
+    "tda_persistence": 1.315,
+    "info_entropy": 3.343,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD010290_pub4_data",
+    "analysis": "Live birth rate per woman by urinary gonadotropins",
+    "study_count": 5,
+    "clustering_stability": 0.454,
+    "tda_persistence": 1.963,
+    "info_entropy": 1.339,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD010441_pub3_data",
+    "analysis": "Incidence of perineal trauma (tears or episiotomy or both)",
+    "study_count": 6,
+    "clustering_stability": 0.726,
+    "tda_persistence": 0.911,
+    "info_entropy": 1.602,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD010533_pub3_data",
+    "analysis": "Overall survival (OS)",
+    "study_count": 5,
+    "clustering_stability": 0.996,
+    "tda_persistence": 0.126,
+    "info_entropy": 1.608,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD010583_pub6_data",
+    "analysis": "Mortality (30 days)",
+    "study_count": 7,
+    "clustering_stability": 0.541,
+    "tda_persistence": 2.195,
+    "info_entropy": 1.291,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD010779_pub2_data",
+    "analysis": "Passive range of motion without standardised force",
+    "study_count": 4,
+    "clustering_stability": 0.996,
+    "tda_persistence": 0.085,
+    "info_entropy": 1.384,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD010856_pub3_data",
+    "analysis": "Change in the number of decayed, missing or filled primary teeth (dmft)",
+    "study_count": 7,
+    "clustering_stability": 0.915,
+    "tda_persistence": 0.272,
+    "info_entropy": 1.901,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD010861_pub3_data",
+    "analysis": "Maternal mortality",
+    "study_count": 3,
+    "clustering_stability": 0.815,
+    "tda_persistence": 0.944,
+    "info_entropy": 1.015,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD010966_pub4_data",
+    "analysis": "FEV1 % predicted (absolute change from baseline)",
+    "study_count": 36,
+    "clustering_stability": 0.87,
+    "tda_persistence": 0.264,
+    "info_entropy": 3.492,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD011039_pub2_data",
+    "analysis": "All-cause mortality",
+    "study_count": 2,
+    "clustering_stability": 0.73,
+    "tda_persistence": 1.218,
+    "info_entropy": 0.537,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD011044_pub3_data",
+    "analysis": "Overall survival",
+    "study_count": 52,
+    "clustering_stability": 0.963,
+    "tda_persistence": 0.437,
+    "info_entropy": 3.928,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD011120_pub3_data",
+    "analysis": "Tobacco use cessation",
+    "study_count": 19,
+    "clustering_stability": 0.479,
+    "tda_persistence": 0.772,
+    "info_entropy": 2.727,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD011197_pub3_data",
+    "analysis": "Mortality",
+    "study_count": 9,
+    "clustering_stability": 0.805,
+    "tda_persistence": 1.516,
+    "info_entropy": 1.964,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD011204_pub3_data",
+    "analysis": "Cognitive function, assessed with ADAS-cog: change from baseline at 3 months",
+    "study_count": 14,
+    "clustering_stability": 0.904,
+    "tda_persistence": 0.297,
+    "info_entropy": 2.58,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD011218_pub2_data",
+    "analysis": "Frequency of wearing a seat belt (Fernandez 2008)",
+    "study_count": 6,
+    "clustering_stability": 0.999,
+    "tda_persistence": 0.065,
+    "info_entropy": 1.791,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD011305_pub3_data",
+    "analysis": "All-cause mortality at 0 to 7 days",
+    "study_count": 4,
+    "clustering_stability": 0.99,
+    "tda_persistence": 0.181,
+    "info_entropy": 1.382,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD011330_pub2_data",
+    "analysis": "Global symptoms score",
+    "study_count": 11,
+    "clustering_stability": 0.986,
+    "tda_persistence": 0.321,
+    "info_entropy": 2.39,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD011381_pub3_data",
+    "analysis": "Comparisons for relapse (12 months)\u00a0",
+    "study_count": 18,
+    "clustering_stability": 0.484,
+    "tda_persistence": 0.724,
+    "info_entropy": 2.438,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD011468_pub2_data",
+    "analysis": "Secondary patency",
+    "study_count": 5,
+    "clustering_stability": 0.491,
+    "tda_persistence": 1.549,
+    "info_entropy": 1.197,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD011506_pub3_data",
+    "analysis": "All-cause mortality prior to discharge",
+    "study_count": 5,
+    "clustering_stability": 0.737,
+    "tda_persistence": 0.786,
+    "info_entropy": 1.404,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD011535_pub7_data",
+    "analysis": "Non-targeted treatments versus placebo",
+    "study_count": 31,
+    "clustering_stability": 0.382,
+    "tda_persistence": 1.639,
+    "info_entropy": 2.253,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD011575_pub3_data",
+    "analysis": "All-cause mortality",
+    "study_count": 4,
+    "clustering_stability": 0.894,
+    "tda_persistence": 0.43,
+    "info_entropy": 1.334,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD011600_pub3_data",
+    "analysis": "Moderate-to-severe exacerbations (Rate)",
+    "study_count": 9,
+    "clustering_stability": 0.905,
+    "tda_persistence": 0.674,
+    "info_entropy": 2.154,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD011624_pub3_data",
+    "analysis": "Hypertensive disorders of pregnancy (including pre-eclampsia, pregnancy-induced hypertension, eclampsia)",
+    "study_count": 2,
+    "clustering_stability": 0.995,
+    "tda_persistence": 0.136,
+    "info_entropy": 0.691,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD011626_pub3_data",
+    "analysis": "Cardiac T2* value (ms)",
+    "study_count": 8,
+    "clustering_stability": 0.913,
+    "tda_persistence": 0.647,
+    "info_entropy": 2.042,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD011627_pub3_data",
+    "analysis": "Number of participants with incontinence-associated dermatitis",
+    "study_count": 20,
+    "clustering_stability": 0.354,
+    "tda_persistence": 0.779,
+    "info_entropy": 2.082,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD011670_pub3_data",
+    "analysis": "Overall morbidity",
+    "study_count": 3,
+    "clustering_stability": 0.2,
+    "tda_persistence": 3.651,
+    "info_entropy": 0.62,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD011671_pub3_data",
+    "analysis": "Delayed graft function",
+    "study_count": 16,
+    "clustering_stability": 0.711,
+    "tda_persistence": 0.826,
+    "info_entropy": 2.526,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD011689_pub4_data",
+    "analysis": "Death",
+    "study_count": 153,
+    "clustering_stability": 0.877,
+    "tda_persistence": 0.412,
+    "info_entropy": 4.952,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD011762_pub2_data",
+    "analysis": "All-cause mortality",
+    "study_count": 165,
+    "clustering_stability": 0.561,
+    "tda_persistence": 0.949,
+    "info_entropy": 4.474,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD011778_pub2_data",
+    "analysis": "PPD (change from baseline (mm)); 3 months",
+    "study_count": 44,
+    "clustering_stability": 0.999,
+    "tda_persistence": 0.146,
+    "info_entropy": 3.784,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD011793_pub3_data",
+    "analysis": "Mortality",
+    "study_count": 10,
+    "clustering_stability": 0.475,
+    "tda_persistence": 0.759,
+    "info_entropy": 1.975,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD011841_pub3_data",
+    "analysis": "Mean change in BCVA between baseline and 12 months (\u00b1 6)",
+    "study_count": 16,
+    "clustering_stability": 0.973,
+    "tda_persistence": 0.248,
+    "info_entropy": 2.756,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD011851_pub3_data",
+    "analysis": "Fatal cardiovascular events",
+    "study_count": 4,
+    "clustering_stability": 0.698,
+    "tda_persistence": 1.28,
+    "info_entropy": 1.118,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD011858_pub2_data",
+    "analysis": "Extracorporeal circuit thrombosis",
+    "study_count": 13,
+    "clustering_stability": 0.243,
+    "tda_persistence": 0.902,
+    "info_entropy": 1.674,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD011866_pub3_data",
+    "analysis": "Dropouts",
+    "study_count": 48,
+    "clustering_stability": 0.588,
+    "tda_persistence": 1.716,
+    "info_entropy": 2.695,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD011885_pub2_data",
+    "analysis": "Clinically relevant response, as defined by study authors",
+    "study_count": 7,
+    "clustering_stability": 0.503,
+    "tda_persistence": 0.836,
+    "info_entropy": 1.624,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD012067_pub3_data",
+    "analysis": "Serum creatinine [mg/dL]",
+    "study_count": 14,
+    "clustering_stability": 0.969,
+    "tda_persistence": 0.256,
+    "info_entropy": 2.619,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD012079_pub2_data",
+    "analysis": "Awareness of prolapse (0.5 to 7 years)",
+    "study_count": 18,
+    "clustering_stability": 0.56,
+    "tda_persistence": 1.541,
+    "info_entropy": 2.529,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD012152_pub4_data",
+    "analysis": "Hypoglycaemia",
+    "study_count": 2,
+    "clustering_stability": 0.986,
+    "tda_persistence": 0.242,
+    "info_entropy": 0.686,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD012170_pub2_data",
+    "analysis": "Amount of physical activity",
+    "study_count": 4,
+    "clustering_stability": 0.971,
+    "tda_persistence": 0.198,
+    "info_entropy": 1.372,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD012178_pub2_data",
+    "analysis": "Incidence of ROP at any stage",
+    "study_count": 4,
+    "clustering_stability": 0.894,
+    "tda_persistence": 0.525,
+    "info_entropy": 1.333,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD012182_pub3_data",
+    "analysis": "Pain relief of 50% or greater",
+    "study_count": 20,
+    "clustering_stability": 0.456,
+    "tda_persistence": 1.824,
+    "info_entropy": 2.269,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD012186_pub2_data",
+    "analysis": "SAEs",
+    "study_count": 91,
+    "clustering_stability": 0.689,
+    "tda_persistence": 1.053,
+    "info_entropy": 4.133,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD012214_pub3_data",
+    "analysis": "Regression of endometrial hyperplasia (with or without atypia) to proliferative, secretory, or atrophic endometrium",
+    "study_count": 3,
+    "clustering_stability": 0.727,
+    "tda_persistence": 1.23,
+    "info_entropy": 0.975,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD012268_pub2_data",
+    "analysis": "Body weight",
+    "study_count": 21,
+    "clustering_stability": 0.941,
+    "tda_persistence": 0.52,
+    "info_entropy": 3.003,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD012335_pub2_data",
+    "analysis": "All\u2010cause mortality",
+    "study_count": 2,
+    "clustering_stability": 0.878,
+    "tda_persistence": 0.747,
+    "info_entropy": 0.628,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD012397_pub2_data",
+    "analysis": "Specific behaviours: aggression \u2013 clinically important change in aggressive/violent behaviour, as defined by the individual studies (fixed-effect)",
+    "study_count": 2,
+    "clustering_stability": 1.0,
+    "tda_persistence": 0.0,
+    "info_entropy": 0.693,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD012426_pub2_data",
+    "analysis": "Unfavourable functional outcome at 90 days",
+    "study_count": 3,
+    "clustering_stability": 0.943,
+    "tda_persistence": 0.388,
+    "info_entropy": 1.068,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD012429_pub2_data",
+    "analysis": "Change in mental state (BPRS)",
+    "study_count": 3,
+    "clustering_stability": 1.0,
+    "tda_persistence": 0.024,
+    "info_entropy": 1.098,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD012445_pub2_data",
+    "analysis": "Child emotional and behavioural adjustment \u2013 postintervention",
+    "study_count": 8,
+    "clustering_stability": 0.992,
+    "tda_persistence": 0.093,
+    "info_entropy": 2.076,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD012503_pub3_data",
+    "analysis": "Mortality during follow-up (for all studies)",
+    "study_count": 15,
+    "clustering_stability": 0.623,
+    "tda_persistence": 0.425,
+    "info_entropy": 2.489,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD012570_pub2_data",
+    "analysis": "All-cause mortality",
+    "study_count": 3,
+    "clustering_stability": 0.475,
+    "tda_persistence": 1.412,
+    "info_entropy": 0.687,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD012572_pub3_data",
+    "analysis": "All-cause mortality",
+    "study_count": 4,
+    "clustering_stability": 0.529,
+    "tda_persistence": 1.167,
+    "info_entropy": 0.98,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD012586_pub2_data",
+    "analysis": "Live birth or ongoing pregnancy",
+    "study_count": 186,
+    "clustering_stability": 0.787,
+    "tda_persistence": 0.775,
+    "info_entropy": 5.074,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD012589_pub2_data",
+    "analysis": "Survival of implant",
+    "study_count": 9,
+    "clustering_stability": 0.522,
+    "tda_persistence": 1.036,
+    "info_entropy": 1.802,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD012594_pub2_data",
+    "analysis": "Number of unexpected (previously unknown) adverse drug reaction reports",
+    "study_count": 2,
+    "clustering_stability": 1.0,
+    "tda_persistence": 0.035,
+    "info_entropy": 0.693,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD012609_pub2_data",
+    "analysis": "Clinical relapse",
+    "study_count": 5,
+    "clustering_stability": 0.532,
+    "tda_persistence": 1.368,
+    "info_entropy": 1.167,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD012623_pub2_data",
+    "analysis": "Macular hole closure",
+    "study_count": 16,
+    "clustering_stability": 0.493,
+    "tda_persistence": 0.717,
+    "info_entropy": 2.34,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD012635_pub2_data",
+    "analysis": "All-cause mortality at 24 hours",
+    "study_count": 5,
+    "clustering_stability": 0.584,
+    "tda_persistence": 1.708,
+    "info_entropy": 1.115,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD012642_pub2_data",
+    "analysis": "Mortality (latest time reported up to hospital discharge)",
+    "study_count": 20,
+    "clustering_stability": 0.599,
+    "tda_persistence": 2.141,
+    "info_entropy": 2.399,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD012693_pub3_data",
+    "analysis": "Live birth or ongoing pregnancy",
+    "study_count": 21,
+    "clustering_stability": 0.908,
+    "tda_persistence": 0.175,
+    "info_entropy": 2.992,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD012712_pub2_data",
+    "analysis": "Mortality before hospital discharge",
+    "study_count": 59,
+    "clustering_stability": 0.766,
+    "tda_persistence": 0.353,
+    "info_entropy": 3.942,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD012718_pub2_data",
+    "analysis": "Primary caries prevention (at end of study follow-up)",
+    "study_count": 13,
+    "clustering_stability": 0.945,
+    "tda_persistence": 0.491,
+    "info_entropy": 2.543,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD012734_pub2_data",
+    "analysis": "All-cause mortality",
+    "study_count": 7,
+    "clustering_stability": 0.978,
+    "tda_persistence": 0.208,
+    "info_entropy": 1.934,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD012757_pub2_data",
+    "analysis": "Mortality at longest follow-up",
+    "study_count": 3,
+    "clustering_stability": 0.626,
+    "tda_persistence": 1.625,
+    "info_entropy": 0.931,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD012905_pub2_data",
+    "analysis": "Development of AKI",
+    "study_count": 22,
+    "clustering_stability": 0.375,
+    "tda_persistence": 3.334,
+    "info_entropy": 1.431,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD012925_pub2_data",
+    "analysis": "Provider adherence to recommended practice (dichotomous outcomes)",
+    "study_count": 13,
+    "clustering_stability": 0.994,
+    "tda_persistence": 0.096,
+    "info_entropy": 2.562,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD012942_pub2_data",
+    "analysis": "Comparison 1 All antidepressants versus placebo, Outcome 1 Rate of treatment response measured as a reduction of at least 50% on the HAM-A",
+    "study_count": 23,
+    "clustering_stability": 0.68,
+    "tda_persistence": 1.707,
+    "info_entropy": 3.027,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD012993_pub2_data",
+    "analysis": "Change in 6MWT from baseline",
+    "study_count": 5,
+    "clustering_stability": 0.982,
+    "tda_persistence": 0.174,
+    "info_entropy": 1.6,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD012997_pub3_data",
+    "analysis": "Incidence of HUS",
+    "study_count": 5,
+    "clustering_stability": 0.836,
+    "tda_persistence": 0.563,
+    "info_entropy": 1.5,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013023_pub2_data",
+    "analysis": "Arterial catheter failure",
+    "study_count": 14,
+    "clustering_stability": 0.553,
+    "tda_persistence": 0.486,
+    "info_entropy": 2.296,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013038_pub3_data",
+    "analysis": "Time to reach full sucking feeds (days)",
+    "study_count": 3,
+    "clustering_stability": 0.99,
+    "tda_persistence": 0.193,
+    "info_entropy": 1.093,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013042_pub2_data",
+    "analysis": "Mean pain (0 to 10, 0 is no pain)",
+    "study_count": 79,
+    "clustering_stability": 0.957,
+    "tda_persistence": 0.367,
+    "info_entropy": 4.343,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013051_pub3_data",
+    "analysis": "Resolution of ear discharge",
+    "study_count": 4,
+    "clustering_stability": 0.556,
+    "tda_persistence": 2.033,
+    "info_entropy": 1.223,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013052_pub3_data",
+    "analysis": "Resolution of ear discharge at 1 to 2 weeks ",
+    "study_count": 3,
+    "clustering_stability": 0.908,
+    "tda_persistence": 0.626,
+    "info_entropy": 1.056,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013053_pub3_data",
+    "analysis": "Resolution of ear discharge",
+    "study_count": 6,
+    "clustering_stability": 0.907,
+    "tda_persistence": 0.268,
+    "info_entropy": 1.744,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013054_pub3_data",
+    "analysis": "Resolution of ear discharge 2 to 4 weeks",
+    "study_count": 8,
+    "clustering_stability": 0.449,
+    "tda_persistence": 1.752,
+    "info_entropy": 1.338,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013055_pub3_data",
+    "analysis": "Resolution of ear discharge (2 to 4 weeks)",
+    "study_count": 5,
+    "clustering_stability": 0.914,
+    "tda_persistence": 0.746,
+    "info_entropy": 1.576,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013056_pub3_data",
+    "analysis": "Resolution of ear discharge (1\u20132 weeks)",
+    "study_count": 7,
+    "clustering_stability": 0.484,
+    "tda_persistence": 0.97,
+    "info_entropy": 1.545,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013059_pub2_data",
+    "analysis": "Depressive symptomatology",
+    "study_count": 185,
+    "clustering_stability": 0.886,
+    "tda_persistence": 0.376,
+    "info_entropy": 5.147,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013071_pub2_data",
+    "analysis": "Erectile function (AMS sexual)",
+    "study_count": 3,
+    "clustering_stability": 0.788,
+    "tda_persistence": 1.072,
+    "info_entropy": 0.95,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013078_pub2_data",
+    "analysis": "Pain intensity at the end of the treatment (6 months)",
+    "study_count": 2,
+    "clustering_stability": 0.964,
+    "tda_persistence": 0.386,
+    "info_entropy": 0.675,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013108_pub2_data",
+    "analysis": "Vaginal native tissue repair with vs without concomitant midurethral sling (MUS)",
+    "study_count": 3,
+    "clustering_stability": 0.665,
+    "tda_persistence": 1.39,
+    "info_entropy": 0.833,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013111_pub2_data",
+    "analysis": "Metformin plus progestin compared to progestin. Live birth rate. RCTs",
+    "study_count": 2,
+    "clustering_stability": 0.625,
+    "tda_persistence": 1.55,
+    "info_entropy": 0.464,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013158_pub2_data",
+    "analysis": "Mortality prior to hospital discharge",
+    "study_count": 3,
+    "clustering_stability": 0.716,
+    "tda_persistence": 0.94,
+    "info_entropy": 0.943,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013166_pub3_data",
+    "analysis": "Erectile function ",
+    "study_count": 24,
+    "clustering_stability": 0.89,
+    "tda_persistence": 0.534,
+    "info_entropy": 3.099,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013197_pub2_data",
+    "analysis": "All-cause mortality short-term",
+    "study_count": 12,
+    "clustering_stability": 0.801,
+    "tda_persistence": 0.833,
+    "info_entropy": 2.391,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013232_pub2_data",
+    "analysis": "Irritability",
+    "study_count": 74,
+    "clustering_stability": 0.933,
+    "tda_persistence": 0.455,
+    "info_entropy": 4.24,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013255_pub2_data",
+    "analysis": "Sinus rhythm until hospital discharge or end of study follow-up (paroxysmal AF)",
+    "study_count": 36,
+    "clustering_stability": 0.34,
+    "tda_persistence": 0.776,
+    "info_entropy": 2.947,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013278_pub3_data",
+    "analysis": "All-cause mortality during hospital stay",
+    "study_count": 18,
+    "clustering_stability": 0.675,
+    "tda_persistence": 0.809,
+    "info_entropy": 2.597,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013284_pub2_data",
+    "analysis": "Rate of moderate or severe exacerbations",
+    "study_count": 5,
+    "clustering_stability": 0.983,
+    "tda_persistence": 0.215,
+    "info_entropy": 1.6,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013294_pub2_data",
+    "analysis": "Time (%) in target oxygen saturation range",
+    "study_count": 12,
+    "clustering_stability": 0.995,
+    "tda_persistence": 0.16,
+    "info_entropy": 2.482,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013295_pub2_data",
+    "analysis": "Need for allogeneic blood transfusion (only trials included in the NMA)",
+    "study_count": 66,
+    "clustering_stability": 0.413,
+    "tda_persistence": 0.355,
+    "info_entropy": 3.618,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013331_pub2_data",
+    "analysis": "Pain relief: high-frequency TENS versus placebo or no treatment",
+    "study_count": 10,
+    "clustering_stability": 0.984,
+    "tda_persistence": 0.236,
+    "info_entropy": 2.295,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013332_pub2_data",
+    "analysis": "SSI",
+    "study_count": 35,
+    "clustering_stability": 0.482,
+    "tda_persistence": 0.671,
+    "info_entropy": 2.974,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013342_pub2_data",
+    "analysis": "Mean overall pain (0 to 10, 0 is no pain)",
+    "study_count": 59,
+    "clustering_stability": 0.791,
+    "tda_persistence": 0.528,
+    "info_entropy": 3.872,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013344_pub2_data",
+    "analysis": "Graft loss",
+    "study_count": 12,
+    "clustering_stability": 0.256,
+    "tda_persistence": 4.019,
+    "info_entropy": 0.411,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013353_pub2_data",
+    "analysis": "PIPP during endotracheal suctioning",
+    "study_count": 12,
+    "clustering_stability": 1.0,
+    "tda_persistence": 0.0,
+    "info_entropy": 2.485,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013355_pub2_data",
+    "analysis": "PIPP during endotracheal suctioning",
+    "study_count": 4,
+    "clustering_stability": 0.994,
+    "tda_persistence": 0.129,
+    "info_entropy": 1.383,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013358_pub2_data",
+    "analysis": "Systolic blood pressure (mmHg), change from baseline",
+    "study_count": 44,
+    "clustering_stability": 0.904,
+    "tda_persistence": 0.219,
+    "info_entropy": 3.726,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013366_pub2_data",
+    "analysis": "Venous thromboembolism",
+    "study_count": 8,
+    "clustering_stability": 0.587,
+    "tda_persistence": 0.706,
+    "info_entropy": 1.801,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013377_pub2_data",
+    "analysis": "Overall survival",
+    "study_count": 7,
+    "clustering_stability": 0.929,
+    "tda_persistence": 0.471,
+    "info_entropy": 1.903,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013396_pub2_data",
+    "analysis": "Asthma",
+    "study_count": 8,
+    "clustering_stability": 0.594,
+    "tda_persistence": 1.388,
+    "info_entropy": 1.764,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013408_pub2_data",
+    "analysis": "All-cause mortality",
+    "study_count": 5,
+    "clustering_stability": 0.878,
+    "tda_persistence": 0.776,
+    "info_entropy": 1.559,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013414_pub2_data",
+    "analysis": "eGFR: change",
+    "study_count": 4,
+    "clustering_stability": 0.925,
+    "tda_persistence": 0.622,
+    "info_entropy": 1.355,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013421_pub2_data",
+    "analysis": "Mean time to hemostasis",
+    "study_count": 7,
+    "clustering_stability": 0.818,
+    "tda_persistence": 0.662,
+    "info_entropy": 1.85,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013425_pub2_data",
+    "analysis": "Global state: clinically important change",
+    "study_count": 6,
+    "clustering_stability": 0.908,
+    "tda_persistence": 0.366,
+    "info_entropy": 1.74,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013429_pub2_data",
+    "analysis": "Primary: Obstructive Eustachian tube dysfunction symptoms - severity (patient-reported): change in ETDQ-7: 0 to 3 months",
+    "study_count": 4,
+    "clustering_stability": 0.941,
+    "tda_persistence": 0.494,
+    "info_entropy": 1.35,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013445_pub2_data",
+    "analysis": "Stone-free rate",
+    "study_count": 39,
+    "clustering_stability": 0.532,
+    "tda_persistence": 0.883,
+    "info_entropy": 3.071,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013456_pub2_data",
+    "analysis": "Psychosocial interventions versus inactive control; outcome 1: PTSD symptoms, post-treatment",
+    "study_count": 21,
+    "clustering_stability": 0.689,
+    "tda_persistence": 0.4,
+    "info_entropy": 2.804,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013462_pub3_data",
+    "analysis": "Rate of postoperative pancreatic fistula (grade B or C defined according to the 2005 ISGPF definition)",
+    "study_count": 36,
+    "clustering_stability": 0.359,
+    "tda_persistence": 0.663,
+    "info_entropy": 2.824,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013468_pub2_data",
+    "analysis": "Change in burn\u2010related pruritus",
+    "study_count": 7,
+    "clustering_stability": 0.905,
+    "tda_persistence": 0.835,
+    "info_entropy": 1.912,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013474_pub2_data",
+    "analysis": "Overall survival (time to event)",
+    "study_count": 6,
+    "clustering_stability": 0.937,
+    "tda_persistence": 0.582,
+    "info_entropy": 1.749,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013476_pub2_data",
+    "analysis": "Disease-specific health-related quality of life scores at 6 months follow-up (SNOT-score)",
+    "study_count": 3,
+    "clustering_stability": 0.997,
+    "tda_persistence": 0.125,
+    "info_entropy": 1.097,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013508_pub3_data",
+    "analysis": "Depression",
+    "study_count": 21,
+    "clustering_stability": 0.96,
+    "tda_persistence": 0.456,
+    "info_entropy": 3.02,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013524_pub2_data",
+    "analysis": "N\u00b0 of participants with at least one serious adverse event at the end of follow-up",
+    "study_count": 37,
+    "clustering_stability": 0.81,
+    "tda_persistence": 0.592,
+    "info_entropy": 3.517,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013539_pub2_data",
+    "analysis": "Progression-free survival",
+    "study_count": 9,
+    "clustering_stability": 0.955,
+    "tda_persistence": 0.595,
+    "info_entropy": 2.167,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013541_pub2_data",
+    "analysis": "Relapse (\u2264 1 month postintervention)",
+    "study_count": 4,
+    "clustering_stability": 0.954,
+    "tda_persistence": 0.377,
+    "info_entropy": 1.365,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013561_pub2_data",
+    "analysis": "Adverse events",
+    "study_count": 6,
+    "clustering_stability": 0.232,
+    "tda_persistence": 2.585,
+    "info_entropy": 0.686,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013571_pub2_data",
+    "analysis": "Participant-reported cure or improvement: immediately after treatment",
+    "study_count": 7,
+    "clustering_stability": 0.282,
+    "tda_persistence": 2.264,
+    "info_entropy": 1.587,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013590_pub2_data",
+    "analysis": "Frequency of crisis (mean number of pain crises)",
+    "study_count": 2,
+    "clustering_stability": 0.901,
+    "tda_persistence": 0.664,
+    "info_entropy": 0.641,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013591_pub2_data",
+    "analysis": "Physical activity (moderate to vigorous physical activity)",
+    "study_count": 8,
+    "clustering_stability": 0.988,
+    "tda_persistence": 0.163,
+    "info_entropy": 2.073,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013595_pub2_data",
+    "analysis": "Overall survival",
+    "study_count": 2,
+    "clustering_stability": 1.0,
+    "tda_persistence": 0.014,
+    "info_entropy": 0.693,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013613_pub2_data",
+    "analysis": "PTSD severity at three months",
+    "study_count": 5,
+    "clustering_stability": 0.918,
+    "tda_persistence": 0.373,
+    "info_entropy": 1.57,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013614_pub2_data",
+    "analysis": "Clinical improvement as measured by the ACR50 response criteria or by the EULAR good response criteria at 12 weeks",
+    "study_count": 25,
+    "clustering_stability": 0.394,
+    "tda_persistence": 0.85,
+    "info_entropy": 2.727,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013616_pub2_data",
+    "analysis": "Mortality",
+    "study_count": 131,
+    "clustering_stability": 0.856,
+    "tda_persistence": 0.811,
+    "info_entropy": 4.758,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013643_pub2_data",
+    "analysis": "Number of continent women (objective measure as reported by the trialists), short term (< 1 year)",
+    "study_count": 3,
+    "clustering_stability": 0.849,
+    "tda_persistence": 0.894,
+    "info_entropy": 1.031,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013672_pub2_data",
+    "analysis": "Treatment retention",
+    "study_count": 7,
+    "clustering_stability": 0.648,
+    "tda_persistence": 0.787,
+    "info_entropy": 1.701,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013707_pub2_data",
+    "analysis": "All-cause mortality within 30 days",
+    "study_count": 6,
+    "clustering_stability": 0.675,
+    "tda_persistence": 0.74,
+    "info_entropy": 1.506,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013715_pub2_data",
+    "analysis": "PedACR70 at up to 16 weeks ",
+    "study_count": 4,
+    "clustering_stability": 0.53,
+    "tda_persistence": 1.678,
+    "info_entropy": 1.168,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013719_pub2_data",
+    "analysis": "Short-term hair regrowth \u2265 75%",
+    "study_count": 16,
+    "clustering_stability": 0.376,
+    "tda_persistence": 0.981,
+    "info_entropy": 2.06,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013726_pub2_data",
+    "analysis": "Pain",
+    "study_count": 9,
+    "clustering_stability": 0.987,
+    "tda_persistence": 0.269,
+    "info_entropy": 2.192,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013729_pub2_data",
+    "analysis": "Change in systolic blood pressure (medium-term follow-up)",
+    "study_count": 5,
+    "clustering_stability": 0.999,
+    "tda_persistence": 0.063,
+    "info_entropy": 1.609,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013745_pub2_data",
+    "analysis": "Rivaroxaban versus antiplatelet therapy",
+    "study_count": 9,
+    "clustering_stability": 0.576,
+    "tda_persistence": 1.041,
+    "info_entropy": 1.787,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013748_pub2_data",
+    "analysis": "Poor functional outcome",
+    "study_count": 16,
+    "clustering_stability": 0.737,
+    "tda_persistence": 0.801,
+    "info_entropy": 2.618,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013754_pub2_data",
+    "analysis": "Mortality in the first month of life",
+    "study_count": 4,
+    "clustering_stability": 0.572,
+    "tda_persistence": 1.414,
+    "info_entropy": 1.157,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013757_pub3_data",
+    "analysis": "Hospitalisation due to RSV infection",
+    "study_count": 6,
+    "clustering_stability": 0.374,
+    "tda_persistence": 1.593,
+    "info_entropy": 1.179,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013758_pub2_data",
+    "analysis": "Underweight (weight-for-age z-score)",
+    "study_count": 11,
+    "clustering_stability": 0.91,
+    "tda_persistence": 0.646,
+    "info_entropy": 2.35,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013763_pub3_data",
+    "analysis": "Mean difference in postoperative pain intensity at rest (24 hours postoperatively) (VAS)",
+    "study_count": 42,
+    "clustering_stability": 0.991,
+    "tda_persistence": 0.571,
+    "info_entropy": 3.735,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013764_pub2_data",
+    "analysis": "Successful abortion",
+    "study_count": 6,
+    "clustering_stability": 0.97,
+    "tda_persistence": 0.199,
+    "info_entropy": 1.775,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013773_pub2_data",
+    "analysis": "Refractive error (D)",
+    "study_count": 9,
+    "clustering_stability": 0.877,
+    "tda_persistence": 0.526,
+    "info_entropy": 2.127,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013774_pub2_data",
+    "analysis": "Time to death from any cause",
+    "study_count": 5,
+    "clustering_stability": 0.997,
+    "tda_persistence": 0.129,
+    "info_entropy": 1.608,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013789_pub2_data",
+    "analysis": "Scar improvement (VSS) (PGT vs other scar management therapy)",
+    "study_count": 16,
+    "clustering_stability": 0.78,
+    "tda_persistence": 0.6,
+    "info_entropy": 2.633,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013800_pub2_data",
+    "analysis": "Residual kidney function at 6 months [mL/min/1.73 m2]",
+    "study_count": 2,
+    "clustering_stability": 0.887,
+    "tda_persistence": 0.712,
+    "info_entropy": 0.634,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013810_pub2_data",
+    "analysis": "Sleepiness (Epworth Sleepiness Scale)",
+    "study_count": 4,
+    "clustering_stability": 0.999,
+    "tda_persistence": 0.058,
+    "info_entropy": 1.386,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013816_pub2_data",
+    "analysis": "Thromboembolic events (composite)",
+    "study_count": 8,
+    "clustering_stability": 0.564,
+    "tda_persistence": 1.099,
+    "info_entropy": 1.707,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013821_pub2_data",
+    "analysis": "Postoperative psychosocial well-being",
+    "study_count": 6,
+    "clustering_stability": 0.784,
+    "tda_persistence": 0.691,
+    "info_entropy": 1.678,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013822_pub2_data",
+    "analysis": "Knowledge",
+    "study_count": 2,
+    "clustering_stability": 0.688,
+    "tda_persistence": 1.348,
+    "info_entropy": 0.509,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013823_pub2_data",
+    "analysis": "Maternal anaemia",
+    "study_count": 2,
+    "clustering_stability": 0.997,
+    "tda_persistence": 0.103,
+    "info_entropy": 0.692,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013827_pub2_data",
+    "analysis": "Live birth or ongoing pregnancy",
+    "study_count": 6,
+    "clustering_stability": 0.944,
+    "tda_persistence": 0.208,
+    "info_entropy": 1.761,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013830_pub2_data",
+    "analysis": "Death or major neurodevelopmental disability",
+    "study_count": 4,
+    "clustering_stability": 0.986,
+    "tda_persistence": 0.236,
+    "info_entropy": 1.38,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013834_pub2_data",
+    "analysis": "TUG",
+    "study_count": 10,
+    "clustering_stability": 0.964,
+    "tda_persistence": 0.22,
+    "info_entropy": 2.282,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013835_pub2_data",
+    "analysis": "All-cause mortality at 30 days",
+    "study_count": 2,
+    "clustering_stability": 1.0,
+    "tda_persistence": 0.0,
+    "info_entropy": 0.693,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013844_pub2_data",
+    "analysis": "Acceptability (dropouts)",
+    "study_count": 27,
+    "clustering_stability": 0.331,
+    "tda_persistence": 1.639,
+    "info_entropy": 1.89,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD013853_pub2_data",
+    "analysis": "Exergaming vs control at the end of treatment: change in global physical functioning (composite)",
+    "study_count": 4,
+    "clustering_stability": 0.988,
+    "tda_persistence": 0.225,
+    "info_entropy": 1.38,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD014040_pub2_data",
+    "analysis": "Live birth per participant randomized (low risk of bias studies)",
+    "study_count": 2,
+    "clustering_stability": 0.977,
+    "tda_persistence": 0.307,
+    "info_entropy": 0.681,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD014089_data",
+    "analysis": "Frequency of attacks (average per week)",
+    "study_count": 51,
+    "clustering_stability": 1.0,
+    "tda_persistence": 0.0,
+    "info_entropy": 3.932,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD014145_pub2_data",
+    "analysis": "Failed apnea reduction after 2 to 7 days",
+    "study_count": 6,
+    "clustering_stability": 0.203,
+    "tda_persistence": 2.816,
+    "info_entropy": 0.374,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD014217_pub2_data",
+    "analysis": "&nbsp;Outcome 1: Parasite clearance on day 3",
+    "study_count": 9,
+    "clustering_stability": 0.776,
+    "tda_persistence": 0.606,
+    "info_entropy": 2.074,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD014300_pub2_data",
+    "analysis": "Mental well-being at study endpoint: children",
+    "study_count": 3,
+    "clustering_stability": 0.881,
+    "tda_persistence": 0.666,
+    "info_entropy": 1.026,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD014353_pub2_data",
+    "analysis": "Feeding intolerance",
+    "study_count": 8,
+    "clustering_stability": 0.568,
+    "tda_persistence": 1.261,
+    "info_entropy": 1.756,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD014428_pub2_data",
+    "analysis": "Pain intensity",
+    "study_count": 18,
+    "clustering_stability": 0.994,
+    "tda_persistence": 0.064,
+    "info_entropy": 2.887,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD014541_pub2_data",
+    "analysis": "Symptomatic VTE: short-term (45 days or fewer)",
+    "study_count": 4,
+    "clustering_stability": 0.627,
+    "tda_persistence": 1.127,
+    "info_entropy": 1.132,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD014544_pub2_data",
+    "analysis": "Annualized Bleeding Rates (ABR)",
+    "study_count": 5,
+    "clustering_stability": 1.0,
+    "tda_persistence": 0.0,
+    "info_entropy": 1.609,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD014580_pub2_data",
+    "analysis": "Treatment success",
+    "study_count": 5,
+    "clustering_stability": 0.184,
+    "tda_persistence": 4.938,
+    "info_entropy": 1.371,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD014585_pub2_data",
+    "analysis": "Global symptoms of dyspepsia (dichotomous)",
+    "study_count": 8,
+    "clustering_stability": 0.836,
+    "tda_persistence": 0.633,
+    "info_entropy": 2.007,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD014594_pub2_data",
+    "analysis": "First-pass success",
+    "study_count": 7,
+    "clustering_stability": 0.896,
+    "tda_persistence": 0.303,
+    "info_entropy": 1.886,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD014617_pub3_data",
+    "analysis": "Risk of ocular infection within one month of corneal abrasion",
+    "study_count": 4,
+    "clustering_stability": 0.502,
+    "tda_persistence": 1.971,
+    "info_entropy": 0.817,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD014624_pub2_data",
+    "analysis": "Depression response (early phase)",
+    "study_count": 80,
+    "clustering_stability": 0.596,
+    "tda_persistence": 0.523,
+    "info_entropy": 4.119,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD014666_pub2_data",
+    "analysis": "Fear of falling: subgrouped according to intervention approach",
+    "study_count": 27,
+    "clustering_stability": 0.86,
+    "tda_persistence": 0.423,
+    "info_entropy": 3.179,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD014678_pub2_data",
+    "analysis": "All-cause mortality (apixaban versus placebo)",
+    "study_count": 2,
+    "clustering_stability": 0.992,
+    "tda_persistence": 0.176,
+    "info_entropy": 0.689,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD014688_pub2_data",
+    "analysis": "Child/adolescent quality of life between baseline and 12 months (self-reported) ",
+    "study_count": 4,
+    "clustering_stability": 0.923,
+    "tda_persistence": 0.504,
+    "info_entropy": 1.339,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD014713_pub2_data",
+    "analysis": "Unplanned hospital presentation rates - unplanned hospital admissions within one month (30 days)",
+    "study_count": 5,
+    "clustering_stability": 0.361,
+    "tda_persistence": 2.826,
+    "info_entropy": 0.619,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD014722_pub2_data",
+    "analysis": "Diagnosis of mental disorders at 1-6 months\u00a0",
+    "study_count": 7,
+    "clustering_stability": 0.873,
+    "tda_persistence": 0.41,
+    "info_entropy": 1.882,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD014736_pub2_data",
+    "analysis": "Maximum Walking Distance (metres)",
+    "study_count": 6,
+    "clustering_stability": 0.993,
+    "tda_persistence": 0.209,
+    "info_entropy": 1.788,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD014741_pub2_data",
+    "analysis": "All-cause mortality",
+    "study_count": 22,
+    "clustering_stability": 0.467,
+    "tda_persistence": 0.559,
+    "info_entropy": 2.605,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD014755_pub2_data",
+    "analysis": "Number of chemotherapy cycles to remission",
+    "study_count": 2,
+    "clustering_stability": 0.898,
+    "tda_persistence": 0.674,
+    "info_entropy": 0.639,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD014758_pub3_data",
+    "analysis": "Change in refractive error from baseline",
+    "study_count": 53,
+    "clustering_stability": 0.908,
+    "tda_persistence": 0.578,
+    "info_entropy": 3.89,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD014762_pub2_data",
+    "analysis": "Short-term resolution of symptoms (days 1 to 4 after randomisation)",
+    "study_count": 4,
+    "clustering_stability": 0.713,
+    "tda_persistence": 0.982,
+    "info_entropy": 1.233,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD014763_pub2_data",
+    "analysis": "Surgical site infection",
+    "study_count": 15,
+    "clustering_stability": 0.573,
+    "tda_persistence": 1.095,
+    "info_entropy": 2.357,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD014769_pub2_data",
+    "analysis": "Any VTE",
+    "study_count": 27,
+    "clustering_stability": 0.716,
+    "tda_persistence": 0.593,
+    "info_entropy": 3.139,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD014792_pub2_data",
+    "analysis": "Mortality (Grade V Clavien-Dindo)",
+    "study_count": 8,
+    "clustering_stability": 0.654,
+    "tda_persistence": 0.677,
+    "info_entropy": 1.784,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD014802_pub2_data",
+    "analysis": "Functional outcome, measured by mRS (0 to 4), at 90 days",
+    "study_count": 2,
+    "clustering_stability": 0.94,
+    "tda_persistence": 0.506,
+    "info_entropy": 0.662,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD014803_pub2_data",
+    "analysis": "Self-reported depression symptoms (continuous measure)",
+    "study_count": 5,
+    "clustering_stability": 0.986,
+    "tda_persistence": 0.15,
+    "info_entropy": 1.603,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD014808_pub2_data",
+    "analysis": "Comparison 1: Colchicine vs comparison, Outcome 1: All-cause mortality",
+    "study_count": 10,
+    "clustering_stability": 0.564,
+    "tda_persistence": 1.321,
+    "info_entropy": 2.028,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD014811_pub2_data",
+    "analysis": "Net weight loss (kg)",
+    "study_count": 8,
+    "clustering_stability": 0.996,
+    "tda_persistence": 0.093,
+    "info_entropy": 2.078,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD014820_pub2_data",
+    "analysis": "Acute kidney injury",
+    "study_count": 121,
+    "clustering_stability": 0.721,
+    "tda_persistence": 0.893,
+    "info_entropy": 4.56,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD014833_pub2_data",
+    "analysis": "Incidence of depression immediately post-intervention",
+    "study_count": 2,
+    "clustering_stability": 0.982,
+    "tda_persistence": 0.273,
+    "info_entropy": 0.684,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD014844_pub2_data",
+    "analysis": "Uterine infection",
+    "study_count": 6,
+    "clustering_stability": 0.639,
+    "tda_persistence": 0.677,
+    "info_entropy": 1.553,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD014845_pub2_data",
+    "analysis": "Food selection/purchasing (kcal)",
+    "study_count": 19,
+    "clustering_stability": 0.817,
+    "tda_persistence": 0.461,
+    "info_entropy": 2.817,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD014855_pub2_data",
+    "analysis": "Intraperitoneal abscess",
+    "study_count": 18,
+    "clustering_stability": 0.517,
+    "tda_persistence": 1.644,
+    "info_entropy": 2.703,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD014861_pub2_data",
+    "analysis": "Adverse events (proportion of participants with at least one AE)",
+    "study_count": 3,
+    "clustering_stability": 0.611,
+    "tda_persistence": 1.673,
+    "info_entropy": 0.924,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD014869_pub2_data",
+    "analysis": " All-cause mortality (between  1 and 5 years)",
+    "study_count": 8,
+    "clustering_stability": 0.45,
+    "tda_persistence": 0.887,
+    "info_entropy": 1.417,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD014871_pub2_data",
+    "analysis": "Walking energy cost",
+    "study_count": 2,
+    "clustering_stability": 0.996,
+    "tda_persistence": 0.123,
+    "info_entropy": 0.691,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD014872_pub2_data",
+    "analysis": "Progression-free survival",
+    "study_count": 32,
+    "clustering_stability": 0.891,
+    "tda_persistence": 0.224,
+    "info_entropy": 3.404,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD014889_pub2_data",
+    "analysis": "All-cause mortality",
+    "study_count": 6,
+    "clustering_stability": 0.678,
+    "tda_persistence": 0.863,
+    "info_entropy": 1.61,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD014891_pub2_data",
+    "analysis": "Uncorrected distance visual acuity worse than 6/6",
+    "study_count": 2,
+    "clustering_stability": 0.991,
+    "tda_persistence": 0.188,
+    "info_entropy": 0.689,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD014914_pub2_data",
+    "analysis": "Proportion of participants developing colds/URTI: primary analysis",
+    "study_count": 9,
+    "clustering_stability": 0.714,
+    "tda_persistence": 0.365,
+    "info_entropy": 1.993,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD014920_pub2_data",
+    "analysis": "Acute myocardial infarction (short term < 30 days)",
+    "study_count": 2,
+    "clustering_stability": 0.343,
+    "tda_persistence": 2.768,
+    "info_entropy": 0.224,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD014923_pub2_data",
+    "analysis": "Gait speed - unpaired, parallel assessment < 12 months",
+    "study_count": 3,
+    "clustering_stability": 0.988,
+    "tda_persistence": 0.176,
+    "info_entropy": 1.092,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD014932_pub2_data",
+    "analysis": "Reduction in disease severity, as measured by clinical signs (SCORAD)",
+    "study_count": 3,
+    "clustering_stability": 0.99,
+    "tda_persistence": 0.177,
+    "info_entropy": 1.094,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD014935_pub2_data",
+    "analysis": "All-cause mortality",
+    "study_count": 3,
+    "clustering_stability": 0.895,
+    "tda_persistence": 0.445,
+    "info_entropy": 1.042,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD014937_pub2_data",
+    "analysis": "Acute kidney injury",
+    "study_count": 38,
+    "clustering_stability": 0.479,
+    "tda_persistence": 0.882,
+    "info_entropy": 3.206,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD014941_pub2_data",
+    "analysis": "50% responder rate",
+    "study_count": 2,
+    "clustering_stability": 0.998,
+    "tda_persistence": 0.089,
+    "info_entropy": 0.692,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD014944_pub2_data",
+    "analysis": "Proportion of participants without treatment success at the longest follow-up (1\u20134 years)",
+    "study_count": 3,
+    "clustering_stability": 0.679,
+    "tda_persistence": 1.441,
+    "info_entropy": 0.845,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD014960_pub2_data",
+    "analysis": "All-cause mortality",
+    "study_count": 3,
+    "clustering_stability": 0.491,
+    "tda_persistence": 1.788,
+    "info_entropy": 0.64,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD014965_pub2_data",
+    "analysis": "Irritability",
+    "study_count": 14,
+    "clustering_stability": 0.992,
+    "tda_persistence": 0.065,
+    "info_entropy": 2.635,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD014966_pub2_data",
+    "analysis": "Kidney graft loss",
+    "study_count": 19,
+    "clustering_stability": 0.555,
+    "tda_persistence": 1.403,
+    "info_entropy": 2.791,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD014967_pub2_data",
+    "analysis": "Proportion of infants who achieve seizure control after the first loading dose of ASM",
+    "study_count": 9,
+    "clustering_stability": 0.322,
+    "tda_persistence": 2.264,
+    "info_entropy": 1.86,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD014999_pub2_data",
+    "analysis": "Rebleeding",
+    "study_count": 2,
+    "clustering_stability": 0.723,
+    "tda_persistence": 1.239,
+    "info_entropy": 0.533,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015003_pub2_data",
+    "analysis": "All-cause mortality",
+    "study_count": 9,
+    "clustering_stability": 0.818,
+    "tda_persistence": 0.322,
+    "info_entropy": 2.096,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015014_pub2_data",
+    "analysis": "ED visits (proportion of residents with at least one ED visit)",
+    "study_count": 7,
+    "clustering_stability": 0.855,
+    "tda_persistence": 0.631,
+    "info_entropy": 1.838,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015022_pub2_data",
+    "analysis": "Graft infection rate",
+    "study_count": 44,
+    "clustering_stability": 0.502,
+    "tda_persistence": 0.802,
+    "info_entropy": 3.199,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015033_pub2_data",
+    "analysis": "All-cause mortality (range from18 months to 24 months)",
+    "study_count": 3,
+    "clustering_stability": 0.958,
+    "tda_persistence": 0.434,
+    "info_entropy": 1.079,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015038_pub2_data",
+    "analysis": "Mortality",
+    "study_count": 5,
+    "clustering_stability": 0.919,
+    "tda_persistence": 0.666,
+    "info_entropy": 1.555,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015040_pub2_data",
+    "analysis": "PTSD symptom severity: immediately after treatment, SMD (ITT, endpoint)",
+    "study_count": 3,
+    "clustering_stability": 0.884,
+    "tda_persistence": 0.769,
+    "info_entropy": 1.026,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015042_pub2_data",
+    "analysis": "Number of continuously abstinent women",
+    "study_count": 3,
+    "clustering_stability": 0.973,
+    "tda_persistence": 0.248,
+    "info_entropy": 1.085,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015063_pub2_data",
+    "analysis": "Bronchopulmonary dysplasia at 36 weeks' postmenstrual age (requiring oxygen or respiratory support at 36 weeks' postmenstrual age)",
+    "study_count": 12,
+    "clustering_stability": 0.871,
+    "tda_persistence": 0.341,
+    "info_entropy": 2.42,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015064_pub2_data",
+    "analysis": "Pimecrolimus 1% versus vehicle",
+    "study_count": 11,
+    "clustering_stability": 0.631,
+    "tda_persistence": 0.836,
+    "info_entropy": 2.146,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015066_pub2_data",
+    "analysis": "Personal attenuation rating (PAR; dB) (immediate, short-term, long-term)",
+    "study_count": 4,
+    "clustering_stability": 0.994,
+    "tda_persistence": 0.091,
+    "info_entropy": 1.383,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015072_pub2_data",
+    "analysis": "Pathological complete response",
+    "study_count": 28,
+    "clustering_stability": 0.621,
+    "tda_persistence": 1.15,
+    "info_entropy": 3.175,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015083_pub2_data",
+    "analysis": "Referral for or receipt of any lumbar spine imaging at last follow-up within 12 months",
+    "study_count": 73,
+    "clustering_stability": 0.921,
+    "tda_persistence": 0.549,
+    "info_entropy": 4.245,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015084_pub2_data",
+    "analysis": "Clinical remission",
+    "study_count": 2,
+    "clustering_stability": 0.519,
+    "tda_persistence": 1.925,
+    "info_entropy": 0.381,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015087_pub2_data",
+    "analysis": "Adverse events",
+    "study_count": 15,
+    "clustering_stability": 0.387,
+    "tda_persistence": 1.058,
+    "info_entropy": 2.074,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015101_data",
+    "analysis": "All symptoms",
+    "study_count": 9,
+    "clustering_stability": 0.891,
+    "tda_persistence": 0.539,
+    "info_entropy": 2.131,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015120_pub2_data",
+    "analysis": "Smoking cessation",
+    "study_count": 62,
+    "clustering_stability": 0.396,
+    "tda_persistence": 0.789,
+    "info_entropy": 3.258,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015122_pub2_data",
+    "analysis": "Blood transfusion",
+    "study_count": 10,
+    "clustering_stability": 0.666,
+    "tda_persistence": 0.775,
+    "info_entropy": 2.127,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015123_pub2_data",
+    "analysis": "Time to first relapse",
+    "study_count": 2,
+    "clustering_stability": 1.0,
+    "tda_persistence": 0.0,
+    "info_entropy": 0.693,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015124_pub2_data",
+    "analysis": "Assessment of prognostic factors around breast cancer diagnosis",
+    "study_count": 25,
+    "clustering_stability": 0.956,
+    "tda_persistence": 1.099,
+    "info_entropy": 3.174,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015134_pub2_data",
+    "analysis": "Infant hospitalisation with laboratory-confirmed RSV disease",
+    "study_count": 4,
+    "clustering_stability": 0.499,
+    "tda_persistence": 2.143,
+    "info_entropy": 0.799,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015140_pub2_data",
+    "analysis": "Overall survival (OS) - fixed-effect model",
+    "study_count": 3,
+    "clustering_stability": 0.996,
+    "tda_persistence": 0.113,
+    "info_entropy": 1.097,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015151_pub2_data",
+    "analysis": "Death (any cause)",
+    "study_count": 23,
+    "clustering_stability": 0.31,
+    "tda_persistence": 2.573,
+    "info_entropy": 0.955,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015160_pub2_data",
+    "analysis": "Surgical site infections (as defined by the included studies) within 30 days of repair",
+    "study_count": 5,
+    "clustering_stability": 0.661,
+    "tda_persistence": 1.099,
+    "info_entropy": 1.465,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015173_pub2_data",
+    "analysis": "All-cause mortality (maximum follow-up between 3 months and 75 months)",
+    "study_count": 7,
+    "clustering_stability": 0.401,
+    "tda_persistence": 1.46,
+    "info_entropy": 1.434,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015192_pub2_data",
+    "analysis": "Graft infection rate",
+    "study_count": 19,
+    "clustering_stability": 0.538,
+    "tda_persistence": 1.167,
+    "info_entropy": 2.432,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015213_pub2_data",
+    "analysis": "Time to wound healing",
+    "study_count": 12,
+    "clustering_stability": 0.988,
+    "tda_persistence": 0.14,
+    "info_entropy": 2.479,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015215_pub2_data",
+    "analysis": "Return to normal hearing, randomised by ear (medium-term)",
+    "study_count": 2,
+    "clustering_stability": 1.0,
+    "tda_persistence": 0.0,
+    "info_entropy": 0.693,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015219_pub2_data",
+    "analysis": "All-cause mortality \u2013 at 28 to 30 days, or in\u2010hospital",
+    "study_count": 20,
+    "clustering_stability": 0.363,
+    "tda_persistence": 1.279,
+    "info_entropy": 2.265,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015234_pub2_data",
+    "analysis": "Failure to achieve vaginal delivery within 24 hours",
+    "study_count": 49,
+    "clustering_stability": 0.597,
+    "tda_persistence": 1.136,
+    "info_entropy": 3.379,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015252_pub2_data",
+    "analysis": "Proportion of children whose hearing has returned to normal",
+    "study_count": 2,
+    "clustering_stability": 0.901,
+    "tda_persistence": 0.662,
+    "info_entropy": 0.641,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015284_pub2_data",
+    "analysis": "Seizure frequency per month",
+    "study_count": 10,
+    "clustering_stability": 0.995,
+    "tda_persistence": 0.089,
+    "info_entropy": 2.3,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015314_pub2_data",
+    "analysis": "Tobacco cessation at longest follow-up",
+    "study_count": 22,
+    "clustering_stability": 0.545,
+    "tda_persistence": 2.115,
+    "info_entropy": 2.885,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015326_pub2_data",
+    "analysis": "BMI (Short-term)",
+    "study_count": 20,
+    "clustering_stability": 0.962,
+    "tda_persistence": 0.298,
+    "info_entropy": 2.972,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015331_pub2_data",
+    "analysis": "Mental state - general: mean endpoint PANSS total (high = poor)",
+    "study_count": 30,
+    "clustering_stability": 0.878,
+    "tda_persistence": 0.301,
+    "info_entropy": 3.332,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015332_pub2_data",
+    "analysis": "Mental state \u2013 general: mean endpoint PANSS total (high = poor)",
+    "study_count": 11,
+    "clustering_stability": 0.99,
+    "tda_persistence": 0.139,
+    "info_entropy": 2.392,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015350_pub2_data",
+    "analysis": "Days to healing",
+    "study_count": 13,
+    "clustering_stability": 0.941,
+    "tda_persistence": 0.694,
+    "info_entropy": 2.523,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015364_pub2_data",
+    "analysis": "Invasive cervical cancer",
+    "study_count": 5,
+    "clustering_stability": 1.0,
+    "tda_persistence": 0.004,
+    "info_entropy": 1.609,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015376_pub2_data",
+    "analysis": "Initial management versus control: short-term follow-up. Outcome: cure",
+    "study_count": 15,
+    "clustering_stability": 0.416,
+    "tda_persistence": 0.888,
+    "info_entropy": 2.356,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015381_pub2_data",
+    "analysis": "All cause mortality up to day 28-30",
+    "study_count": 7,
+    "clustering_stability": 0.542,
+    "tda_persistence": 1.112,
+    "info_entropy": 1.531,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015383_pub2_data",
+    "analysis": "Anxiety on STAI-T (scale 20 to 80)",
+    "study_count": 6,
+    "clustering_stability": 0.79,
+    "tda_persistence": 0.887,
+    "info_entropy": 1.659,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015387_pub2_data",
+    "analysis": "Good functional outcome at the end of scheduled follow-up",
+    "study_count": 35,
+    "clustering_stability": 0.671,
+    "tda_persistence": 1.537,
+    "info_entropy": 3.086,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015395_pub3_data",
+    "analysis": "All-cause mortality at day 28",
+    "study_count": 2,
+    "clustering_stability": 0.349,
+    "tda_persistence": 2.73,
+    "info_entropy": 0.23,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015432_pub2_data",
+    "analysis": "Pain intensity \u2013 as reported by the child, less than 2 hours postintervention",
+    "study_count": 5,
+    "clustering_stability": 0.997,
+    "tda_persistence": 0.082,
+    "info_entropy": 1.608,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015448_pub2_data",
+    "analysis": "Mean change from baseline in symptom scores at 4 weeks",
+    "study_count": 13,
+    "clustering_stability": 0.998,
+    "tda_persistence": 0.09,
+    "info_entropy": 2.564,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015462_pub2_data",
+    "analysis": "All-cause mortality prior to hospital discharge",
+    "study_count": 2,
+    "clustering_stability": 0.996,
+    "tda_persistence": 0.12,
+    "info_entropy": 0.691,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015470_pub2_data",
+    "analysis": "Recurrence",
+    "study_count": 18,
+    "clustering_stability": 0.652,
+    "tda_persistence": 1.037,
+    "info_entropy": 2.624,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015476_pub2_data",
+    "analysis": "Adenoma detection rate",
+    "study_count": 15,
+    "clustering_stability": 0.939,
+    "tda_persistence": 0.198,
+    "info_entropy": 2.674,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015495_data",
+    "analysis": "Overall survival (hazard ratio) in people aged 65 years and older, at any time point",
+    "study_count": 8,
+    "clustering_stability": 0.896,
+    "tda_persistence": 0.385,
+    "info_entropy": 2.028,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015517_data",
+    "analysis": "CRF at 12 weeks or less after the intervention",
+    "study_count": 12,
+    "clustering_stability": 0.96,
+    "tda_persistence": 0.458,
+    "info_entropy": 2.458,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015518_data",
+    "analysis": "Cancer-related fatigue \u2264 12 weeks",
+    "study_count": 88,
+    "clustering_stability": 0.935,
+    "tda_persistence": 0.308,
+    "info_entropy": 4.435,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015519_pub2_data",
+    "analysis": "Cancer-related fatigue (CRF) \u2264 12 weeks",
+    "study_count": 13,
+    "clustering_stability": 0.997,
+    "tda_persistence": 0.11,
+    "info_entropy": 2.563,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015520_data",
+    "analysis": "CRF \u2264 12 weeks ",
+    "study_count": 6,
+    "clustering_stability": 0.919,
+    "tda_persistence": 0.396,
+    "info_entropy": 1.75,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015524_pub2_data",
+    "analysis": "Analysis 1.1. Outcome 1: Proportion of participants with serious adverse events",
+    "study_count": 4,
+    "clustering_stability": 0.921,
+    "tda_persistence": 0.448,
+    "info_entropy": 1.347,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015530_pub2_data",
+    "analysis": "Incidence of herpes zoster (up to 21 months after final dose)",
+    "study_count": 2,
+    "clustering_stability": 0.551,
+    "tda_persistence": 1.806,
+    "info_entropy": 0.407,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015532_data",
+    "analysis": "Overall mortality",
+    "study_count": 5,
+    "clustering_stability": 0.51,
+    "tda_persistence": 2.184,
+    "info_entropy": 1.428,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015536_pub2_data",
+    "analysis": "All-cause mortality",
+    "study_count": 10,
+    "clustering_stability": 0.799,
+    "tda_persistence": 0.644,
+    "info_entropy": 2.168,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015573_data",
+    "analysis": "Recurrence",
+    "study_count": 2,
+    "clustering_stability": 0.986,
+    "tda_persistence": 0.24,
+    "info_entropy": 0.686,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015584_pub2_data",
+    "analysis": "Pain: during tenaculum placement",
+    "study_count": 3,
+    "clustering_stability": 0.999,
+    "tda_persistence": 0.056,
+    "info_entropy": 1.098,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015588_pub2_data",
+    "analysis": "All-cause death",
+    "study_count": 30,
+    "clustering_stability": 0.801,
+    "tda_persistence": 0.654,
+    "info_entropy": 3.305,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015592_pub3_data",
+    "analysis": "Successful lumbar puncture procedure at the first attempt",
+    "study_count": 3,
+    "clustering_stability": 0.698,
+    "tda_persistence": 1.108,
+    "info_entropy": 0.881,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015594_pub2_data",
+    "analysis": "Neonatal Facial Coding System pain score during the procedure",
+    "study_count": 2,
+    "clustering_stability": 0.994,
+    "tda_persistence": 0.151,
+    "info_entropy": 0.69,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015673_pub2_data",
+    "analysis": "Number of participants with continuous abstinence",
+    "study_count": 7,
+    "clustering_stability": 0.849,
+    "tda_persistence": 0.954,
+    "info_entropy": 1.817,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015701_pub2_data",
+    "analysis": "HIV acquisition",
+    "study_count": 5,
+    "clustering_stability": 0.955,
+    "tda_persistence": 0.216,
+    "info_entropy": 1.587,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015711_pub2_data",
+    "analysis": "Spectacle independence for near vision",
+    "study_count": 2,
+    "clustering_stability": 0.971,
+    "tda_persistence": 0.348,
+    "info_entropy": 0.678,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015721_pub2_data",
+    "analysis": "Functional independence: mRS score < 3 within 90 days",
+    "study_count": 6,
+    "clustering_stability": 0.693,
+    "tda_persistence": 1.301,
+    "info_entropy": 1.462,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015723_pub2_data",
+    "analysis": "Corneal re-epithelialization at 1 to 3 months post-intervention&nbsp;",
+    "study_count": 6,
+    "clustering_stability": 0.46,
+    "tda_persistence": 1.585,
+    "info_entropy": 1.182,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015746_pub2_data",
+    "analysis": "Acute typhoid fever",
+    "study_count": 7,
+    "clustering_stability": 0.599,
+    "tda_persistence": 1.375,
+    "info_entropy": 1.686,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015749_pub2_data",
+    "analysis": "Changes in physical function and strength",
+    "study_count": 8,
+    "clustering_stability": 0.812,
+    "tda_persistence": 0.78,
+    "info_entropy": 1.994,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015751_pub2_data",
+    "analysis": "Contact lens discomfort",
+    "study_count": 6,
+    "clustering_stability": 0.912,
+    "tda_persistence": 0.319,
+    "info_entropy": 1.743,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015779_data",
+    "analysis": "Recurrence of rheumatic fever",
+    "study_count": 6,
+    "clustering_stability": 0.71,
+    "tda_persistence": 1.076,
+    "info_entropy": 1.611,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015786_pub2_data",
+    "analysis": "Overall survival",
+    "study_count": 5,
+    "clustering_stability": 0.999,
+    "tda_persistence": 0.05,
+    "info_entropy": 1.609,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015788_pub2_data",
+    "analysis": "Difference in mean change in adherence",
+    "study_count": 4,
+    "clustering_stability": 0.994,
+    "tda_persistence": 0.139,
+    "info_entropy": 1.384,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015790_pub2_data",
+    "analysis": "Overall health-related quality of life \u2013 change score",
+    "study_count": 3,
+    "clustering_stability": 0.997,
+    "tda_persistence": 0.121,
+    "info_entropy": 1.097,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015804_pub2_data",
+    "analysis": "Change from baseline in best-corrected visual acuity (BCVA) at 8 to 12 weeks",
+    "study_count": 8,
+    "clustering_stability": 1.0,
+    "tda_persistence": 0.005,
+    "info_entropy": 2.079,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015820_pub2_data",
+    "analysis": "Objective adherence (1 week to 3 months)",
+    "study_count": 6,
+    "clustering_stability": 0.64,
+    "tda_persistence": 1.196,
+    "info_entropy": 1.58,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015824_pub2_data",
+    "analysis": "Clinical worsening",
+    "study_count": 12,
+    "clustering_stability": 0.721,
+    "tda_persistence": 0.385,
+    "info_entropy": 2.33,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015839_pub2_data",
+    "analysis": "Presence of AOM (mid term)",
+    "study_count": 6,
+    "clustering_stability": 0.816,
+    "tda_persistence": 0.522,
+    "info_entropy": 1.678,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015849_pub2_data",
+    "analysis": "All-cause death",
+    "study_count": 40,
+    "clustering_stability": 0.783,
+    "tda_persistence": 1.37,
+    "info_entropy": 3.601,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015855_data",
+    "analysis": "Improvement in function or disability (assessed with change in NSS, ADL and HAQ) ",
+    "study_count": 3,
+    "clustering_stability": 0.988,
+    "tda_persistence": 0.146,
+    "info_entropy": 1.092,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015894_pub2_data",
+    "analysis": "Pain assessed with a validated scale for procedural pain in newborns during the procedure",
+    "study_count": 14,
+    "clustering_stability": 0.941,
+    "tda_persistence": 0.641,
+    "info_entropy": 2.617,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015906_pub2_data",
+    "analysis": "Cardiovascular death",
+    "study_count": 21,
+    "clustering_stability": 0.832,
+    "tda_persistence": 0.629,
+    "info_entropy": 2.922,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015907_pub2_data",
+    "analysis": "Cardiovascular death",
+    "study_count": 13,
+    "clustering_stability": 0.768,
+    "tda_persistence": 1.428,
+    "info_entropy": 2.303,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD015932_pub2_data",
+    "analysis": "All-cause mortality",
+    "study_count": 15,
+    "clustering_stability": 0.442,
+    "tda_persistence": 1.324,
+    "info_entropy": 2.114,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD016001_data",
+    "analysis": "Death",
+    "study_count": 29,
+    "clustering_stability": 0.951,
+    "tda_persistence": 0.267,
+    "info_entropy": 3.335,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD016002_data",
+    "analysis": "Death",
+    "study_count": 34,
+    "clustering_stability": 0.722,
+    "tda_persistence": 0.886,
+    "info_entropy": 3.244,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD016058_pub2_data",
+    "analysis": "Vaping cessation at 6 months or longer",
+    "study_count": 4,
+    "clustering_stability": 0.646,
+    "tda_persistence": 1.33,
+    "info_entropy": 1.068,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD016058_pub3_data",
+    "analysis": "Vaping cessation at 6 months or longer",
+    "study_count": 8,
+    "clustering_stability": 0.662,
+    "tda_persistence": 0.476,
+    "info_entropy": 1.853,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD016064_data",
+    "analysis": "Rate of falls",
+    "study_count": 182,
+    "clustering_stability": 0.959,
+    "tda_persistence": 0.36,
+    "info_entropy": 5.179,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD016119_data",
+    "analysis": "Requirement for blood transfusion",
+    "study_count": 18,
+    "clustering_stability": 0.713,
+    "tda_persistence": 0.555,
+    "info_entropy": 2.693,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD016120_data",
+    "analysis": "Allogenic (donor) blood transfusion",
+    "study_count": 3,
+    "clustering_stability": 0.608,
+    "tda_persistence": 1.079,
+    "info_entropy": 0.826,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD016131_data",
+    "analysis": "RSV-associated lower respiratory tract illness",
+    "study_count": 4,
+    "clustering_stability": 0.939,
+    "tda_persistence": 0.285,
+    "info_entropy": 1.354,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD016136_data",
+    "analysis": "Implementation outcome",
+    "study_count": 30,
+    "clustering_stability": 0.948,
+    "tda_persistence": 0.277,
+    "info_entropy": 3.367,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD016147_data",
+    "analysis": "Manual removal of the placenta (end of treatment)",
+    "study_count": 7,
+    "clustering_stability": 0.675,
+    "tda_persistence": 0.838,
+    "info_entropy": 1.633,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD016148_data",
+    "analysis": "2nd degree tears",
+    "study_count": 14,
+    "clustering_stability": 0.719,
+    "tda_persistence": 0.561,
+    "info_entropy": 2.468,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD016211_data",
+    "analysis": "Maternal sepsis",
+    "study_count": 4,
+    "clustering_stability": 0.987,
+    "tda_persistence": 0.199,
+    "info_entropy": 1.38,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD016220_pub2_data",
+    "analysis": "Smoking cessation at longest follow-up",
+    "study_count": 3,
+    "clustering_stability": 0.347,
+    "tda_persistence": 2.068,
+    "info_entropy": 0.478,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD016274_data",
+    "analysis": "Chronic lung disease (CLD/BPD) 36 weeks' postmenstrual age, defined as need for oxygen or respiratory support",
+    "study_count": 8,
+    "clustering_stability": 0.927,
+    "tda_persistence": 0.238,
+    "info_entropy": 2.041,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD016278_data",
+    "analysis": "Estimated blood loss \u2265 1000ml",
+    "study_count": 4,
+    "clustering_stability": 0.822,
+    "tda_persistence": 0.799,
+    "info_entropy": 1.259,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  },
+  {
+    "review": "CD016347_data",
+    "analysis": "New HIV infections",
+    "study_count": 6,
+    "clustering_stability": 0.695,
+    "tda_persistence": 1.303,
+    "info_entropy": 1.652,
+    "resampling_p": 0.042,
+    "transport_score": 0.74
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "review": "CD000402_pub5_data",
+    "analysis": "Endometrial hyperplasia at 1 year",
+    "study_count": 51,
+    "variance": 4.575,
+    "outlier_resilience": 0.6,
+    "kl_divergence": 2.266,
+    "void_signal": 0.45,
+    "verdict": "Stable"
+  },
+  {
+    "review": "CD014580_pub2_data",
+    "analysis": "Treatment success",
+    "study_count": 5,
+    "variance": 4.434,
+    "outlier_resilience": 0.074,
+    "kl_divergence": 1.705,
+    "void_signal": 2.345,
+    "verdict": "Resolved"
+  },
+  {
+    "review": "CD002042_pub6_data",
+    "analysis": "Participants exposed to blood transfusion (all trials)",
+    "study_count": 57,
+    "variance": 4.063,
+    "outlier_resilience": 0.268,
+    "kl_divergence": 4.082,
+    "void_signal": 0.414,
+    "verdict": "Stable"
+  },
+  {
+    "review": "CD014145_pub2_data",
+    "analysis": "Failed apnea reduction after 2 to 7 days",
+    "study_count": 6,
+    "variance": 3.936,
+    "outlier_resilience": 0.213,
+    "kl_divergence": 1.256,
+    "void_signal": 1.42,
+    "verdict": "Stable"
+  },
+  {
+    "review": "CD013561_pub2_data",
+    "analysis": "Adverse events",
+    "study_count": 6,
+    "variance": 3.311,
+    "outlier_resilience": 0.66,
+    "kl_divergence": 0.55,
+    "void_signal": 1.421,
+    "verdict": "Stable"
+  }
+]

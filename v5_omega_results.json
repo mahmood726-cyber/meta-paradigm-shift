@@ -1,0 +1,4712 @@
+[
+  {
+    "review": "CD000028_pub4_data",
+    "study_count": 36,
+    "total_patients": 61638,
+    "ricci_stability": 0.715,
+    "frontier_signal": 0.053,
+    "research_exergy": 12.109,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD000143_pub2_data",
+    "study_count": 47,
+    "total_patients": 3281,
+    "ricci_stability": 0.822,
+    "frontier_signal": 0.101,
+    "research_exergy": 16.495,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD000214_pub3_data",
+    "study_count": 77,
+    "total_patients": 69558,
+    "ricci_stability": 0.681,
+    "frontier_signal": 0.048,
+    "research_exergy": 11.978,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD000219_pub5_data",
+    "study_count": 27,
+    "total_patients": 6860,
+    "ricci_stability": 0.692,
+    "frontier_signal": 0.109,
+    "research_exergy": 15.118,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD000247_pub4_data",
+    "study_count": 6,
+    "total_patients": 1147,
+    "ricci_stability": 0.757,
+    "frontier_signal": 0.219,
+    "research_exergy": 18.955,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD000402_pub5_data",
+    "study_count": 51,
+    "total_patients": 20746,
+    "ricci_stability": 0.917,
+    "frontier_signal": 0.121,
+    "research_exergy": 13.435,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD000478_pub5_data",
+    "study_count": 13,
+    "total_patients": 517,
+    "ricci_stability": 0.829,
+    "frontier_signal": 0.18,
+    "research_exergy": 21.368,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD000512_pub3_data",
+    "study_count": 3,
+    "total_patients": 3041,
+    "ricci_stability": 0.716,
+    "frontier_signal": 0.114,
+    "research_exergy": 16.652,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD000547_pub3_data",
+    "study_count": 13,
+    "total_patients": 884,
+    "ricci_stability": 0.64,
+    "frontier_signal": 0.045,
+    "research_exergy": 19.681,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD001059_pub6_data",
+    "study_count": 8,
+    "total_patients": 37368,
+    "ricci_stability": 0.746,
+    "frontier_signal": 0.17,
+    "research_exergy": 12.684,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD001155_pub3_data",
+    "study_count": 53,
+    "total_patients": 33190,
+    "ricci_stability": 0.791,
+    "frontier_signal": 0.02,
+    "research_exergy": 12.829,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD001321_pub7_data",
+    "study_count": 66,
+    "total_patients": 13485,
+    "ricci_stability": 0.795,
+    "frontier_signal": 0.05,
+    "research_exergy": 14.044,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD001396_pub4_data",
+    "study_count": 30,
+    "total_patients": 3400,
+    "ricci_stability": 0.791,
+    "frontier_signal": 0.024,
+    "research_exergy": 16.423,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD001431_pub6_data",
+    "study_count": 22,
+    "total_patients": 9379,
+    "ricci_stability": 0.826,
+    "frontier_signal": 0.128,
+    "research_exergy": 14.601,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD001533_pub7_data",
+    "study_count": 14,
+    "total_patients": 1682,
+    "ricci_stability": 0.903,
+    "frontier_signal": 0.102,
+    "research_exergy": 17.978,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD001552_pub3_data",
+    "study_count": 5,
+    "total_patients": 419,
+    "ricci_stability": 0.782,
+    "frontier_signal": 0.419,
+    "research_exergy": 22.11,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD001703_pub4_data",
+    "study_count": 8,
+    "total_patients": 1518,
+    "ricci_stability": 0.696,
+    "frontier_signal": 0.222,
+    "research_exergy": 18.23,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD001797_pub4_data",
+    "study_count": 7,
+    "total_patients": 345,
+    "ricci_stability": 0.798,
+    "frontier_signal": 0.199,
+    "research_exergy": 22.843,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD001837_pub4_data",
+    "study_count": 65,
+    "total_patients": 24249,
+    "ricci_stability": 0.862,
+    "frontier_signal": 0.035,
+    "research_exergy": 13.228,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD001909_pub4_data",
+    "study_count": 25,
+    "total_patients": 2717,
+    "ricci_stability": 0.876,
+    "frontier_signal": 0.069,
+    "research_exergy": 16.889,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD001920_pub4_data",
+    "study_count": 91,
+    "total_patients": 8420,
+    "ricci_stability": 0.754,
+    "frontier_signal": 0.014,
+    "research_exergy": 14.776,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD001939_pub5_data",
+    "study_count": 17,
+    "total_patients": 879,
+    "ricci_stability": 0.769,
+    "frontier_signal": 0.164,
+    "research_exergy": 19.698,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD002042_pub6_data",
+    "study_count": 57,
+    "total_patients": 28395,
+    "ricci_stability": 0.923,
+    "frontier_signal": 0.102,
+    "research_exergy": 13.024,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD002052_pub4_data",
+    "study_count": 2,
+    "total_patients": 106,
+    "ricci_stability": 0.714,
+    "frontier_signal": 0.103,
+    "research_exergy": 28.58,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD002112_pub2_data",
+    "study_count": 64,
+    "total_patients": 4929,
+    "ricci_stability": 0.857,
+    "frontier_signal": 0.016,
+    "research_exergy": 15.706,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD002115_pub6_data",
+    "study_count": 3,
+    "total_patients": 416,
+    "ricci_stability": 1.0,
+    "frontier_signal": 0.0,
+    "research_exergy": 22.136,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD002118_pub7_data",
+    "study_count": 3,
+    "total_patients": 2328,
+    "ricci_stability": 0.787,
+    "frontier_signal": 0.159,
+    "research_exergy": 17.225,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD002203_pub5_data",
+    "study_count": 19,
+    "total_patients": 1790,
+    "ricci_stability": 0.813,
+    "frontier_signal": 0.019,
+    "research_exergy": 17.829,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD002243_pub5_data",
+    "study_count": 75,
+    "total_patients": 23233,
+    "ricci_stability": 0.775,
+    "frontier_signal": 0.049,
+    "research_exergy": 13.284,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD002290_pub6_data",
+    "study_count": 54,
+    "total_patients": 3362,
+    "ricci_stability": 0.911,
+    "frontier_signal": 0.099,
+    "research_exergy": 16.446,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD002971_pub6_data",
+    "study_count": 11,
+    "total_patients": 2267,
+    "ricci_stability": 0.822,
+    "frontier_signal": 0.173,
+    "research_exergy": 17.284,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD002974_pub3_data",
+    "study_count": 3,
+    "total_patients": 370,
+    "ricci_stability": 0.775,
+    "frontier_signal": 0.417,
+    "research_exergy": 22.574,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD003129_pub2_data",
+    "study_count": 3,
+    "total_patients": 328,
+    "ricci_stability": 0.793,
+    "frontier_signal": 0.201,
+    "research_exergy": 23.042,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD003216_pub3_data",
+    "study_count": 11,
+    "total_patients": 6206,
+    "ricci_stability": 0.809,
+    "frontier_signal": 0.177,
+    "research_exergy": 15.292,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD003218_pub3_data",
+    "study_count": 3,
+    "total_patients": 120,
+    "ricci_stability": 0.702,
+    "frontier_signal": 0.036,
+    "research_exergy": 27.847,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD003331_pub6_data",
+    "study_count": 36,
+    "total_patients": 3971,
+    "ricci_stability": 0.917,
+    "frontier_signal": 0.071,
+    "research_exergy": 16.116,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD003333_pub4_data",
+    "study_count": 5,
+    "total_patients": 4727,
+    "ricci_stability": 0.752,
+    "frontier_signal": 0.093,
+    "research_exergy": 15.784,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD003357_pub5_data",
+    "study_count": 10,
+    "total_patients": 1542,
+    "ricci_stability": 0.829,
+    "frontier_signal": 0.188,
+    "research_exergy": 18.191,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD003376_pub4_data",
+    "study_count": 10,
+    "total_patients": 780,
+    "ricci_stability": 0.711,
+    "frontier_signal": 0.0,
+    "research_exergy": 20.051,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD003414_pub4_data",
+    "study_count": 19,
+    "total_patients": 4468,
+    "ricci_stability": 0.745,
+    "frontier_signal": 0.074,
+    "research_exergy": 15.889,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD003429_pub5_data",
+    "study_count": 3,
+    "total_patients": 132,
+    "ricci_stability": 0.708,
+    "frontier_signal": 0.034,
+    "research_exergy": 27.309,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD003451_pub3_data",
+    "study_count": 19,
+    "total_patients": 713,
+    "ricci_stability": 0.807,
+    "frontier_signal": 0.034,
+    "research_exergy": 20.324,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD003477_pub5_data",
+    "study_count": 21,
+    "total_patients": 710,
+    "ricci_stability": 0.876,
+    "frontier_signal": 0.049,
+    "research_exergy": 20.338,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD003511_pub6_data",
+    "study_count": 8,
+    "total_patients": 1276,
+    "ricci_stability": 0.817,
+    "frontier_signal": 0.138,
+    "research_exergy": 18.672,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD003519_pub5_data",
+    "study_count": 46,
+    "total_patients": 6625,
+    "ricci_stability": 0.755,
+    "frontier_signal": 0.089,
+    "research_exergy": 15.178,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD003594_pub7_data",
+    "study_count": 18,
+    "total_patients": 479,
+    "ricci_stability": 0.856,
+    "frontier_signal": 0.143,
+    "research_exergy": 21.632,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD003598_pub3_data",
+    "study_count": 51,
+    "total_patients": 6400,
+    "ricci_stability": 0.826,
+    "frontier_signal": 0.059,
+    "research_exergy": 15.238,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD003774_pub5_data",
+    "study_count": 48,
+    "total_patients": 6822,
+    "ricci_stability": 0.835,
+    "frontier_signal": 0.068,
+    "research_exergy": 15.128,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD003833_pub5_data",
+    "study_count": 6,
+    "total_patients": 323,
+    "ricci_stability": 0.743,
+    "frontier_signal": 0.008,
+    "research_exergy": 23.103,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD003962_pub3_data",
+    "study_count": 5,
+    "total_patients": 414,
+    "ricci_stability": 0.79,
+    "frontier_signal": 0.336,
+    "research_exergy": 22.154,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD004143_pub6_data",
+    "study_count": 9,
+    "total_patients": 36038,
+    "ricci_stability": 0.699,
+    "frontier_signal": 0.115,
+    "research_exergy": 12.728,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD004184_pub3_data",
+    "study_count": 2,
+    "total_patients": 1470,
+    "ricci_stability": 1.0,
+    "frontier_signal": 0.0,
+    "research_exergy": 18.31,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD004307_pub7_data",
+    "study_count": 42,
+    "total_patients": 18309,
+    "ricci_stability": 0.906,
+    "frontier_signal": 0.061,
+    "research_exergy": 13.606,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD004372_pub3_data",
+    "study_count": 2,
+    "total_patients": 160,
+    "ricci_stability": 0.714,
+    "frontier_signal": 0.014,
+    "research_exergy": 26.282,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD004406_pub6_data",
+    "study_count": 14,
+    "total_patients": 4541,
+    "ricci_stability": 0.813,
+    "frontier_signal": 0.074,
+    "research_exergy": 15.859,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD004417_pub6_data",
+    "study_count": 4,
+    "total_patients": 825,
+    "ricci_stability": 0.725,
+    "frontier_signal": 0.337,
+    "research_exergy": 19.884,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD004508_pub5_data",
+    "study_count": 4,
+    "total_patients": 420,
+    "ricci_stability": 0.785,
+    "frontier_signal": 0.235,
+    "research_exergy": 22.101,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD004661_pub4_data",
+    "study_count": 37,
+    "total_patients": 35062,
+    "ricci_stability": 0.701,
+    "frontier_signal": 0.037,
+    "research_exergy": 12.762,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD004667_pub6_data",
+    "study_count": 60,
+    "total_patients": 71456,
+    "ricci_stability": 0.836,
+    "frontier_signal": 0.013,
+    "research_exergy": 11.949,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD004703_pub3_data",
+    "study_count": 19,
+    "total_patients": 1769,
+    "ricci_stability": 0.711,
+    "frontier_signal": 0.095,
+    "research_exergy": 17.857,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD004736_pub6_data",
+    "study_count": 38,
+    "total_patients": 31266,
+    "ricci_stability": 0.891,
+    "frontier_signal": 0.081,
+    "research_exergy": 12.903,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD004871_pub5_data",
+    "study_count": 26,
+    "total_patients": 1549,
+    "ricci_stability": 0.744,
+    "frontier_signal": 0.014,
+    "research_exergy": 18.18,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD004904_pub4_data",
+    "study_count": 4,
+    "total_patients": 976,
+    "ricci_stability": 0.738,
+    "frontier_signal": 0.294,
+    "research_exergy": 19.399,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD004925_pub4_data",
+    "study_count": 32,
+    "total_patients": 5434,
+    "ricci_stability": 0.79,
+    "frontier_signal": 0.126,
+    "research_exergy": 15.528,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD004953_pub5_data",
+    "study_count": 6,
+    "total_patients": 649,
+    "ricci_stability": 0.771,
+    "frontier_signal": 0.121,
+    "research_exergy": 20.619,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD004992_pub4_data",
+    "study_count": 4,
+    "total_patients": 271,
+    "ricci_stability": 0.792,
+    "frontier_signal": 0.189,
+    "research_exergy": 23.824,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD005133_pub4_data",
+    "study_count": 19,
+    "total_patients": 1673,
+    "ricci_stability": 0.86,
+    "frontier_signal": 0.183,
+    "research_exergy": 17.991,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD005187_pub6_data",
+    "study_count": 4,
+    "total_patients": 1245,
+    "ricci_stability": 0.781,
+    "frontier_signal": 0.14,
+    "research_exergy": 18.737,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD005343_pub7_data",
+    "study_count": 4,
+    "total_patients": 1700,
+    "ricci_stability": 0.775,
+    "frontier_signal": 0.009,
+    "research_exergy": 17.953,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD005495_pub5_data",
+    "study_count": 110,
+    "total_patients": 13557,
+    "ricci_stability": 0.425,
+    "frontier_signal": 0.031,
+    "research_exergy": 14.036,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD005566_pub4_data",
+    "study_count": 25,
+    "total_patients": 14962,
+    "ricci_stability": 0.845,
+    "frontier_signal": 0.112,
+    "research_exergy": 13.892,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD005582_pub5_data",
+    "study_count": 2,
+    "total_patients": 114,
+    "ricci_stability": 0.714,
+    "frontier_signal": 0.161,
+    "research_exergy": 28.146,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD005595_pub4_data",
+    "study_count": 5,
+    "total_patients": 911,
+    "ricci_stability": 0.757,
+    "frontier_signal": 0.026,
+    "research_exergy": 19.595,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD005951_pub5_data",
+    "study_count": 13,
+    "total_patients": 4327,
+    "ricci_stability": 0.821,
+    "frontier_signal": 0.11,
+    "research_exergy": 15.95,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD006023_pub4_data",
+    "study_count": 73,
+    "total_patients": 15725,
+    "ricci_stability": 0.88,
+    "frontier_signal": 0.046,
+    "research_exergy": 13.821,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD006027_pub3_data",
+    "study_count": 5,
+    "total_patients": 677,
+    "ricci_stability": 0.787,
+    "frontier_signal": 0.024,
+    "research_exergy": 20.486,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD006124_pub3_data",
+    "study_count": 8,
+    "total_patients": 842,
+    "ricci_stability": 0.658,
+    "frontier_signal": 0.078,
+    "research_exergy": 19.823,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD006140_pub3_data",
+    "study_count": 9,
+    "total_patients": 1561,
+    "ricci_stability": 0.769,
+    "frontier_signal": 0.212,
+    "research_exergy": 18.161,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD006182_pub3_data",
+    "study_count": 3,
+    "total_patients": 590,
+    "ricci_stability": 0.745,
+    "frontier_signal": 0.23,
+    "research_exergy": 20.927,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD006185_pub6_data",
+    "study_count": 51,
+    "total_patients": 2200,
+    "ricci_stability": 0.867,
+    "frontier_signal": 0.058,
+    "research_exergy": 17.352,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD006257_pub2_data",
+    "study_count": 74,
+    "total_patients": 19841,
+    "ricci_stability": 0.866,
+    "frontier_signal": 0.043,
+    "research_exergy": 13.496,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD006268_pub3_data",
+    "study_count": 10,
+    "total_patients": 2345,
+    "ricci_stability": 0.67,
+    "frontier_signal": 0.209,
+    "research_exergy": 17.209,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD006273_pub4_data",
+    "study_count": 2,
+    "total_patients": 246,
+    "ricci_stability": 0.714,
+    "frontier_signal": 0.406,
+    "research_exergy": 24.24,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD006404_pub5_data",
+    "study_count": 15,
+    "total_patients": 5591,
+    "ricci_stability": 0.854,
+    "frontier_signal": 0.155,
+    "research_exergy": 15.477,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD006475_pub3_data",
+    "study_count": 4,
+    "total_patients": 954,
+    "ricci_stability": 0.81,
+    "frontier_signal": 0.18,
+    "research_exergy": 19.463,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD006515_pub2_data",
+    "study_count": 2,
+    "total_patients": 109,
+    "ricci_stability": 0.714,
+    "frontier_signal": 0.205,
+    "research_exergy": 28.412,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD006536_pub5_data",
+    "study_count": 140,
+    "total_patients": 12602,
+    "ricci_stability": 0.92,
+    "frontier_signal": 0.024,
+    "research_exergy": 14.145,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD006606_pub5_data",
+    "study_count": 2,
+    "total_patients": 739,
+    "ricci_stability": 0.714,
+    "frontier_signal": 0.281,
+    "research_exergy": 20.214,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD006632_pub3_data",
+    "study_count": 11,
+    "total_patients": 12132,
+    "ricci_stability": 0.788,
+    "frontier_signal": 0.053,
+    "research_exergy": 14.202,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD006680_pub4_data",
+    "study_count": 6,
+    "total_patients": 300,
+    "ricci_stability": 0.793,
+    "frontier_signal": 0.325,
+    "research_exergy": 23.401,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD006689_pub3_data",
+    "study_count": 8,
+    "total_patients": 3923,
+    "ricci_stability": 0.723,
+    "frontier_signal": 0.134,
+    "research_exergy": 16.139,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD006712_pub3_data",
+    "study_count": 8,
+    "total_patients": 1166,
+    "ricci_stability": 0.785,
+    "frontier_signal": 0.02,
+    "research_exergy": 18.911,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD006714_pub3_data",
+    "study_count": 3,
+    "total_patients": 275,
+    "ricci_stability": 0.726,
+    "frontier_signal": 0.25,
+    "research_exergy": 23.762,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD006742_pub3_data",
+    "study_count": 5,
+    "total_patients": 9128,
+    "ricci_stability": 0.711,
+    "frontier_signal": 0.224,
+    "research_exergy": 14.645,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD006742_pub4_data",
+    "study_count": 5,
+    "total_patients": 9128,
+    "ricci_stability": 0.711,
+    "frontier_signal": 0.224,
+    "research_exergy": 14.645,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD006839_pub5_data",
+    "study_count": 5,
+    "total_patients": 360,
+    "ricci_stability": 0.724,
+    "frontier_signal": 0.134,
+    "research_exergy": 22.678,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD006913_pub3_data",
+    "study_count": 24,
+    "total_patients": 1726,
+    "ricci_stability": 0.799,
+    "frontier_signal": 0.017,
+    "research_exergy": 17.916,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD006919_pub5_data",
+    "study_count": 5,
+    "total_patients": 381,
+    "ricci_stability": 0.718,
+    "frontier_signal": 0.264,
+    "research_exergy": 22.463,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD006942_pub4_data",
+    "study_count": 17,
+    "total_patients": 3660,
+    "ricci_stability": 0.906,
+    "frontier_signal": 0.077,
+    "research_exergy": 16.276,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD006982_pub5_data",
+    "study_count": 3,
+    "total_patients": 340,
+    "ricci_stability": 0.702,
+    "frontier_signal": 0.015,
+    "research_exergy": 22.9,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD007024_pub3_data",
+    "study_count": 15,
+    "total_patients": 971,
+    "ricci_stability": 0.821,
+    "frontier_signal": 0.017,
+    "research_exergy": 19.413,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD007026_pub7_data",
+    "study_count": 7,
+    "total_patients": 1693,
+    "ricci_stability": 0.834,
+    "frontier_signal": 0.177,
+    "research_exergy": 17.963,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD007079_pub4_data",
+    "study_count": 11,
+    "total_patients": 15383,
+    "ricci_stability": 0.756,
+    "frontier_signal": 0.148,
+    "research_exergy": 13.852,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD007110_pub4_data",
+    "study_count": 17,
+    "total_patients": 7117,
+    "ricci_stability": 0.642,
+    "frontier_signal": 0.058,
+    "research_exergy": 15.056,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD007130_pub5_data",
+    "study_count": 14,
+    "total_patients": 1667,
+    "ricci_stability": 0.779,
+    "frontier_signal": 0.114,
+    "research_exergy": 18.0,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD007131_pub5_data",
+    "study_count": 31,
+    "total_patients": 7218,
+    "ricci_stability": 0.82,
+    "frontier_signal": 0.075,
+    "research_exergy": 15.032,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD007156_pub3_data",
+    "study_count": 46,
+    "total_patients": 2962,
+    "ricci_stability": 0.679,
+    "frontier_signal": 0.033,
+    "research_exergy": 16.706,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD007310_pub3_data",
+    "study_count": 14,
+    "total_patients": 2337,
+    "ricci_stability": 0.698,
+    "frontier_signal": 0.024,
+    "research_exergy": 17.217,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD007374_pub3_data",
+    "study_count": 7,
+    "total_patients": 827,
+    "ricci_stability": 0.786,
+    "frontier_signal": 0.163,
+    "research_exergy": 19.876,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD007491_pub3_data",
+    "study_count": 3,
+    "total_patients": 426,
+    "ricci_stability": 0.702,
+    "frontier_signal": 0.138,
+    "research_exergy": 22.05,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD007569_pub4_data",
+    "study_count": 13,
+    "total_patients": 994,
+    "ricci_stability": 0.775,
+    "frontier_signal": 0.137,
+    "research_exergy": 19.347,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD007572_pub4_data",
+    "study_count": 10,
+    "total_patients": 2166,
+    "ricci_stability": 0.855,
+    "frontier_signal": 0.126,
+    "research_exergy": 17.387,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD007674_pub3_data",
+    "study_count": 30,
+    "total_patients": 1726,
+    "ricci_stability": 0.82,
+    "frontier_signal": 0.043,
+    "research_exergy": 17.916,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD007693_pub3_data",
+    "study_count": 52,
+    "total_patients": 225,
+    "ricci_stability": 0.407,
+    "frontier_signal": 0.006,
+    "research_exergy": 24.638,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD007784_pub3_data",
+    "study_count": 16,
+    "total_patients": 39384,
+    "ricci_stability": 0.753,
+    "frontier_signal": 0.129,
+    "research_exergy": 12.622,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD007798_pub6_data",
+    "study_count": 10,
+    "total_patients": 10226,
+    "ricci_stability": 0.621,
+    "frontier_signal": 0.088,
+    "research_exergy": 14.465,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD007837_pub3_data",
+    "study_count": 11,
+    "total_patients": 508,
+    "ricci_stability": 0.59,
+    "frontier_signal": 0.015,
+    "research_exergy": 21.428,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD007859_pub5_data",
+    "study_count": 4,
+    "total_patients": 96,
+    "ricci_stability": 1.0,
+    "frontier_signal": 0.0,
+    "research_exergy": 29.193,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD007872_pub4_data",
+    "study_count": 3,
+    "total_patients": 18897,
+    "ricci_stability": 0.733,
+    "frontier_signal": 0.06,
+    "research_exergy": 13.563,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD007895_pub3_data",
+    "study_count": 4,
+    "total_patients": 792,
+    "ricci_stability": 0.814,
+    "frontier_signal": 0.054,
+    "research_exergy": 20.005,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD007896_pub4_data",
+    "study_count": 425,
+    "total_patients": 78781,
+    "ricci_stability": 0.838,
+    "frontier_signal": 0.005,
+    "research_exergy": 11.845,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD008063_pub3_data",
+    "study_count": 148,
+    "total_patients": 25278,
+    "ricci_stability": 0.719,
+    "frontier_signal": 0.007,
+    "research_exergy": 13.174,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD008145_pub4_data",
+    "study_count": 7,
+    "total_patients": 4930,
+    "ricci_stability": 0.725,
+    "frontier_signal": 0.077,
+    "research_exergy": 15.706,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD008165_pub5_data",
+    "study_count": 8,
+    "total_patients": 963,
+    "ricci_stability": 0.782,
+    "frontier_signal": 0.026,
+    "research_exergy": 19.436,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD008176_pub3_data",
+    "study_count": 24,
+    "total_patients": 11501,
+    "ricci_stability": 0.812,
+    "frontier_signal": 0.104,
+    "research_exergy": 14.283,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD008309_pub3_data",
+    "study_count": 8,
+    "total_patients": 465,
+    "ricci_stability": 0.672,
+    "frontier_signal": 0.147,
+    "research_exergy": 21.736,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD008349_pub5_data",
+    "study_count": 90,
+    "total_patients": 3699,
+    "ricci_stability": 0.62,
+    "frontier_signal": 0.016,
+    "research_exergy": 16.255,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD008469_pub3_data",
+    "study_count": 12,
+    "total_patients": 1490,
+    "ricci_stability": 0.842,
+    "frontier_signal": 0.128,
+    "research_exergy": 18.276,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD008493_pub5_data",
+    "study_count": 6,
+    "total_patients": 5266,
+    "ricci_stability": 0.745,
+    "frontier_signal": 0.158,
+    "research_exergy": 15.585,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD008552_pub8_data",
+    "study_count": 17,
+    "total_patients": 2120,
+    "ricci_stability": 0.876,
+    "frontier_signal": 0.072,
+    "research_exergy": 17.436,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD008564_pub3_data",
+    "study_count": 56,
+    "total_patients": 41797,
+    "ricci_stability": 0.721,
+    "frontier_signal": 0.046,
+    "research_exergy": 12.551,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD008576_pub5_data",
+    "study_count": 9,
+    "total_patients": 1462,
+    "ricci_stability": 0.866,
+    "frontier_signal": 0.186,
+    "research_exergy": 18.324,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD008628_pub3_data",
+    "study_count": 5,
+    "total_patients": 329,
+    "ricci_stability": 0.769,
+    "frontier_signal": 0.061,
+    "research_exergy": 23.029,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD008688_pub3_data",
+    "study_count": 3,
+    "total_patients": 515,
+    "ricci_stability": 0.708,
+    "frontier_signal": 0.214,
+    "research_exergy": 21.381,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD008858_pub5_data",
+    "study_count": 5,
+    "total_patients": 168409,
+    "ricci_stability": 0.762,
+    "frontier_signal": 0.087,
+    "research_exergy": 11.098,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD008879_pub3_data",
+    "study_count": 16,
+    "total_patients": 1753,
+    "ricci_stability": 0.83,
+    "frontier_signal": 0.125,
+    "research_exergy": 17.879,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD008940_pub4_data",
+    "study_count": 20,
+    "total_patients": 1072,
+    "ricci_stability": 0.834,
+    "frontier_signal": 0.125,
+    "research_exergy": 19.138,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD008973_pub3_data",
+    "study_count": 10,
+    "total_patients": 834,
+    "ricci_stability": 0.843,
+    "frontier_signal": 0.2,
+    "research_exergy": 19.852,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD009022_pub4_data",
+    "study_count": 6,
+    "total_patients": 612,
+    "ricci_stability": 0.77,
+    "frontier_signal": 0.016,
+    "research_exergy": 20.807,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD009102_pub2_data",
+    "study_count": 3,
+    "total_patients": 1124,
+    "ricci_stability": 0.752,
+    "frontier_signal": 0.163,
+    "research_exergy": 19.009,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD009106_pub3_data",
+    "study_count": 2,
+    "total_patients": 353527,
+    "ricci_stability": 0.714,
+    "frontier_signal": 0.047,
+    "research_exergy": 10.453,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD009235_pub4_data",
+    "study_count": 51,
+    "total_patients": 4031,
+    "ricci_stability": 0.593,
+    "frontier_signal": 0.015,
+    "research_exergy": 16.086,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD009244_pub3_data",
+    "study_count": 4,
+    "total_patients": 4652,
+    "ricci_stability": 0.771,
+    "frontier_signal": 0.177,
+    "research_exergy": 15.814,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD009252_pub2_data",
+    "study_count": 13,
+    "total_patients": 1286,
+    "ricci_stability": 0.831,
+    "frontier_signal": 0.046,
+    "research_exergy": 18.652,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD009298_pub3_data",
+    "study_count": 6,
+    "total_patients": 1002,
+    "ricci_stability": 0.807,
+    "frontier_signal": 0.118,
+    "research_exergy": 19.325,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD009362_pub4_data",
+    "study_count": 48,
+    "total_patients": 12045,
+    "ricci_stability": 0.911,
+    "frontier_signal": 0.079,
+    "research_exergy": 14.213,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD009417_pub3_data",
+    "study_count": 4,
+    "total_patients": 317,
+    "ricci_stability": 0.71,
+    "frontier_signal": 0.339,
+    "research_exergy": 23.177,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD009508_pub2_data",
+    "study_count": 35,
+    "total_patients": 2545,
+    "ricci_stability": 0.694,
+    "frontier_signal": 0.031,
+    "research_exergy": 17.029,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD009531_pub3_data",
+    "study_count": 3,
+    "total_patients": 233,
+    "ricci_stability": 0.703,
+    "frontier_signal": 0.104,
+    "research_exergy": 24.481,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD009535_pub3_data",
+    "study_count": 2,
+    "total_patients": 30900,
+    "ricci_stability": 0.714,
+    "frontier_signal": 0.107,
+    "research_exergy": 12.918,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD009679_pub3_data",
+    "study_count": 8,
+    "total_patients": 544,
+    "ricci_stability": 1.0,
+    "frontier_signal": 0.0,
+    "research_exergy": 21.196,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD009730_pub3_data",
+    "study_count": 7,
+    "total_patients": 138,
+    "ricci_stability": 0.752,
+    "frontier_signal": 0.052,
+    "research_exergy": 27.065,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD009733_pub4_data",
+    "study_count": 3,
+    "total_patients": 896,
+    "ricci_stability": 0.72,
+    "frontier_signal": 0.292,
+    "research_exergy": 19.642,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD009749_pub3_data",
+    "study_count": 9,
+    "total_patients": 1435,
+    "ricci_stability": 0.799,
+    "frontier_signal": 0.171,
+    "research_exergy": 18.371,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD009752_pub3_data",
+    "study_count": 5,
+    "total_patients": 495,
+    "ricci_stability": 0.676,
+    "frontier_signal": 0.199,
+    "research_exergy": 21.517,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD009788_pub3_data",
+    "study_count": 4,
+    "total_patients": 464,
+    "ricci_stability": 0.749,
+    "frontier_signal": 0.412,
+    "research_exergy": 21.744,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD009945_pub3_data",
+    "study_count": 3,
+    "total_patients": 172,
+    "ricci_stability": 0.724,
+    "frontier_signal": 0.219,
+    "research_exergy": 25.915,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD010001_pub4_data",
+    "study_count": 7,
+    "total_patients": 784,
+    "ricci_stability": 0.862,
+    "frontier_signal": 0.091,
+    "research_exergy": 20.035,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD010136_pub4_data",
+    "study_count": 2,
+    "total_patients": 115,
+    "ricci_stability": 0.714,
+    "frontier_signal": 0.254,
+    "research_exergy": 28.095,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD010189_pub3_data",
+    "study_count": 6,
+    "total_patients": 1342,
+    "ricci_stability": 0.822,
+    "frontier_signal": 0.022,
+    "research_exergy": 18.542,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD010216_pub10_data",
+    "study_count": 47,
+    "total_patients": 19218,
+    "ricci_stability": 0.742,
+    "frontier_signal": 0.06,
+    "research_exergy": 13.54,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD010216_pub9_data",
+    "study_count": 41,
+    "total_patients": 18144,
+    "ricci_stability": 0.722,
+    "frontier_signal": 0.068,
+    "research_exergy": 13.619,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD010290_pub4_data",
+    "study_count": 5,
+    "total_patients": 507,
+    "ricci_stability": 0.737,
+    "frontier_signal": 0.323,
+    "research_exergy": 21.435,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD010441_pub3_data",
+    "study_count": 6,
+    "total_patients": 799,
+    "ricci_stability": 0.771,
+    "frontier_signal": 0.182,
+    "research_exergy": 19.979,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD010533_pub3_data",
+    "study_count": 5,
+    "total_patients": 2527,
+    "ricci_stability": 0.716,
+    "frontier_signal": 0.027,
+    "research_exergy": 17.045,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD010583_pub6_data",
+    "study_count": 7,
+    "total_patients": 1418,
+    "ricci_stability": 0.677,
+    "frontier_signal": 0.263,
+    "research_exergy": 18.401,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD010779_pub2_data",
+    "study_count": 4,
+    "total_patients": 264,
+    "ricci_stability": 0.794,
+    "frontier_signal": 0.032,
+    "research_exergy": 23.935,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD010856_pub3_data",
+    "study_count": 7,
+    "total_patients": 8631,
+    "ricci_stability": 0.848,
+    "frontier_signal": 0.1,
+    "research_exergy": 14.735,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD010861_pub3_data",
+    "study_count": 3,
+    "total_patients": 578,
+    "ricci_stability": 0.716,
+    "frontier_signal": 0.215,
+    "research_exergy": 20.994,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD010966_pub4_data",
+    "study_count": 36,
+    "total_patients": 8138,
+    "ricci_stability": 0.88,
+    "frontier_signal": 0.031,
+    "research_exergy": 14.832,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD011039_pub2_data",
+    "study_count": 2,
+    "total_patients": 130,
+    "ricci_stability": 0.714,
+    "frontier_signal": 0.31,
+    "research_exergy": 27.394,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD011044_pub3_data",
+    "study_count": 52,
+    "total_patients": 11486,
+    "ricci_stability": 0.693,
+    "frontier_signal": 0.022,
+    "research_exergy": 14.285,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD011120_pub3_data",
+    "study_count": 19,
+    "total_patients": 4147,
+    "ricci_stability": 0.871,
+    "frontier_signal": 0.135,
+    "research_exergy": 16.032,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD011197_pub3_data",
+    "study_count": 9,
+    "total_patients": 1187,
+    "ricci_stability": 0.619,
+    "frontier_signal": 0.128,
+    "research_exergy": 18.863,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD011204_pub3_data",
+    "study_count": 14,
+    "total_patients": 4182,
+    "ricci_stability": 0.846,
+    "frontier_signal": 0.069,
+    "research_exergy": 16.016,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD011218_pub2_data",
+    "study_count": 6,
+    "total_patients": 1273,
+    "ricci_stability": 0.675,
+    "frontier_signal": 0.01,
+    "research_exergy": 18.679,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD011305_pub3_data",
+    "study_count": 4,
+    "total_patients": 376,
+    "ricci_stability": 0.731,
+    "frontier_signal": 0.047,
+    "research_exergy": 22.513,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD011330_pub2_data",
+    "study_count": 11,
+    "total_patients": 360,
+    "ricci_stability": 0.648,
+    "frontier_signal": 0.036,
+    "research_exergy": 22.678,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD011381_pub3_data",
+    "study_count": 18,
+    "total_patients": 9312,
+    "ricci_stability": 0.877,
+    "frontier_signal": 0.131,
+    "research_exergy": 14.613,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD011468_pub2_data",
+    "study_count": 5,
+    "total_patients": 333,
+    "ricci_stability": 0.767,
+    "frontier_signal": 0.319,
+    "research_exergy": 22.982,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD011506_pub3_data",
+    "study_count": 5,
+    "total_patients": 2419,
+    "ricci_stability": 0.791,
+    "frontier_signal": 0.198,
+    "research_exergy": 17.14,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD011535_pub7_data",
+    "study_count": 31,
+    "total_patients": 8080,
+    "ricci_stability": 0.795,
+    "frontier_signal": 0.149,
+    "research_exergy": 14.843,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD011575_pub3_data",
+    "study_count": 4,
+    "total_patients": 16732,
+    "ricci_stability": 0.801,
+    "frontier_signal": 0.153,
+    "research_exergy": 13.732,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD011600_pub3_data",
+    "study_count": 9,
+    "total_patients": 29280,
+    "ricci_stability": 0.706,
+    "frontier_signal": 0.06,
+    "research_exergy": 12.985,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD011624_pub3_data",
+    "study_count": 2,
+    "total_patients": 1495,
+    "ricci_stability": 0.714,
+    "frontier_signal": 0.052,
+    "research_exergy": 18.268,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD011626_pub3_data",
+    "study_count": 8,
+    "total_patients": 329,
+    "ricci_stability": 0.705,
+    "frontier_signal": 0.075,
+    "research_exergy": 23.029,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD011627_pub3_data",
+    "study_count": 20,
+    "total_patients": 1196,
+    "ricci_stability": 0.897,
+    "frontier_signal": 0.168,
+    "research_exergy": 18.843,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD011670_pub3_data",
+    "study_count": 3,
+    "total_patients": 148,
+    "ricci_stability": 0.732,
+    "frontier_signal": 0.498,
+    "research_exergy": 26.689,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD011671_pub3_data",
+    "study_count": 16,
+    "total_patients": 3078,
+    "ricci_stability": 0.794,
+    "frontier_signal": 0.111,
+    "research_exergy": 16.626,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD011689_pub4_data",
+    "study_count": 153,
+    "total_patients": 265200,
+    "ricci_stability": 0.82,
+    "frontier_signal": 0.012,
+    "research_exergy": 10.694,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD011762_pub2_data",
+    "study_count": 165,
+    "total_patients": 257455,
+    "ricci_stability": 0.824,
+    "frontier_signal": 0.02,
+    "research_exergy": 10.719,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD011778_pub2_data",
+    "study_count": 44,
+    "total_patients": 1795,
+    "ricci_stability": 0.458,
+    "frontier_signal": 0.004,
+    "research_exergy": 17.823,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD011793_pub3_data",
+    "study_count": 10,
+    "total_patients": 995,
+    "ricci_stability": 0.874,
+    "frontier_signal": 0.211,
+    "research_exergy": 19.345,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD011841_pub3_data",
+    "study_count": 16,
+    "total_patients": 916,
+    "ricci_stability": 0.77,
+    "frontier_signal": 0.034,
+    "research_exergy": 19.579,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD011851_pub3_data",
+    "study_count": 4,
+    "total_patients": 1656,
+    "ricci_stability": 0.72,
+    "frontier_signal": 0.236,
+    "research_exergy": 18.016,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD011858_pub2_data",
+    "study_count": 13,
+    "total_patients": 806,
+    "ricci_stability": 0.907,
+    "frontier_signal": 0.246,
+    "research_exergy": 19.953,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD011866_pub3_data",
+    "study_count": 48,
+    "total_patients": 6028,
+    "ricci_stability": 0.709,
+    "frontier_signal": 0.079,
+    "research_exergy": 15.343,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD011885_pub2_data",
+    "study_count": 7,
+    "total_patients": 695,
+    "ricci_stability": 0.856,
+    "frontier_signal": 0.244,
+    "research_exergy": 20.404,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD012067_pub3_data",
+    "study_count": 14,
+    "total_patients": 1577,
+    "ricci_stability": 0.778,
+    "frontier_signal": 0.041,
+    "research_exergy": 18.136,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD012079_pub2_data",
+    "study_count": 18,
+    "total_patients": 2934,
+    "ricci_stability": 0.742,
+    "frontier_signal": 0.152,
+    "research_exergy": 16.726,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD012152_pub4_data",
+    "study_count": 2,
+    "total_patients": 2548,
+    "ricci_stability": 0.714,
+    "frontier_signal": 0.088,
+    "research_exergy": 17.027,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD012170_pub2_data",
+    "study_count": 4,
+    "total_patients": 1221,
+    "ricci_stability": 0.814,
+    "frontier_signal": 0.083,
+    "research_exergy": 18.788,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD012178_pub2_data",
+    "study_count": 4,
+    "total_patients": 532,
+    "ricci_stability": 0.767,
+    "frontier_signal": 0.159,
+    "research_exergy": 21.271,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD012182_pub3_data",
+    "study_count": 20,
+    "total_patients": 1496,
+    "ricci_stability": 0.75,
+    "frontier_signal": 0.174,
+    "research_exergy": 18.266,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD012186_pub2_data",
+    "study_count": 91,
+    "total_patients": 54948,
+    "ricci_stability": 0.761,
+    "frontier_signal": 0.043,
+    "research_exergy": 12.236,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD012214_pub3_data",
+    "study_count": 3,
+    "total_patients": 131,
+    "ricci_stability": 0.714,
+    "frontier_signal": 0.256,
+    "research_exergy": 27.351,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD012268_pub2_data",
+    "study_count": 21,
+    "total_patients": 1359,
+    "ricci_stability": 0.707,
+    "frontier_signal": 0.041,
+    "research_exergy": 18.509,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD012335_pub2_data",
+    "study_count": 2,
+    "total_patients": 740,
+    "ricci_stability": 0.714,
+    "frontier_signal": 0.223,
+    "research_exergy": 20.21,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD012397_pub2_data",
+    "study_count": 2,
+    "total_patients": 4,
+    "ricci_stability": 1.0,
+    "frontier_signal": 0.0,
+    "research_exergy": 82.979,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD012426_pub2_data",
+    "study_count": 3,
+    "total_patients": 1408,
+    "ricci_stability": 0.759,
+    "frontier_signal": 0.135,
+    "research_exergy": 18.419,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD012429_pub2_data",
+    "study_count": 3,
+    "total_patients": 287,
+    "ricci_stability": 0.773,
+    "frontier_signal": 0.011,
+    "research_exergy": 23.583,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD012445_pub2_data",
+    "study_count": 8,
+    "total_patients": 489,
+    "ricci_stability": 0.824,
+    "frontier_signal": 0.027,
+    "research_exergy": 21.56,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD012503_pub3_data",
+    "study_count": 15,
+    "total_patients": 7211,
+    "ricci_stability": 0.901,
+    "frontier_signal": 0.113,
+    "research_exergy": 15.033,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD012570_pub2_data",
+    "study_count": 3,
+    "total_patients": 1936,
+    "ricci_stability": 0.788,
+    "frontier_signal": 0.379,
+    "research_exergy": 17.645,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD012572_pub3_data",
+    "study_count": 4,
+    "total_patients": 632,
+    "ricci_stability": 0.802,
+    "frontier_signal": 0.299,
+    "research_exergy": 20.704,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD012586_pub2_data",
+    "study_count": 186,
+    "total_patients": 44077,
+    "ricci_stability": 0.77,
+    "frontier_signal": 0.019,
+    "research_exergy": 12.489,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD012589_pub2_data",
+    "study_count": 9,
+    "total_patients": 703,
+    "ricci_stability": 0.822,
+    "frontier_signal": 0.195,
+    "research_exergy": 20.368,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD012594_pub2_data",
+    "study_count": 2,
+    "total_patients": 268,
+    "ricci_stability": 0.714,
+    "frontier_signal": 0.014,
+    "research_exergy": 23.871,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD012609_pub2_data",
+    "study_count": 5,
+    "total_patients": 731,
+    "ricci_stability": 0.774,
+    "frontier_signal": 0.285,
+    "research_exergy": 20.248,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD012623_pub2_data",
+    "study_count": 16,
+    "total_patients": 1355,
+    "ricci_stability": 0.876,
+    "frontier_signal": 0.139,
+    "research_exergy": 18.517,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD012635_pub2_data",
+    "study_count": 5,
+    "total_patients": 782,
+    "ricci_stability": 0.712,
+    "frontier_signal": 0.26,
+    "research_exergy": 20.043,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD012642_pub2_data",
+    "study_count": 20,
+    "total_patients": 641,
+    "ricci_stability": 0.656,
+    "frontier_signal": 0.089,
+    "research_exergy": 20.659,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD012693_pub3_data",
+    "study_count": 21,
+    "total_patients": 7780,
+    "ricci_stability": 0.901,
+    "frontier_signal": 0.048,
+    "research_exergy": 14.906,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD012712_pub2_data",
+    "study_count": 59,
+    "total_patients": 12313,
+    "ricci_stability": 0.887,
+    "frontier_signal": 0.027,
+    "research_exergy": 14.18,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD012718_pub2_data",
+    "study_count": 13,
+    "total_patients": 3674,
+    "ricci_stability": 0.711,
+    "frontier_signal": 0.051,
+    "research_exergy": 16.268,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD012734_pub2_data",
+    "study_count": 7,
+    "total_patients": 409,
+    "ricci_stability": 0.782,
+    "frontier_signal": 0.052,
+    "research_exergy": 22.199,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD012757_pub2_data",
+    "study_count": 3,
+    "total_patients": 238,
+    "ricci_stability": 0.704,
+    "frontier_signal": 0.291,
+    "research_exergy": 24.386,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD012905_pub2_data",
+    "study_count": 22,
+    "total_patients": 2542,
+    "ricci_stability": 0.659,
+    "frontier_signal": 0.189,
+    "research_exergy": 17.032,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD012925_pub2_data",
+    "study_count": 13,
+    "total_patients": 19731,
+    "ricci_stability": 0.803,
+    "frontier_signal": 0.018,
+    "research_exergy": 13.504,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD012942_pub2_data",
+    "study_count": 23,
+    "total_patients": 7267,
+    "ricci_stability": 0.668,
+    "frontier_signal": 0.107,
+    "research_exergy": 15.02,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD012993_pub2_data",
+    "study_count": 5,
+    "total_patients": 131,
+    "ricci_stability": 0.795,
+    "frontier_signal": 0.053,
+    "research_exergy": 27.351,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD012997_pub3_data",
+    "study_count": 5,
+    "total_patients": 576,
+    "ricci_stability": 0.797,
+    "frontier_signal": 0.156,
+    "research_exergy": 21.006,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013023_pub2_data",
+    "study_count": 14,
+    "total_patients": 1348,
+    "ricci_stability": 0.903,
+    "frontier_signal": 0.149,
+    "research_exergy": 18.53,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013038_pub3_data",
+    "study_count": 3,
+    "total_patients": 668,
+    "ricci_stability": 0.726,
+    "frontier_signal": 0.059,
+    "research_exergy": 20.528,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013042_pub2_data",
+    "study_count": 79,
+    "total_patients": 6034,
+    "ricci_stability": 0.743,
+    "frontier_signal": 0.012,
+    "research_exergy": 15.341,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013051_pub3_data",
+    "study_count": 4,
+    "total_patients": 225,
+    "ricci_stability": 0.687,
+    "frontier_signal": 0.284,
+    "research_exergy": 24.638,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013052_pub3_data",
+    "study_count": 3,
+    "total_patients": 84,
+    "ricci_stability": 0.718,
+    "frontier_signal": 0.158,
+    "research_exergy": 30.061,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013053_pub3_data",
+    "study_count": 6,
+    "total_patients": 441,
+    "ricci_stability": 0.856,
+    "frontier_signal": 0.095,
+    "research_exergy": 21.925,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013054_pub3_data",
+    "study_count": 8,
+    "total_patients": 508,
+    "ricci_stability": 0.76,
+    "frontier_signal": 0.266,
+    "research_exergy": 21.428,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013055_pub3_data",
+    "study_count": 5,
+    "total_patients": 799,
+    "ricci_stability": 0.673,
+    "frontier_signal": 0.111,
+    "research_exergy": 19.979,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013056_pub3_data",
+    "study_count": 7,
+    "total_patients": 908,
+    "ricci_stability": 0.842,
+    "frontier_signal": 0.268,
+    "research_exergy": 19.604,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013059_pub2_data",
+    "study_count": 185,
+    "total_patients": 6882,
+    "ricci_stability": 0.826,
+    "frontier_signal": 0.008,
+    "research_exergy": 15.113,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013071_pub2_data",
+    "study_count": 3,
+    "total_patients": 798,
+    "ricci_stability": 0.708,
+    "frontier_signal": 0.224,
+    "research_exergy": 19.982,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013078_pub2_data",
+    "study_count": 2,
+    "total_patients": 40,
+    "ricci_stability": 0.714,
+    "frontier_signal": 0.133,
+    "research_exergy": 35.963,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013108_pub2_data",
+    "study_count": 3,
+    "total_patients": 455,
+    "ricci_stability": 0.719,
+    "frontier_signal": 0.285,
+    "research_exergy": 21.813,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013111_pub2_data",
+    "study_count": 2,
+    "total_patients": 74,
+    "ricci_stability": 0.714,
+    "frontier_signal": 0.358,
+    "research_exergy": 30.932,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013158_pub2_data",
+    "study_count": 3,
+    "total_patients": 564,
+    "ricci_stability": 0.77,
+    "frontier_signal": 0.277,
+    "research_exergy": 21.075,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013166_pub3_data",
+    "study_count": 24,
+    "total_patients": 1581,
+    "ricci_stability": 0.767,
+    "frontier_signal": 0.044,
+    "research_exergy": 18.129,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013197_pub2_data",
+    "study_count": 12,
+    "total_patients": 1414,
+    "ricci_stability": 0.75,
+    "frontier_signal": 0.108,
+    "research_exergy": 18.408,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013232_pub2_data",
+    "study_count": 74,
+    "total_patients": 3766,
+    "ricci_stability": 0.747,
+    "frontier_signal": 0.017,
+    "research_exergy": 16.219,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013255_pub2_data",
+    "study_count": 36,
+    "total_patients": 4217,
+    "ricci_stability": 0.9,
+    "frontier_signal": 0.11,
+    "research_exergy": 16.0,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013278_pub3_data",
+    "study_count": 18,
+    "total_patients": 2299,
+    "ricci_stability": 0.811,
+    "frontier_signal": 0.098,
+    "research_exergy": 17.253,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013284_pub2_data",
+    "study_count": 5,
+    "total_patients": 990,
+    "ricci_stability": 0.753,
+    "frontier_signal": 0.057,
+    "research_exergy": 19.359,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013294_pub2_data",
+    "study_count": 12,
+    "total_patients": 521,
+    "ricci_stability": 0.688,
+    "frontier_signal": 0.014,
+    "research_exergy": 21.342,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013295_pub2_data",
+    "study_count": 66,
+    "total_patients": 5499,
+    "ricci_stability": 0.944,
+    "frontier_signal": 0.058,
+    "research_exergy": 15.507,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013331_pub2_data",
+    "study_count": 10,
+    "total_patients": 365,
+    "ricci_stability": 0.732,
+    "frontier_signal": 0.036,
+    "research_exergy": 22.625,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013332_pub2_data",
+    "study_count": 35,
+    "total_patients": 10028,
+    "ricci_stability": 0.886,
+    "frontier_signal": 0.091,
+    "research_exergy": 14.495,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013342_pub2_data",
+    "study_count": 59,
+    "total_patients": 3408,
+    "ricci_stability": 0.83,
+    "frontier_signal": 0.027,
+    "research_exergy": 16.418,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013344_pub2_data",
+    "study_count": 12,
+    "total_patients": 2333,
+    "ricci_stability": 0.68,
+    "frontier_signal": 0.297,
+    "research_exergy": 17.22,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013353_pub2_data",
+    "study_count": 12,
+    "total_patients": 588,
+    "ricci_stability": 1.0,
+    "frontier_signal": 0.0,
+    "research_exergy": 20.938,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013355_pub2_data",
+    "study_count": 4,
+    "total_patients": 1131,
+    "ricci_stability": 0.757,
+    "frontier_signal": 0.036,
+    "research_exergy": 18.992,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013358_pub2_data",
+    "study_count": 44,
+    "total_patients": 2921,
+    "ricci_stability": 0.881,
+    "frontier_signal": 0.026,
+    "research_exergy": 16.736,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013366_pub2_data",
+    "study_count": 8,
+    "total_patients": 1336,
+    "ricci_stability": 0.856,
+    "frontier_signal": 0.168,
+    "research_exergy": 18.553,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013377_pub2_data",
+    "study_count": 7,
+    "total_patients": 1397,
+    "ricci_stability": 0.746,
+    "frontier_signal": 0.079,
+    "research_exergy": 18.439,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013396_pub2_data",
+    "study_count": 8,
+    "total_patients": 2382,
+    "ricci_stability": 0.749,
+    "frontier_signal": 0.152,
+    "research_exergy": 17.174,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013408_pub2_data",
+    "study_count": 5,
+    "total_patients": 4664,
+    "ricci_stability": 0.706,
+    "frontier_signal": 0.146,
+    "research_exergy": 15.809,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013414_pub2_data",
+    "study_count": 4,
+    "total_patients": 4427,
+    "ricci_stability": 0.695,
+    "frontier_signal": 0.12,
+    "research_exergy": 15.907,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013421_pub2_data",
+    "study_count": 7,
+    "total_patients": 512,
+    "ricci_stability": 0.781,
+    "frontier_signal": 0.135,
+    "research_exergy": 21.401,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013425_pub2_data",
+    "study_count": 6,
+    "total_patients": 3078,
+    "ricci_stability": 0.813,
+    "frontier_signal": 0.095,
+    "research_exergy": 16.626,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013429_pub2_data",
+    "study_count": 4,
+    "total_patients": 326,
+    "ricci_stability": 0.717,
+    "frontier_signal": 0.11,
+    "research_exergy": 23.066,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013445_pub2_data",
+    "study_count": 39,
+    "total_patients": 4094,
+    "ricci_stability": 0.842,
+    "frontier_signal": 0.092,
+    "research_exergy": 16.056,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013456_pub2_data",
+    "study_count": 21,
+    "total_patients": 1172,
+    "ricci_stability": 0.894,
+    "frontier_signal": 0.075,
+    "research_exergy": 18.897,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013462_pub3_data",
+    "study_count": 36,
+    "total_patients": 4810,
+    "ricci_stability": 0.91,
+    "frontier_signal": 0.1,
+    "research_exergy": 15.751,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013468_pub2_data",
+    "study_count": 7,
+    "total_patients": 328,
+    "ricci_stability": 0.66,
+    "frontier_signal": 0.102,
+    "research_exergy": 23.042,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013474_pub2_data",
+    "study_count": 6,
+    "total_patients": 1625,
+    "ricci_stability": 0.689,
+    "frontier_signal": 0.09,
+    "research_exergy": 18.062,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013476_pub2_data",
+    "study_count": 3,
+    "total_patients": 91,
+    "ricci_stability": 0.702,
+    "frontier_signal": 0.033,
+    "research_exergy": 29.535,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013508_pub3_data",
+    "study_count": 21,
+    "total_patients": 2573,
+    "ricci_stability": 0.691,
+    "frontier_signal": 0.038,
+    "research_exergy": 17.006,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013524_pub2_data",
+    "study_count": 37,
+    "total_patients": 11516,
+    "ricci_stability": 0.804,
+    "frontier_signal": 0.039,
+    "research_exergy": 14.281,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013539_pub2_data",
+    "study_count": 9,
+    "total_patients": 4959,
+    "ricci_stability": 0.644,
+    "frontier_signal": 0.07,
+    "research_exergy": 15.695,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013541_pub2_data",
+    "study_count": 4,
+    "total_patients": 229,
+    "ricci_stability": 0.745,
+    "frontier_signal": 0.104,
+    "research_exergy": 24.558,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013561_pub2_data",
+    "study_count": 6,
+    "total_patients": 293,
+    "ricci_stability": 0.779,
+    "frontier_signal": 0.398,
+    "research_exergy": 23.497,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013571_pub2_data",
+    "study_count": 7,
+    "total_patients": 844,
+    "ricci_stability": 0.779,
+    "frontier_signal": 0.317,
+    "research_exergy": 19.816,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013590_pub2_data",
+    "study_count": 2,
+    "total_patients": 364,
+    "ricci_stability": 0.714,
+    "frontier_signal": 0.204,
+    "research_exergy": 22.636,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013591_pub2_data",
+    "study_count": 8,
+    "total_patients": 1810,
+    "ricci_stability": 0.774,
+    "frontier_signal": 0.034,
+    "research_exergy": 17.803,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013595_pub2_data",
+    "study_count": 2,
+    "total_patients": 1447,
+    "ricci_stability": 0.714,
+    "frontier_signal": 0.006,
+    "research_exergy": 18.35,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013613_pub2_data",
+    "study_count": 5,
+    "total_patients": 276,
+    "ricci_stability": 0.801,
+    "frontier_signal": 0.121,
+    "research_exergy": 23.746,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013614_pub2_data",
+    "study_count": 25,
+    "total_patients": 8399,
+    "ricci_stability": 0.88,
+    "frontier_signal": 0.129,
+    "research_exergy": 14.78,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013616_pub2_data",
+    "study_count": 131,
+    "total_patients": 57318,
+    "ricci_stability": 0.716,
+    "frontier_signal": 0.013,
+    "research_exergy": 12.189,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013643_pub2_data",
+    "study_count": 3,
+    "total_patients": 196,
+    "ricci_stability": 0.703,
+    "frontier_signal": 0.189,
+    "research_exergy": 25.278,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013672_pub2_data",
+    "study_count": 7,
+    "total_patients": 1954,
+    "ricci_stability": 0.824,
+    "frontier_signal": 0.182,
+    "research_exergy": 17.623,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013707_pub2_data",
+    "study_count": 6,
+    "total_patients": 392,
+    "ricci_stability": 0.824,
+    "frontier_signal": 0.199,
+    "research_exergy": 22.356,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013715_pub2_data",
+    "study_count": 4,
+    "total_patients": 245,
+    "ricci_stability": 0.737,
+    "frontier_signal": 0.314,
+    "research_exergy": 24.258,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013719_pub2_data",
+    "study_count": 16,
+    "total_patients": 2330,
+    "ricci_stability": 0.868,
+    "frontier_signal": 0.18,
+    "research_exergy": 17.223,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013726_pub2_data",
+    "study_count": 9,
+    "total_patients": 712,
+    "ricci_stability": 0.681,
+    "frontier_signal": 0.034,
+    "research_exergy": 20.329,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013729_pub2_data",
+    "study_count": 5,
+    "total_patients": 1085,
+    "ricci_stability": 0.733,
+    "frontier_signal": 0.017,
+    "research_exergy": 19.105,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013745_pub2_data",
+    "study_count": 9,
+    "total_patients": 13350,
+    "ricci_stability": 0.805,
+    "frontier_signal": 0.176,
+    "research_exergy": 14.059,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013748_pub2_data",
+    "study_count": 16,
+    "total_patients": 865,
+    "ricci_stability": 0.789,
+    "frontier_signal": 0.098,
+    "research_exergy": 19.745,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013754_pub2_data",
+    "study_count": 4,
+    "total_patients": 157,
+    "ricci_stability": 0.754,
+    "frontier_signal": 0.305,
+    "research_exergy": 26.38,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013757_pub3_data",
+    "study_count": 6,
+    "total_patients": 3441,
+    "ricci_stability": 0.802,
+    "frontier_signal": 0.339,
+    "research_exergy": 16.399,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013758_pub2_data",
+    "study_count": 11,
+    "total_patients": 1907,
+    "ricci_stability": 0.709,
+    "frontier_signal": 0.096,
+    "research_exergy": 17.68,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013763_pub3_data",
+    "study_count": 42,
+    "total_patients": 2529,
+    "ricci_stability": 0.452,
+    "frontier_signal": 0.013,
+    "research_exergy": 17.043,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013764_pub2_data",
+    "study_count": 6,
+    "total_patients": 5908,
+    "ricci_stability": 0.815,
+    "frontier_signal": 0.062,
+    "research_exergy": 15.378,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013773_pub2_data",
+    "study_count": 9,
+    "total_patients": 4857,
+    "ricci_stability": 0.781,
+    "frontier_signal": 0.099,
+    "research_exergy": 15.733,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013774_pub2_data",
+    "study_count": 5,
+    "total_patients": 3551,
+    "ricci_stability": 0.683,
+    "frontier_signal": 0.023,
+    "research_exergy": 16.336,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013789_pub2_data",
+    "study_count": 16,
+    "total_patients": 870,
+    "ricci_stability": 0.816,
+    "frontier_signal": 0.064,
+    "research_exergy": 19.728,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013800_pub2_data",
+    "study_count": 2,
+    "total_patients": 150,
+    "ricci_stability": 0.714,
+    "frontier_signal": 0.215,
+    "research_exergy": 26.618,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013810_pub2_data",
+    "study_count": 4,
+    "total_patients": 1282,
+    "ricci_stability": 0.744,
+    "frontier_signal": 0.017,
+    "research_exergy": 18.66,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013816_pub2_data",
+    "study_count": 8,
+    "total_patients": 2123,
+    "ricci_stability": 0.8,
+    "frontier_signal": 0.208,
+    "research_exergy": 17.432,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013821_pub2_data",
+    "study_count": 6,
+    "total_patients": 3347,
+    "ricci_stability": 0.792,
+    "frontier_signal": 0.179,
+    "research_exergy": 16.455,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013822_pub2_data",
+    "study_count": 2,
+    "total_patients": 140,
+    "ricci_stability": 0.714,
+    "frontier_signal": 0.33,
+    "research_exergy": 26.987,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013823_pub2_data",
+    "study_count": 2,
+    "total_patients": 284,
+    "ricci_stability": 0.714,
+    "frontier_signal": 0.04,
+    "research_exergy": 23.627,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013827_pub2_data",
+    "study_count": 6,
+    "total_patients": 1800,
+    "ricci_stability": 0.854,
+    "frontier_signal": 0.087,
+    "research_exergy": 17.816,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013830_pub2_data",
+    "study_count": 4,
+    "total_patients": 3735,
+    "ricci_stability": 0.716,
+    "frontier_signal": 0.059,
+    "research_exergy": 16.236,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013834_pub2_data",
+    "study_count": 10,
+    "total_patients": 391,
+    "ricci_stability": 0.814,
+    "frontier_signal": 0.049,
+    "research_exergy": 22.365,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013835_pub2_data",
+    "study_count": 2,
+    "total_patients": 4,
+    "ricci_stability": 1.0,
+    "frontier_signal": 0.0,
+    "research_exergy": 82.979,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013844_pub2_data",
+    "study_count": 27,
+    "total_patients": 19389,
+    "ricci_stability": 0.813,
+    "frontier_signal": 0.171,
+    "research_exergy": 13.527,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013853_pub2_data",
+    "study_count": 4,
+    "total_patients": 155,
+    "ricci_stability": 0.712,
+    "frontier_signal": 0.052,
+    "research_exergy": 26.446,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014040_pub2_data",
+    "study_count": 2,
+    "total_patients": 343,
+    "ricci_stability": 0.714,
+    "frontier_signal": 0.109,
+    "research_exergy": 22.866,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014089_data",
+    "study_count": 51,
+    "total_patients": 102,
+    "ricci_stability": 1.0,
+    "frontier_signal": 0.0,
+    "research_exergy": 28.815,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014145_pub2_data",
+    "study_count": 6,
+    "total_patients": 117,
+    "ricci_stability": 0.779,
+    "frontier_signal": 0.395,
+    "research_exergy": 27.994,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014217_pub2_data",
+    "study_count": 9,
+    "total_patients": 1999,
+    "ricci_stability": 0.816,
+    "frontier_signal": 0.137,
+    "research_exergy": 17.57,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014300_pub2_data",
+    "study_count": 3,
+    "total_patients": 3384,
+    "ricci_stability": 0.734,
+    "frontier_signal": 0.183,
+    "research_exergy": 16.433,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014353_pub2_data",
+    "study_count": 8,
+    "total_patients": 484,
+    "ricci_stability": 0.776,
+    "frontier_signal": 0.168,
+    "research_exergy": 21.596,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014428_pub2_data",
+    "study_count": 18,
+    "total_patients": 1584,
+    "ricci_stability": 0.859,
+    "frontier_signal": 0.011,
+    "research_exergy": 18.125,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014541_pub2_data",
+    "study_count": 4,
+    "total_patients": 24773,
+    "ricci_stability": 0.774,
+    "frontier_signal": 0.259,
+    "research_exergy": 13.2,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014544_pub2_data",
+    "study_count": 5,
+    "total_patients": 275,
+    "ricci_stability": 1.0,
+    "frontier_signal": 0.0,
+    "research_exergy": 23.762,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014580_pub2_data",
+    "study_count": 5,
+    "total_patients": 1053,
+    "ricci_stability": 0.681,
+    "frontier_signal": 0.429,
+    "research_exergy": 19.187,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014585_pub2_data",
+    "study_count": 8,
+    "total_patients": 4944,
+    "ricci_stability": 0.778,
+    "frontier_signal": 0.122,
+    "research_exergy": 15.7,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014594_pub2_data",
+    "study_count": 7,
+    "total_patients": 4274,
+    "ricci_stability": 0.849,
+    "frontier_signal": 0.112,
+    "research_exergy": 15.974,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014617_pub3_data",
+    "study_count": 4,
+    "total_patients": 973,
+    "ricci_stability": 0.716,
+    "frontier_signal": 0.316,
+    "research_exergy": 19.407,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014624_pub2_data",
+    "study_count": 80,
+    "total_patients": 7762,
+    "ricci_stability": 0.887,
+    "frontier_signal": 0.04,
+    "research_exergy": 14.91,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014666_pub2_data",
+    "study_count": 27,
+    "total_patients": 5380,
+    "ricci_stability": 0.827,
+    "frontier_signal": 0.046,
+    "research_exergy": 15.546,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014678_pub2_data",
+    "study_count": 2,
+    "total_patients": 8638,
+    "ricci_stability": 0.714,
+    "frontier_signal": 0.066,
+    "research_exergy": 14.734,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014688_pub2_data",
+    "study_count": 4,
+    "total_patients": 679,
+    "ricci_stability": 0.742,
+    "frontier_signal": 0.13,
+    "research_exergy": 20.477,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014713_pub2_data",
+    "study_count": 5,
+    "total_patients": 3490,
+    "ricci_stability": 0.702,
+    "frontier_signal": 0.359,
+    "research_exergy": 16.371,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014722_pub2_data",
+    "study_count": 7,
+    "total_patients": 1489,
+    "ricci_stability": 0.823,
+    "frontier_signal": 0.103,
+    "research_exergy": 18.278,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014736_pub2_data",
+    "study_count": 6,
+    "total_patients": 316,
+    "ricci_stability": 0.672,
+    "frontier_signal": 0.035,
+    "research_exergy": 23.19,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014741_pub2_data",
+    "study_count": 22,
+    "total_patients": 14709,
+    "ricci_stability": 0.905,
+    "frontier_signal": 0.113,
+    "research_exergy": 13.917,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014755_pub2_data",
+    "study_count": 2,
+    "total_patients": 129,
+    "ricci_stability": 0.714,
+    "frontier_signal": 0.207,
+    "research_exergy": 27.437,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014758_pub3_data",
+    "study_count": 53,
+    "total_patients": 8152,
+    "ricci_stability": 0.733,
+    "frontier_signal": 0.029,
+    "research_exergy": 14.829,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014762_pub2_data",
+    "study_count": 4,
+    "total_patients": 1144,
+    "ricci_stability": 0.764,
+    "frontier_signal": 0.251,
+    "research_exergy": 18.962,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014763_pub2_data",
+    "study_count": 15,
+    "total_patients": 1266,
+    "ricci_stability": 0.798,
+    "frontier_signal": 0.137,
+    "research_exergy": 18.693,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014769_pub2_data",
+    "study_count": 27,
+    "total_patients": 122609,
+    "ricci_stability": 0.842,
+    "frontier_signal": 0.077,
+    "research_exergy": 11.398,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014792_pub2_data",
+    "study_count": 8,
+    "total_patients": 905,
+    "ricci_stability": 0.843,
+    "frontier_signal": 0.189,
+    "research_exergy": 19.614,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014802_pub2_data",
+    "study_count": 2,
+    "total_patients": 508,
+    "ricci_stability": 0.714,
+    "frontier_signal": 0.165,
+    "research_exergy": 21.428,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014803_pub2_data",
+    "study_count": 5,
+    "total_patients": 195,
+    "ricci_stability": 0.799,
+    "frontier_signal": 0.046,
+    "research_exergy": 25.303,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014808_pub2_data",
+    "study_count": 10,
+    "total_patients": 22747,
+    "ricci_stability": 0.769,
+    "frontier_signal": 0.212,
+    "research_exergy": 13.312,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014811_pub2_data",
+    "study_count": 8,
+    "total_patients": 891,
+    "ricci_stability": 0.769,
+    "frontier_signal": 0.018,
+    "research_exergy": 19.659,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014820_pub2_data",
+    "study_count": 121,
+    "total_patients": 35173,
+    "ricci_stability": 0.777,
+    "frontier_signal": 0.017,
+    "research_exergy": 12.758,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014833_pub2_data",
+    "study_count": 2,
+    "total_patients": 90,
+    "ricci_stability": 0.714,
+    "frontier_signal": 0.099,
+    "research_exergy": 29.606,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014844_pub2_data",
+    "study_count": 6,
+    "total_patients": 4373,
+    "ricci_stability": 0.847,
+    "frontier_signal": 0.217,
+    "research_exergy": 15.93,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014845_pub2_data",
+    "study_count": 19,
+    "total_patients": 9888,
+    "ricci_stability": 0.837,
+    "frontier_signal": 0.069,
+    "research_exergy": 14.518,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014855_pub2_data",
+    "study_count": 18,
+    "total_patients": 1747,
+    "ricci_stability": 0.746,
+    "frontier_signal": 0.106,
+    "research_exergy": 17.887,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014861_pub2_data",
+    "study_count": 3,
+    "total_patients": 221,
+    "ricci_stability": 0.704,
+    "frontier_signal": 0.298,
+    "research_exergy": 24.719,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014869_pub2_data",
+    "study_count": 8,
+    "total_patients": 1368,
+    "ricci_stability": 0.862,
+    "frontier_signal": 0.24,
+    "research_exergy": 18.493,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014871_pub2_data",
+    "study_count": 2,
+    "total_patients": 98,
+    "ricci_stability": 0.714,
+    "frontier_signal": 0.048,
+    "research_exergy": 29.063,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014872_pub2_data",
+    "study_count": 32,
+    "total_patients": 7407,
+    "ricci_stability": 0.887,
+    "frontier_signal": 0.03,
+    "research_exergy": 14.988,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014889_pub2_data",
+    "study_count": 6,
+    "total_patients": 394,
+    "ricci_stability": 0.8,
+    "frontier_signal": 0.182,
+    "research_exergy": 22.337,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014891_pub2_data",
+    "study_count": 2,
+    "total_patients": 254,
+    "ricci_stability": 0.714,
+    "frontier_signal": 0.07,
+    "research_exergy": 24.101,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014914_pub2_data",
+    "study_count": 9,
+    "total_patients": 1449,
+    "ricci_stability": 0.897,
+    "frontier_signal": 0.145,
+    "research_exergy": 18.346,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014920_pub2_data",
+    "study_count": 2,
+    "total_patients": 890,
+    "ricci_stability": 0.714,
+    "frontier_signal": 0.476,
+    "research_exergy": 19.662,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014923_pub2_data",
+    "study_count": 3,
+    "total_patients": 122,
+    "ricci_stability": 0.759,
+    "frontier_signal": 0.067,
+    "research_exergy": 27.752,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014932_pub2_data",
+    "study_count": 3,
+    "total_patients": 98,
+    "ricci_stability": 0.744,
+    "frontier_signal": 0.062,
+    "research_exergy": 29.063,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014935_pub2_data",
+    "study_count": 3,
+    "total_patients": 123,
+    "ricci_stability": 0.794,
+    "frontier_signal": 0.179,
+    "research_exergy": 27.706,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014937_pub2_data",
+    "study_count": 38,
+    "total_patients": 5550,
+    "ricci_stability": 0.855,
+    "frontier_signal": 0.091,
+    "research_exergy": 15.49,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014941_pub2_data",
+    "study_count": 2,
+    "total_patients": 605,
+    "ricci_stability": 0.714,
+    "frontier_signal": 0.035,
+    "research_exergy": 20.845,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014944_pub2_data",
+    "study_count": 3,
+    "total_patients": 340,
+    "ricci_stability": 0.705,
+    "frontier_signal": 0.271,
+    "research_exergy": 22.9,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014960_pub2_data",
+    "study_count": 3,
+    "total_patients": 369,
+    "ricci_stability": 0.74,
+    "frontier_signal": 0.364,
+    "research_exergy": 22.584,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014965_pub2_data",
+    "study_count": 14,
+    "total_patients": 959,
+    "ricci_stability": 0.871,
+    "frontier_signal": 0.018,
+    "research_exergy": 19.448,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014966_pub2_data",
+    "study_count": 19,
+    "total_patients": 15595,
+    "ricci_stability": 0.761,
+    "frontier_signal": 0.115,
+    "research_exergy": 13.833,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014967_pub2_data",
+    "study_count": 9,
+    "total_patients": 756,
+    "ricci_stability": 0.762,
+    "frontier_signal": 0.264,
+    "research_exergy": 20.145,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014999_pub2_data",
+    "study_count": 2,
+    "total_patients": 346,
+    "ricci_stability": 0.714,
+    "frontier_signal": 0.314,
+    "research_exergy": 22.832,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015003_pub2_data",
+    "study_count": 9,
+    "total_patients": 1277,
+    "ricci_stability": 0.88,
+    "frontier_signal": 0.111,
+    "research_exergy": 18.67,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015014_pub2_data",
+    "study_count": 7,
+    "total_patients": 1276,
+    "ricci_stability": 0.766,
+    "frontier_signal": 0.135,
+    "research_exergy": 18.672,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015022_pub2_data",
+    "study_count": 44,
+    "total_patients": 7934,
+    "ricci_stability": 0.861,
+    "frontier_signal": 0.082,
+    "research_exergy": 14.874,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015033_pub2_data",
+    "study_count": 3,
+    "total_patients": 357,
+    "ricci_stability": 0.706,
+    "frontier_signal": 0.107,
+    "research_exergy": 22.711,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015038_pub2_data",
+    "study_count": 5,
+    "total_patients": 2385,
+    "ricci_stability": 0.69,
+    "frontier_signal": 0.118,
+    "research_exergy": 17.172,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015040_pub2_data",
+    "study_count": 3,
+    "total_patients": 105,
+    "ricci_stability": 0.702,
+    "frontier_signal": 0.167,
+    "research_exergy": 28.638,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015042_pub2_data",
+    "study_count": 3,
+    "total_patients": 378,
+    "ricci_stability": 0.77,
+    "frontier_signal": 0.097,
+    "research_exergy": 22.492,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015063_pub2_data",
+    "study_count": 12,
+    "total_patients": 2082,
+    "ricci_stability": 0.849,
+    "frontier_signal": 0.071,
+    "research_exergy": 17.477,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015064_pub2_data",
+    "study_count": 11,
+    "total_patients": 4317,
+    "ricci_stability": 0.821,
+    "frontier_signal": 0.154,
+    "research_exergy": 15.955,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015066_pub2_data",
+    "study_count": 4,
+    "total_patients": 617,
+    "ricci_stability": 0.806,
+    "frontier_signal": 0.037,
+    "research_exergy": 20.781,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015072_pub2_data",
+    "study_count": 28,
+    "total_patients": 6075,
+    "ricci_stability": 0.772,
+    "frontier_signal": 0.087,
+    "research_exergy": 15.329,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015083_pub2_data",
+    "study_count": 73,
+    "total_patients": 65556,
+    "ricci_stability": 0.727,
+    "frontier_signal": 0.018,
+    "research_exergy": 12.042,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015084_pub2_data",
+    "study_count": 2,
+    "total_patients": 50,
+    "ricci_stability": 0.714,
+    "frontier_signal": 0.402,
+    "research_exergy": 33.966,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015087_pub2_data",
+    "study_count": 15,
+    "total_patients": 825,
+    "ricci_stability": 0.856,
+    "frontier_signal": 0.193,
+    "research_exergy": 19.884,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015101_data",
+    "study_count": 9,
+    "total_patients": 558,
+    "ricci_stability": 0.764,
+    "frontier_signal": 0.092,
+    "research_exergy": 21.111,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015120_pub2_data",
+    "study_count": 62,
+    "total_patients": 58060,
+    "ricci_stability": 0.887,
+    "frontier_signal": 0.077,
+    "research_exergy": 12.175,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015122_pub2_data",
+    "study_count": 10,
+    "total_patients": 1753,
+    "ricci_stability": 0.821,
+    "frontier_signal": 0.134,
+    "research_exergy": 17.879,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015123_pub2_data",
+    "study_count": 2,
+    "total_patients": 4,
+    "ricci_stability": 1.0,
+    "frontier_signal": 0.0,
+    "research_exergy": 82.979,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015124_pub2_data",
+    "study_count": 25,
+    "total_patients": 51,
+    "ricci_stability": 0.495,
+    "frontier_signal": 0.035,
+    "research_exergy": 33.799,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015134_pub2_data",
+    "study_count": 4,
+    "total_patients": 12220,
+    "ricci_stability": 0.7,
+    "frontier_signal": 0.315,
+    "research_exergy": 14.191,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015140_pub2_data",
+    "study_count": 3,
+    "total_patients": 870,
+    "ricci_stability": 0.725,
+    "frontier_signal": 0.036,
+    "research_exergy": 19.728,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015151_pub2_data",
+    "study_count": 23,
+    "total_patients": 24632,
+    "ricci_stability": 0.743,
+    "frontier_signal": 0.194,
+    "research_exergy": 13.207,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015160_pub2_data",
+    "study_count": 5,
+    "total_patients": 908,
+    "ricci_stability": 0.765,
+    "frontier_signal": 0.226,
+    "research_exergy": 19.604,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015173_pub2_data",
+    "study_count": 7,
+    "total_patients": 579,
+    "ricci_stability": 0.807,
+    "frontier_signal": 0.309,
+    "research_exergy": 20.988,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015192_pub2_data",
+    "study_count": 19,
+    "total_patients": 3407,
+    "ricci_stability": 0.799,
+    "frontier_signal": 0.146,
+    "research_exergy": 16.419,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015213_pub2_data",
+    "study_count": 12,
+    "total_patients": 1390,
+    "ricci_stability": 0.796,
+    "frontier_signal": 0.026,
+    "research_exergy": 18.452,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015215_pub2_data",
+    "study_count": 2,
+    "total_patients": 4,
+    "ricci_stability": 1.0,
+    "frontier_signal": 0.0,
+    "research_exergy": 82.979,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015219_pub2_data",
+    "study_count": 20,
+    "total_patients": 6507,
+    "ricci_stability": 0.838,
+    "frontier_signal": 0.159,
+    "research_exergy": 15.209,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015234_pub2_data",
+    "study_count": 49,
+    "total_patients": 11650,
+    "ricci_stability": 0.783,
+    "frontier_signal": 0.067,
+    "research_exergy": 14.263,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015252_pub2_data",
+    "study_count": 2,
+    "total_patients": 84,
+    "ricci_stability": 0.714,
+    "frontier_signal": 0.204,
+    "research_exergy": 30.061,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015284_pub2_data",
+    "study_count": 10,
+    "total_patients": 542,
+    "ricci_stability": 0.796,
+    "frontier_signal": 0.017,
+    "research_exergy": 21.208,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015314_pub2_data",
+    "study_count": 22,
+    "total_patients": 7423,
+    "ricci_stability": 0.683,
+    "frontier_signal": 0.141,
+    "research_exergy": 14.985,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015326_pub2_data",
+    "study_count": 20,
+    "total_patients": 4827,
+    "ricci_stability": 0.77,
+    "frontier_signal": 0.032,
+    "research_exergy": 15.745,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015331_pub2_data",
+    "study_count": 30,
+    "total_patients": 2280,
+    "ricci_stability": 0.861,
+    "frontier_signal": 0.041,
+    "research_exergy": 17.272,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015332_pub2_data",
+    "study_count": 11,
+    "total_patients": 418,
+    "ricci_stability": 0.786,
+    "frontier_signal": 0.025,
+    "research_exergy": 22.119,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015350_pub2_data",
+    "study_count": 13,
+    "total_patients": 1064,
+    "ricci_stability": 0.642,
+    "frontier_signal": 0.067,
+    "research_exergy": 19.159,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015364_pub2_data",
+    "study_count": 5,
+    "total_patients": 46640,
+    "ricci_stability": 0.739,
+    "frontier_signal": 0.001,
+    "research_exergy": 12.423,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015376_pub2_data",
+    "study_count": 15,
+    "total_patients": 1927,
+    "ricci_stability": 0.87,
+    "frontier_signal": 0.158,
+    "research_exergy": 17.655,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015381_pub2_data",
+    "study_count": 7,
+    "total_patients": 29248,
+    "ricci_stability": 0.805,
+    "frontier_signal": 0.222,
+    "research_exergy": 12.987,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015383_pub2_data",
+    "study_count": 6,
+    "total_patients": 152,
+    "ricci_stability": 0.744,
+    "frontier_signal": 0.188,
+    "research_exergy": 26.548,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015387_pub2_data",
+    "study_count": 35,
+    "total_patients": 7300,
+    "ricci_stability": 0.695,
+    "frontier_signal": 0.071,
+    "research_exergy": 15.013,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015395_pub3_data",
+    "study_count": 2,
+    "total_patients": 2490,
+    "ricci_stability": 0.714,
+    "frontier_signal": 0.473,
+    "research_exergy": 17.077,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015432_pub2_data",
+    "study_count": 5,
+    "total_patients": 369,
+    "ricci_stability": 0.778,
+    "frontier_signal": 0.023,
+    "research_exergy": 22.584,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015448_pub2_data",
+    "study_count": 13,
+    "total_patients": 1528,
+    "ricci_stability": 0.723,
+    "frontier_signal": 0.014,
+    "research_exergy": 18.214,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015462_pub2_data",
+    "study_count": 2,
+    "total_patients": 396,
+    "ricci_stability": 0.714,
+    "frontier_signal": 0.046,
+    "research_exergy": 22.318,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015470_pub2_data",
+    "study_count": 18,
+    "total_patients": 2218,
+    "ricci_stability": 0.779,
+    "frontier_signal": 0.082,
+    "research_exergy": 17.333,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015476_pub2_data",
+    "study_count": 15,
+    "total_patients": 12877,
+    "ricci_stability": 0.866,
+    "frontier_signal": 0.048,
+    "research_exergy": 14.112,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015495_data",
+    "study_count": 8,
+    "total_patients": 2109,
+    "ricci_stability": 0.816,
+    "frontier_signal": 0.081,
+    "research_exergy": 17.447,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015517_data",
+    "study_count": 12,
+    "total_patients": 1114,
+    "ricci_stability": 0.691,
+    "frontier_signal": 0.053,
+    "research_exergy": 19.033,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015518_data",
+    "study_count": 88,
+    "total_patients": 7757,
+    "ricci_stability": 0.811,
+    "frontier_signal": 0.011,
+    "research_exergy": 14.911,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015519_pub2_data",
+    "study_count": 13,
+    "total_patients": 1054,
+    "ricci_stability": 0.728,
+    "frontier_signal": 0.01,
+    "research_exergy": 19.185,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015520_data",
+    "study_count": 6,
+    "total_patients": 518,
+    "ricci_stability": 0.79,
+    "frontier_signal": 0.089,
+    "research_exergy": 21.361,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015524_pub2_data",
+    "study_count": 4,
+    "total_patients": 310,
+    "ricci_stability": 0.766,
+    "frontier_signal": 0.119,
+    "research_exergy": 23.267,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015530_pub2_data",
+    "study_count": 2,
+    "total_patients": 3067,
+    "ricci_stability": 0.714,
+    "frontier_signal": 0.389,
+    "research_exergy": 16.634,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015532_data",
+    "study_count": 5,
+    "total_patients": 1080,
+    "ricci_stability": 0.692,
+    "frontier_signal": 0.295,
+    "research_exergy": 19.118,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015536_pub2_data",
+    "study_count": 10,
+    "total_patients": 1399,
+    "ricci_stability": 0.796,
+    "frontier_signal": 0.107,
+    "research_exergy": 18.435,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015573_data",
+    "study_count": 2,
+    "total_patients": 124,
+    "ricci_stability": 0.714,
+    "frontier_signal": 0.088,
+    "research_exergy": 27.66,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015584_pub2_data",
+    "study_count": 3,
+    "total_patients": 267,
+    "ricci_stability": 0.702,
+    "frontier_signal": 0.015,
+    "research_exergy": 23.887,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015588_pub2_data",
+    "study_count": 30,
+    "total_patients": 45574,
+    "ricci_stability": 0.792,
+    "frontier_signal": 0.063,
+    "research_exergy": 12.45,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015592_pub3_data",
+    "study_count": 3,
+    "total_patients": 1420,
+    "ricci_stability": 0.748,
+    "frontier_signal": 0.281,
+    "research_exergy": 18.398,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015594_pub2_data",
+    "study_count": 2,
+    "total_patients": 116,
+    "ricci_stability": 0.714,
+    "frontier_signal": 0.058,
+    "research_exergy": 28.044,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015673_pub2_data",
+    "study_count": 7,
+    "total_patients": 1425,
+    "ricci_stability": 0.688,
+    "frontier_signal": 0.134,
+    "research_exergy": 18.389,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015701_pub2_data",
+    "study_count": 5,
+    "total_patients": 17170,
+    "ricci_stability": 0.834,
+    "frontier_signal": 0.093,
+    "research_exergy": 13.696,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015711_pub2_data",
+    "study_count": 2,
+    "total_patients": 200,
+    "ricci_stability": 0.714,
+    "frontier_signal": 0.122,
+    "research_exergy": 25.182,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015721_pub2_data",
+    "study_count": 6,
+    "total_patients": 2338,
+    "ricci_stability": 0.719,
+    "frontier_signal": 0.203,
+    "research_exergy": 17.216,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015723_pub2_data",
+    "study_count": 6,
+    "total_patients": 464,
+    "ricci_stability": 0.774,
+    "frontier_signal": 0.29,
+    "research_exergy": 21.744,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015746_pub2_data",
+    "study_count": 7,
+    "total_patients": 101976,
+    "ricci_stability": 0.749,
+    "frontier_signal": 0.237,
+    "research_exergy": 11.58,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015749_pub2_data",
+    "study_count": 8,
+    "total_patients": 906,
+    "ricci_stability": 0.755,
+    "frontier_signal": 0.111,
+    "research_exergy": 19.61,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015751_pub2_data",
+    "study_count": 6,
+    "total_patients": 329,
+    "ricci_stability": 0.829,
+    "frontier_signal": 0.096,
+    "research_exergy": 23.029,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015779_data",
+    "study_count": 6,
+    "total_patients": 1725,
+    "ricci_stability": 0.748,
+    "frontier_signal": 0.168,
+    "research_exergy": 17.918,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015786_pub2_data",
+    "study_count": 5,
+    "total_patients": 3852,
+    "ricci_stability": 0.767,
+    "frontier_signal": 0.014,
+    "research_exergy": 16.175,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015788_pub2_data",
+    "study_count": 4,
+    "total_patients": 1249,
+    "ricci_stability": 0.73,
+    "frontier_signal": 0.04,
+    "research_exergy": 18.728,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015790_pub2_data",
+    "study_count": 3,
+    "total_patients": 574,
+    "ricci_stability": 0.705,
+    "frontier_signal": 0.033,
+    "research_exergy": 21.017,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015804_pub2_data",
+    "study_count": 8,
+    "total_patients": 3619,
+    "ricci_stability": 0.842,
+    "frontier_signal": 0.002,
+    "research_exergy": 16.298,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015820_pub2_data",
+    "study_count": 6,
+    "total_patients": 515,
+    "ricci_stability": 0.758,
+    "frontier_signal": 0.193,
+    "research_exergy": 21.381,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015824_pub2_data",
+    "study_count": 12,
+    "total_patients": 3155,
+    "ricci_stability": 0.89,
+    "frontier_signal": 0.111,
+    "research_exergy": 16.576,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015839_pub2_data",
+    "study_count": 6,
+    "total_patients": 1046,
+    "ricci_stability": 0.82,
+    "frontier_signal": 0.141,
+    "research_exergy": 19.206,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015849_pub2_data",
+    "study_count": 40,
+    "total_patients": 39293,
+    "ricci_stability": 0.658,
+    "frontier_signal": 0.05,
+    "research_exergy": 12.624,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015855_data",
+    "study_count": 3,
+    "total_patients": 142,
+    "ricci_stability": 0.793,
+    "frontier_signal": 0.069,
+    "research_exergy": 26.91,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015894_pub2_data",
+    "study_count": 14,
+    "total_patients": 929,
+    "ricci_stability": 0.662,
+    "frontier_signal": 0.046,
+    "research_exergy": 19.539,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015906_pub2_data",
+    "study_count": 21,
+    "total_patients": 16828,
+    "ricci_stability": 0.782,
+    "frontier_signal": 0.073,
+    "research_exergy": 13.724,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015907_pub2_data",
+    "study_count": 13,
+    "total_patients": 937,
+    "ricci_stability": 0.658,
+    "frontier_signal": 0.142,
+    "research_exergy": 19.514,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015932_pub2_data",
+    "study_count": 15,
+    "total_patients": 2419,
+    "ricci_stability": 0.809,
+    "frontier_signal": 0.159,
+    "research_exergy": 17.14,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD016001_data",
+    "study_count": 29,
+    "total_patients": 1136,
+    "ricci_stability": 0.809,
+    "frontier_signal": 0.024,
+    "research_exergy": 18.981,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD016002_data",
+    "study_count": 34,
+    "total_patients": 1943,
+    "ricci_stability": 0.778,
+    "frontier_signal": 0.064,
+    "research_exergy": 17.636,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD016058_pub2_data",
+    "study_count": 4,
+    "total_patients": 188,
+    "ricci_stability": 0.736,
+    "frontier_signal": 0.271,
+    "research_exergy": 25.478,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD016058_pub3_data",
+    "study_count": 8,
+    "total_patients": 4652,
+    "ricci_stability": 0.882,
+    "frontier_signal": 0.169,
+    "research_exergy": 15.814,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD016064_data",
+    "study_count": 182,
+    "total_patients": 60520,
+    "ricci_stability": 0.742,
+    "frontier_signal": 0.008,
+    "research_exergy": 12.129,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD016119_data",
+    "study_count": 18,
+    "total_patients": 6901,
+    "ricci_stability": 0.851,
+    "frontier_signal": 0.094,
+    "research_exergy": 15.108,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD016120_data",
+    "study_count": 3,
+    "total_patients": 3117,
+    "ricci_stability": 0.788,
+    "frontier_signal": 0.324,
+    "research_exergy": 16.6,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD016131_data",
+    "study_count": 4,
+    "total_patients": 99931,
+    "ricci_stability": 0.818,
+    "frontier_signal": 0.123,
+    "research_exergy": 11.601,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD016136_data",
+    "study_count": 30,
+    "total_patients": 4972,
+    "ricci_stability": 0.808,
+    "frontier_signal": 0.026,
+    "research_exergy": 15.69,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD016147_data",
+    "study_count": 7,
+    "total_patients": 841,
+    "ricci_stability": 0.806,
+    "frontier_signal": 0.193,
+    "research_exergy": 19.827,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD016148_data",
+    "study_count": 14,
+    "total_patients": 9720,
+    "ricci_stability": 0.848,
+    "frontier_signal": 0.117,
+    "research_exergy": 14.545,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD016211_data",
+    "study_count": 4,
+    "total_patients": 42430,
+    "ricci_stability": 0.745,
+    "frontier_signal": 0.05,
+    "research_exergy": 12.533,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD016220_pub2_data",
+    "study_count": 3,
+    "total_patients": 97,
+    "ricci_stability": 0.768,
+    "frontier_signal": 0.431,
+    "research_exergy": 29.128,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD016274_data",
+    "study_count": 8,
+    "total_patients": 619,
+    "ricci_stability": 0.855,
+    "frontier_signal": 0.064,
+    "research_exergy": 20.771,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD016278_data",
+    "study_count": 4,
+    "total_patients": 13042,
+    "ricci_stability": 0.744,
+    "frontier_signal": 0.19,
+    "research_exergy": 14.093,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD016347_data",
+    "study_count": 6,
+    "total_patients": 17271,
+    "ricci_stability": 0.718,
+    "frontier_signal": 0.163,
+    "research_exergy": 13.688,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  }
+]

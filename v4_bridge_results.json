@@ -1,0 +1,5060 @@
+[
+  {
+    "review": "CD000028_pub4_data",
+    "void_signal": 1.991,
+    "manifold_trust": 0.76,
+    "oracle_signal": 0.527,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 1,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD000143_pub2_data",
+    "void_signal": 1.086,
+    "manifold_trust": 0.783,
+    "oracle_signal": 0.692,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 2,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD000214_pub3_data",
+    "void_signal": 2.337,
+    "manifold_trust": 0.773,
+    "oracle_signal": 0.494,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": 3.017,
+      "required_precision_se": 0.513,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 3,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD000219_pub5_data",
+    "void_signal": 2.225,
+    "manifold_trust": 0.762,
+    "oracle_signal": 0.718,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": -2.078,
+      "required_precision_se": 0.364,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 1,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD000247_pub4_data",
+    "void_signal": 1.604,
+    "manifold_trust": 0.803,
+    "oracle_signal": 0.869,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD000402_pub5_data",
+    "void_signal": 0.45,
+    "manifold_trust": 0.771,
+    "oracle_signal": 0.743,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 2,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD000478_pub5_data",
+    "void_signal": 1.033,
+    "manifold_trust": 0.78,
+    "oracle_signal": 0.832,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD000512_pub3_data",
+    "void_signal": 1.985,
+    "manifold_trust": 0.725,
+    "oracle_signal": 0.739,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD000547_pub3_data",
+    "void_signal": 2.807,
+    "manifold_trust": 0.726,
+    "oracle_signal": 0.493,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": 0.41,
+      "required_precision_se": 0.09,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD001059_pub6_data",
+    "void_signal": 1.7,
+    "manifold_trust": 0.738,
+    "oracle_signal": 0.83,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD001155_pub3_data",
+    "void_signal": 1.319,
+    "manifold_trust": 0.766,
+    "oracle_signal": 0.298,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 2,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD001321_pub7_data",
+    "void_signal": 1.289,
+    "manifold_trust": 0.774,
+    "oracle_signal": 0.508,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 3,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD001396_pub4_data",
+    "void_signal": 1.32,
+    "manifold_trust": 0.792,
+    "oracle_signal": 0.325,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 1,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD001431_pub6_data",
+    "void_signal": 1.054,
+    "manifold_trust": 0.807,
+    "oracle_signal": 0.746,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 3,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD001533_pub7_data",
+    "void_signal": 0.537,
+    "manifold_trust": 0.773,
+    "oracle_signal": 0.698,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD001552_pub3_data",
+    "void_signal": 1.395,
+    "manifold_trust": 0.773,
+    "oracle_signal": 0.981,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD001703_pub4_data",
+    "void_signal": 2.187,
+    "manifold_trust": 0.801,
+    "oracle_signal": 0.872,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": 0.979,
+      "required_precision_se": 0.428,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 1,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD001797_pub4_data",
+    "void_signal": 1.263,
+    "manifold_trust": 0.848,
+    "oracle_signal": 0.841,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 1,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD001837_pub4_data",
+    "void_signal": 0.8,
+    "manifold_trust": 0.76,
+    "oracle_signal": 0.419,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 3,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD001909_pub4_data",
+    "void_signal": 0.71,
+    "manifold_trust": 0.801,
+    "oracle_signal": 0.585,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 3,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD001920_pub4_data",
+    "void_signal": 1.63,
+    "manifold_trust": 0.78,
+    "oracle_signal": 0.232,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 4,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD001939_pub5_data",
+    "void_signal": 1.503,
+    "manifold_trust": 0.746,
+    "oracle_signal": 0.82,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD002042_pub6_data",
+    "void_signal": 0.414,
+    "manifold_trust": 0.761,
+    "oracle_signal": 0.7,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 2,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD002052_pub4_data",
+    "void_signal": 2.0,
+    "manifold_trust": 0.732,
+    "oracle_signal": 0.713,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD002112_pub2_data",
+    "void_signal": 0.838,
+    "manifold_trust": 0.755,
+    "oracle_signal": 0.261,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 3,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD002115_pub6_data",
+    "void_signal": 0.0,
+    "manifold_trust": 0.755,
+    "oracle_signal": 0.05,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD002118_pub7_data",
+    "void_signal": 1.35,
+    "manifold_trust": 0.691,
+    "oracle_signal": 0.826,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD002203_pub5_data",
+    "void_signal": 1.153,
+    "manifold_trust": 0.734,
+    "oracle_signal": 0.292,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD002243_pub5_data",
+    "void_signal": 1.454,
+    "manifold_trust": 0.762,
+    "oracle_signal": 0.503,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 3,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD002290_pub6_data",
+    "void_signal": 0.489,
+    "manifold_trust": 0.755,
+    "oracle_signal": 0.694,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 2,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD002971_pub6_data",
+    "void_signal": 1.086,
+    "manifold_trust": 0.733,
+    "oracle_signal": 0.834,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD002974_pub3_data",
+    "void_signal": 1.45,
+    "manifold_trust": 0.823,
+    "oracle_signal": 0.976,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD003129_pub2_data",
+    "void_signal": 1.307,
+    "manifold_trust": 0.729,
+    "oracle_signal": 0.866,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD003216_pub3_data",
+    "void_signal": 1.181,
+    "manifold_trust": 0.808,
+    "oracle_signal": 0.823,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 1,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD003218_pub3_data",
+    "void_signal": 2.121,
+    "manifold_trust": 0.799,
+    "oracle_signal": 0.416,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": 0.069,
+      "required_precision_se": 0.033,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD003331_pub6_data",
+    "void_signal": 0.454,
+    "manifold_trust": 0.772,
+    "oracle_signal": 0.6,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 1,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD003333_pub4_data",
+    "void_signal": 1.648,
+    "manifold_trust": 0.726,
+    "oracle_signal": 0.689,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD003357_pub5_data",
+    "void_signal": 1.029,
+    "manifold_trust": 0.763,
+    "oracle_signal": 0.846,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD003376_pub4_data",
+    "void_signal": 2.029,
+    "manifold_trust": 0.737,
+    "oracle_signal": 0.05,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": 1.135,
+      "required_precision_se": 0.0,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD003414_pub4_data",
+    "void_signal": 1.712,
+    "manifold_trust": 0.774,
+    "oracle_signal": 0.611,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD003429_pub5_data",
+    "void_signal": 2.062,
+    "manifold_trust": 0.748,
+    "oracle_signal": 0.413,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": -0.03,
+      "required_precision_se": 0.029,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD003451_pub3_data",
+    "void_signal": 1.199,
+    "manifold_trust": 0.782,
+    "oracle_signal": 0.406,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD003477_pub5_data",
+    "void_signal": 0.708,
+    "manifold_trust": 0.807,
+    "oracle_signal": 0.49,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 3,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD003511_pub6_data",
+    "void_signal": 1.122,
+    "manifold_trust": 0.814,
+    "oracle_signal": 0.763,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 1,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD003519_pub5_data",
+    "void_signal": 1.62,
+    "manifold_trust": 0.769,
+    "oracle_signal": 0.664,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 2,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD003594_pub7_data",
+    "void_signal": 0.839,
+    "manifold_trust": 0.749,
+    "oracle_signal": 0.788,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD003598_pub3_data",
+    "void_signal": 1.052,
+    "manifold_trust": 0.793,
+    "oracle_signal": 0.542,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 2,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD003774_pub5_data",
+    "void_signal": 0.986,
+    "manifold_trust": 0.778,
+    "oracle_signal": 0.588,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 2,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD003833_pub5_data",
+    "void_signal": 1.725,
+    "manifold_trust": 0.84,
+    "oracle_signal": 0.16,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD003962_pub3_data",
+    "void_signal": 1.333,
+    "manifold_trust": 0.743,
+    "oracle_signal": 0.953,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD004143_pub6_data",
+    "void_signal": 2.154,
+    "manifold_trust": 0.831,
+    "oracle_signal": 0.713,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": -0.67,
+      "required_precision_se": 0.203,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 1,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD004184_pub3_data",
+    "void_signal": 0.0,
+    "manifold_trust": 0.791,
+    "oracle_signal": 0.05,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD004307_pub7_data",
+    "void_signal": 0.518,
+    "manifold_trust": 0.795,
+    "oracle_signal": 0.553,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 2,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD004372_pub3_data",
+    "void_signal": 2.0,
+    "manifold_trust": 0.777,
+    "oracle_signal": 0.233,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD004406_pub6_data",
+    "void_signal": 1.153,
+    "manifold_trust": 0.777,
+    "oracle_signal": 0.611,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD004417_pub6_data",
+    "void_signal": 1.901,
+    "manifold_trust": 0.756,
+    "oracle_signal": 0.952,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD004508_pub5_data",
+    "void_signal": 1.366,
+    "manifold_trust": 0.756,
+    "oracle_signal": 0.892,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD004661_pub4_data",
+    "void_signal": 2.133,
+    "manifold_trust": 0.75,
+    "oracle_signal": 0.435,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": -0.646,
+      "required_precision_se": 0.186,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 1,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD004667_pub6_data",
+    "void_signal": 0.979,
+    "manifold_trust": 0.787,
+    "oracle_signal": 0.222,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 3,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD004703_pub3_data",
+    "void_signal": 2.033,
+    "manifold_trust": 0.801,
+    "oracle_signal": 0.671,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": 0.603,
+      "required_precision_se": 0.258,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 2,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD004736_pub6_data",
+    "void_signal": 0.609,
+    "manifold_trust": 0.778,
+    "oracle_signal": 0.634,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 1,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD004871_pub5_data",
+    "void_signal": 1.717,
+    "manifold_trust": 0.752,
+    "oracle_signal": 0.241,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 1,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD004904_pub4_data",
+    "void_signal": 1.778,
+    "manifold_trust": 0.836,
+    "oracle_signal": 0.92,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD004925_pub4_data",
+    "void_signal": 1.327,
+    "manifold_trust": 0.799,
+    "oracle_signal": 0.744,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 1,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD004953_pub5_data",
+    "void_signal": 1.486,
+    "manifold_trust": 0.765,
+    "oracle_signal": 0.743,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD004992_pub4_data",
+    "void_signal": 1.31,
+    "manifold_trust": 0.783,
+    "oracle_signal": 0.843,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD005133_pub4_data",
+    "void_signal": 0.817,
+    "manifold_trust": 0.732,
+    "oracle_signal": 0.848,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD005187_pub6_data",
+    "void_signal": 1.406,
+    "manifold_trust": 0.757,
+    "oracle_signal": 0.782,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD005343_pub7_data",
+    "void_signal": 1.45,
+    "manifold_trust": 0.755,
+    "oracle_signal": 0.172,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD005495_pub5_data",
+    "void_signal": 6.767,
+    "manifold_trust": 0.769,
+    "oracle_signal": 0.388,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": -2.299,
+      "required_precision_se": 0.226,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 5,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD005566_pub4_data",
+    "void_signal": 0.917,
+    "manifold_trust": 0.763,
+    "oracle_signal": 0.725,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 1,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD005582_pub5_data",
+    "void_signal": 2.0,
+    "manifold_trust": 0.886,
+    "oracle_signal": 0.784,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD005595_pub4_data",
+    "void_signal": 1.605,
+    "manifold_trust": 0.761,
+    "oracle_signal": 0.354,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD005951_pub5_data",
+    "void_signal": 1.091,
+    "manifold_trust": 0.789,
+    "oracle_signal": 0.714,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD006023_pub4_data",
+    "void_signal": 0.683,
+    "manifold_trust": 0.779,
+    "oracle_signal": 0.481,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 3,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD006027_pub3_data",
+    "void_signal": 1.357,
+    "manifold_trust": 0.684,
+    "oracle_signal": 0.36,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD006124_pub3_data",
+    "void_signal": 2.601,
+    "manifold_trust": 0.838,
+    "oracle_signal": 0.607,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": 0.375,
+      "required_precision_se": 0.119,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 1,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD006140_pub3_data",
+    "void_signal": 1.505,
+    "manifold_trust": 0.768,
+    "oracle_signal": 0.869,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD006182_pub3_data",
+    "void_signal": 1.708,
+    "manifold_trust": 0.726,
+    "oracle_signal": 0.893,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD006185_pub6_data",
+    "void_signal": 0.767,
+    "manifold_trust": 0.776,
+    "oracle_signal": 0.544,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 2,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD006257_pub2_data",
+    "void_signal": 0.772,
+    "manifold_trust": 0.789,
+    "oracle_signal": 0.46,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 3,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD006268_pub3_data",
+    "void_signal": 2.464,
+    "manifold_trust": 0.847,
+    "oracle_signal": 0.851,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": -1.835,
+      "required_precision_se": 0.465,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 1,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD006273_pub4_data",
+    "void_signal": 2.0,
+    "manifold_trust": 0.655,
+    "oracle_signal": 0.987,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD006404_pub5_data",
+    "void_signal": 0.858,
+    "manifold_trust": 0.785,
+    "oracle_signal": 0.798,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD006475_pub3_data",
+    "void_signal": 1.174,
+    "manifold_trust": 0.768,
+    "oracle_signal": 0.836,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD006515_pub2_data",
+    "void_signal": 2.0,
+    "manifold_trust": 0.844,
+    "oracle_signal": 0.849,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD006536_pub5_data",
+    "void_signal": 0.437,
+    "manifold_trust": 0.779,
+    "oracle_signal": 0.327,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 7,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD006606_pub5_data",
+    "void_signal": 2.0,
+    "manifold_trust": 0.8,
+    "oracle_signal": 0.917,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD006632_pub3_data",
+    "void_signal": 1.343,
+    "manifold_trust": 0.771,
+    "oracle_signal": 0.52,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD006680_pub4_data",
+    "void_signal": 1.303,
+    "manifold_trust": 0.788,
+    "oracle_signal": 0.943,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD006689_pub3_data",
+    "void_signal": 1.911,
+    "manifold_trust": 0.727,
+    "oracle_signal": 0.779,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD006712_pub3_data",
+    "void_signal": 1.372,
+    "manifold_trust": 0.784,
+    "oracle_signal": 0.293,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD006714_pub3_data",
+    "void_signal": 1.887,
+    "manifold_trust": 0.779,
+    "oracle_signal": 0.899,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD006742_pub3_data",
+    "void_signal": 2.029,
+    "manifold_trust": 0.781,
+    "oracle_signal": 0.878,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": 0.928,
+      "required_precision_se": 0.334,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD006742_pub4_data",
+    "void_signal": 2.029,
+    "manifold_trust": 0.719,
+    "oracle_signal": 0.89,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": 0.928,
+      "required_precision_se": 0.334,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD006839_pub5_data",
+    "void_signal": 1.91,
+    "manifold_trust": 0.758,
+    "oracle_signal": 0.771,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD006913_pub3_data",
+    "void_signal": 1.259,
+    "manifold_trust": 0.774,
+    "oracle_signal": 0.268,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 1,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD006919_pub5_data",
+    "void_signal": 1.965,
+    "manifold_trust": 0.801,
+    "oracle_signal": 0.906,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD006942_pub4_data",
+    "void_signal": 0.516,
+    "manifold_trust": 0.753,
+    "oracle_signal": 0.63,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD006982_pub5_data",
+    "void_signal": 2.121,
+    "manifold_trust": 0.73,
+    "oracle_signal": 0.257,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": 0.069,
+      "required_precision_se": 0.013,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD007024_pub3_data",
+    "void_signal": 1.088,
+    "manifold_trust": 0.828,
+    "oracle_signal": 0.251,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 2,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD007026_pub7_data",
+    "void_signal": 0.994,
+    "manifold_trust": 0.751,
+    "oracle_signal": 0.835,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD007079_pub4_data",
+    "void_signal": 1.611,
+    "manifold_trust": 0.77,
+    "oracle_signal": 0.791,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD007110_pub4_data",
+    "void_signal": 2.788,
+    "manifold_trust": 0.781,
+    "oracle_signal": 0.542,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": -0.676,
+      "required_precision_se": 0.2,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD007130_pub5_data",
+    "void_signal": 1.422,
+    "manifold_trust": 0.788,
+    "oracle_signal": 0.722,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD007131_pub5_data",
+    "void_signal": 1.097,
+    "manifold_trust": 0.755,
+    "oracle_signal": 0.623,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 1,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD007156_pub3_data",
+    "void_signal": 2.365,
+    "manifold_trust": 0.769,
+    "oracle_signal": 0.404,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": 0.318,
+      "required_precision_se": 0.134,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 2,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD007310_pub3_data",
+    "void_signal": 2.166,
+    "manifold_trust": 0.766,
+    "oracle_signal": 0.337,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": -0.248,
+      "required_precision_se": 0.054,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD007374_pub3_data",
+    "void_signal": 1.363,
+    "manifold_trust": 0.73,
+    "oracle_signal": 0.822,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD007491_pub3_data",
+    "void_signal": 2.119,
+    "manifold_trust": 0.771,
+    "oracle_signal": 0.774,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": -0.355,
+      "required_precision_se": 0.143,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD007569_pub4_data",
+    "void_signal": 1.45,
+    "manifold_trust": 0.78,
+    "oracle_signal": 0.769,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD007572_pub4_data",
+    "void_signal": 0.851,
+    "manifold_trust": 0.826,
+    "oracle_signal": 0.737,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 1,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD007674_pub3_data",
+    "void_signal": 1.099,
+    "manifold_trust": 0.769,
+    "oracle_signal": 0.466,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 1,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD007693_pub3_data",
+    "void_signal": 7.281,
+    "manifold_trust": 0.758,
+    "oracle_signal": 0.137,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": -0.188,
+      "required_precision_se": 0.026,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 2,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD007784_pub3_data",
+    "void_signal": 1.643,
+    "manifold_trust": 0.792,
+    "oracle_signal": 0.752,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD007798_pub6_data",
+    "void_signal": 3.046,
+    "manifold_trust": 0.789,
+    "oracle_signal": 0.654,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": -0.543,
+      "required_precision_se": 0.163,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD007837_pub3_data",
+    "void_signal": 3.478,
+    "manifold_trust": 0.765,
+    "oracle_signal": 0.251,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": -0.106,
+      "required_precision_se": 0.03,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD007859_pub5_data",
+    "void_signal": 0.0,
+    "manifold_trust": 0.871,
+    "oracle_signal": 0.05,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD007872_pub4_data",
+    "void_signal": 1.825,
+    "manifold_trust": 0.73,
+    "oracle_signal": 0.568,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD007895_pub3_data",
+    "void_signal": 1.146,
+    "manifold_trust": 0.751,
+    "oracle_signal": 0.533,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD007896_pub4_data",
+    "void_signal": 0.967,
+    "manifold_trust": 0.777,
+    "oracle_signal": 0.121,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 21,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD008063_pub3_data",
+    "void_signal": 1.951,
+    "manifold_trust": 0.771,
+    "oracle_signal": 0.156,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 7,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD008145_pub4_data",
+    "void_signal": 1.894,
+    "manifold_trust": 0.721,
+    "oracle_signal": 0.641,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD008165_pub5_data",
+    "void_signal": 1.391,
+    "manifold_trust": 0.725,
+    "oracle_signal": 0.359,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD008176_pub3_data",
+    "void_signal": 1.157,
+    "manifold_trust": 0.769,
+    "oracle_signal": 0.704,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 1,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD008309_pub3_data",
+    "void_signal": 2.436,
+    "manifold_trust": 0.745,
+    "oracle_signal": 0.796,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": 1.098,
+      "required_precision_se": 0.269,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD008349_pub5_data",
+    "void_signal": 3.059,
+    "manifold_trust": 0.785,
+    "oracle_signal": 0.254,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": 0.697,
+      "required_precision_se": 0.108,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 4,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD008469_pub3_data",
+    "void_signal": 0.936,
+    "manifold_trust": 0.793,
+    "oracle_signal": 0.75,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD008493_pub5_data",
+    "void_signal": 1.712,
+    "manifold_trust": 0.812,
+    "oracle_signal": 0.796,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD008552_pub8_data",
+    "void_signal": 0.706,
+    "manifold_trust": 0.746,
+    "oracle_signal": 0.614,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD008564_pub3_data",
+    "void_signal": 1.935,
+    "manifold_trust": 0.785,
+    "oracle_signal": 0.482,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 2,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD008576_pub5_data",
+    "void_signal": 0.774,
+    "manifold_trust": 0.782,
+    "oracle_signal": 0.84,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD008628_pub3_data",
+    "void_signal": 1.501,
+    "manifold_trust": 0.778,
+    "oracle_signal": 0.559,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD008688_pub3_data",
+    "void_signal": 2.065,
+    "manifold_trust": 0.796,
+    "oracle_signal": 0.866,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": -0.597,
+      "required_precision_se": 0.243,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD008858_pub5_data",
+    "void_signal": 1.565,
+    "manifold_trust": 0.773,
+    "oracle_signal": 0.655,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD008879_pub3_data",
+    "void_signal": 1.023,
+    "manifold_trust": 0.777,
+    "oracle_signal": 0.749,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD008940_pub4_data",
+    "void_signal": 0.993,
+    "manifold_trust": 0.759,
+    "oracle_signal": 0.753,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 1,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD008973_pub3_data",
+    "void_signal": 0.934,
+    "manifold_trust": 0.759,
+    "oracle_signal": 0.86,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD009022_pub4_data",
+    "void_signal": 1.489,
+    "manifold_trust": 0.699,
+    "oracle_signal": 0.274,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD009102_pub2_data",
+    "void_signal": 1.647,
+    "manifold_trust": 0.754,
+    "oracle_signal": 0.818,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD009106_pub3_data",
+    "void_signal": 2.0,
+    "manifold_trust": 0.828,
+    "oracle_signal": 0.476,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD009235_pub4_data",
+    "void_signal": 3.426,
+    "manifold_trust": 0.763,
+    "oracle_signal": 0.251,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": 0.452,
+      "required_precision_se": 0.068,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 2,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD009244_pub3_data",
+    "void_signal": 1.485,
+    "manifold_trust": 0.82,
+    "oracle_signal": 0.821,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD009252_pub2_data",
+    "void_signal": 1.017,
+    "manifold_trust": 0.772,
+    "oracle_signal": 0.487,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD009298_pub3_data",
+    "void_signal": 1.199,
+    "manifold_trust": 0.743,
+    "oracle_signal": 0.743,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD009362_pub4_data",
+    "void_signal": 0.486,
+    "manifold_trust": 0.791,
+    "oracle_signal": 0.625,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 2,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD009417_pub3_data",
+    "void_signal": 2.042,
+    "manifold_trust": 0.808,
+    "oracle_signal": 0.947,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": 0.468,
+      "required_precision_se": 0.578,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD009508_pub2_data",
+    "void_signal": 2.207,
+    "manifold_trust": 0.76,
+    "oracle_signal": 0.387,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": 0.45,
+      "required_precision_se": 0.106,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 1,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD009531_pub3_data",
+    "void_signal": 2.115,
+    "manifold_trust": 0.785,
+    "oracle_signal": 0.7,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": 0.248,
+      "required_precision_se": 0.103,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD009535_pub3_data",
+    "void_signal": 2.0,
+    "manifold_trust": 0.664,
+    "oracle_signal": 0.744,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD009679_pub3_data",
+    "void_signal": 0.0,
+    "manifold_trust": 0.726,
+    "oracle_signal": 0.05,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD009730_pub3_data",
+    "void_signal": 1.648,
+    "manifold_trust": 0.7,
+    "oracle_signal": 0.544,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD009733_pub4_data",
+    "void_signal": 1.945,
+    "manifold_trust": 0.881,
+    "oracle_signal": 0.912,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD009749_pub3_data",
+    "void_signal": 1.254,
+    "manifold_trust": 0.748,
+    "oracle_signal": 0.828,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD009752_pub3_data",
+    "void_signal": 2.391,
+    "manifold_trust": 0.714,
+    "oracle_signal": 0.868,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": -0.726,
+      "required_precision_se": 0.297,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD009788_pub3_data",
+    "void_signal": 1.678,
+    "manifold_trust": 0.751,
+    "oracle_signal": 0.981,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD009945_pub3_data",
+    "void_signal": 1.909,
+    "manifold_trust": 0.765,
+    "oracle_signal": 0.877,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD010001_pub4_data",
+    "void_signal": 0.802,
+    "manifold_trust": 0.797,
+    "oracle_signal": 0.659,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD010136_pub4_data",
+    "void_signal": 2.0,
+    "manifold_trust": 0.689,
+    "oracle_signal": 0.917,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD010189_pub3_data",
+    "void_signal": 1.082,
+    "manifold_trust": 0.793,
+    "oracle_signal": 0.308,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD010216_pub10_data",
+    "void_signal": 1.736,
+    "manifold_trust": 0.768,
+    "oracle_signal": 0.557,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 2,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD010216_pub9_data",
+    "void_signal": 1.93,
+    "manifold_trust": 0.775,
+    "oracle_signal": 0.589,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 2,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD010290_pub4_data",
+    "void_signal": 1.789,
+    "manifold_trust": 0.755,
+    "oracle_signal": 0.946,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD010441_pub3_data",
+    "void_signal": 1.483,
+    "manifold_trust": 0.775,
+    "oracle_signal": 0.837,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD010533_pub3_data",
+    "void_signal": 1.98,
+    "manifold_trust": 0.787,
+    "oracle_signal": 0.348,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD010583_pub6_data",
+    "void_signal": 2.383,
+    "manifold_trust": 0.769,
+    "oracle_signal": 0.91,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": -1.145,
+      "required_precision_se": 0.461,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD010779_pub2_data",
+    "void_signal": 1.297,
+    "manifold_trust": 0.839,
+    "oracle_signal": 0.373,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD010856_pub3_data",
+    "void_signal": 0.894,
+    "manifold_trust": 0.71,
+    "oracle_signal": 0.713,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD010861_pub3_data",
+    "void_signal": 1.981,
+    "manifold_trust": 0.863,
+    "oracle_signal": 0.855,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD010966_pub4_data",
+    "void_signal": 0.683,
+    "manifold_trust": 0.774,
+    "oracle_signal": 0.387,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 1,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD011039_pub2_data",
+    "void_signal": 2.0,
+    "manifold_trust": 0.885,
+    "oracle_signal": 0.923,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD011044_pub3_data",
+    "void_signal": 2.22,
+    "manifold_trust": 0.763,
+    "oracle_signal": 0.313,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": -0.397,
+      "required_precision_se": 0.098,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 2,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD011120_pub3_data",
+    "void_signal": 0.74,
+    "manifold_trust": 0.743,
+    "oracle_signal": 0.777,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD011197_pub3_data",
+    "void_signal": 3.08,
+    "manifold_trust": 0.717,
+    "oracle_signal": 0.772,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": -0.803,
+      "required_precision_se": 0.246,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD011204_pub3_data",
+    "void_signal": 0.908,
+    "manifold_trust": 0.844,
+    "oracle_signal": 0.571,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 2,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD011218_pub2_data",
+    "void_signal": 2.412,
+    "manifold_trust": 0.74,
+    "oracle_signal": 0.192,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": 0.041,
+      "required_precision_se": 0.014,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD011305_pub3_data",
+    "void_signal": 1.838,
+    "manifold_trust": 0.761,
+    "oracle_signal": 0.495,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD011330_pub2_data",
+    "void_signal": 2.718,
+    "manifold_trust": 0.75,
+    "oracle_signal": 0.428,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": -0.219,
+      "required_precision_se": 0.059,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD011381_pub3_data",
+    "void_signal": 0.702,
+    "manifold_trust": 0.789,
+    "oracle_signal": 0.757,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD011468_pub2_data",
+    "void_signal": 1.521,
+    "manifold_trust": 0.786,
+    "oracle_signal": 0.94,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD011506_pub3_data",
+    "void_signal": 1.317,
+    "manifold_trust": 0.778,
+    "oracle_signal": 0.854,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD011535_pub7_data",
+    "void_signal": 1.288,
+    "manifold_trust": 0.757,
+    "oracle_signal": 0.795,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 1,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD011575_pub3_data",
+    "void_signal": 1.246,
+    "manifold_trust": 0.717,
+    "oracle_signal": 0.812,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD011600_pub3_data",
+    "void_signal": 2.086,
+    "manifold_trust": 0.801,
+    "oracle_signal": 0.545,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": -0.356,
+      "required_precision_se": 0.162,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 1,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD011624_pub3_data",
+    "void_signal": 2.0,
+    "manifold_trust": 0.711,
+    "oracle_signal": 0.54,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD011626_pub3_data",
+    "void_signal": 2.095,
+    "manifold_trust": 0.741,
+    "oracle_signal": 0.625,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": 0.323,
+      "required_precision_se": 0.154,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD011627_pub3_data",
+    "void_signal": 0.577,
+    "manifold_trust": 0.73,
+    "oracle_signal": 0.829,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 1,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD011670_pub3_data",
+    "void_signal": 1.827,
+    "manifold_trust": 0.848,
+    "oracle_signal": 0.998,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD011671_pub3_data",
+    "void_signal": 1.296,
+    "manifold_trust": 0.812,
+    "oracle_signal": 0.709,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 2,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD011689_pub4_data",
+    "void_signal": 1.099,
+    "manifold_trust": 0.767,
+    "oracle_signal": 0.209,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 7,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD011762_pub2_data",
+    "void_signal": 1.071,
+    "manifold_trust": 0.763,
+    "oracle_signal": 0.296,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 8,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD011778_pub2_data",
+    "void_signal": 5.908,
+    "manifold_trust": 0.814,
+    "oracle_signal": 0.106,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": 0.073,
+      "required_precision_se": 0.012,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 6,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD011793_pub3_data",
+    "void_signal": 0.722,
+    "manifold_trust": 0.786,
+    "oracle_signal": 0.865,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD011841_pub3_data",
+    "void_signal": 1.494,
+    "manifold_trust": 0.766,
+    "oracle_signal": 0.412,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD011851_pub3_data",
+    "void_signal": 1.948,
+    "manifold_trust": 0.825,
+    "oracle_signal": 0.881,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD011858_pub2_data",
+    "void_signal": 0.511,
+    "manifold_trust": 0.748,
+    "oracle_signal": 0.902,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD011866_pub3_data",
+    "void_signal": 2.051,
+    "manifold_trust": 0.79,
+    "oracle_signal": 0.624,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": -3.316,
+      "required_precision_se": 0.418,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 2,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD011885_pub2_data",
+    "void_signal": 0.841,
+    "manifold_trust": 0.79,
+    "oracle_signal": 0.893,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD012067_pub3_data",
+    "void_signal": 1.424,
+    "manifold_trust": 0.775,
+    "oracle_signal": 0.455,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD012079_pub2_data",
+    "void_signal": 1.739,
+    "manifold_trust": 0.782,
+    "oracle_signal": 0.794,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD012152_pub4_data",
+    "void_signal": 2.0,
+    "manifold_trust": 0.637,
+    "oracle_signal": 0.705,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD012170_pub2_data",
+    "void_signal": 1.145,
+    "manifold_trust": 0.72,
+    "oracle_signal": 0.66,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD012178_pub2_data",
+    "void_signal": 1.523,
+    "manifold_trust": 0.756,
+    "oracle_signal": 0.812,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD012182_pub3_data",
+    "void_signal": 1.67,
+    "manifold_trust": 0.765,
+    "oracle_signal": 0.829,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 1,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD012186_pub2_data",
+    "void_signal": 1.568,
+    "manifold_trust": 0.774,
+    "oracle_signal": 0.465,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 4,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD012214_pub3_data",
+    "void_signal": 2.007,
+    "manifold_trust": 0.871,
+    "oracle_signal": 0.889,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": 1.844,
+      "required_precision_se": 0.306,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD012268_pub2_data",
+    "void_signal": 2.073,
+    "manifold_trust": 0.791,
+    "oracle_signal": 0.447,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": -0.394,
+      "required_precision_se": 0.125,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 1,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD012335_pub2_data",
+    "void_signal": 2.0,
+    "manifold_trust": 0.648,
+    "oracle_signal": 0.902,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD012397_pub2_data",
+    "void_signal": 0.0,
+    "manifold_trust": 0.687,
+    "oracle_signal": 0.05,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD012426_pub2_data",
+    "void_signal": 1.585,
+    "manifold_trust": 0.738,
+    "oracle_signal": 0.777,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD012429_pub2_data",
+    "void_signal": 1.466,
+    "manifold_trust": 0.837,
+    "oracle_signal": 0.187,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD012445_pub2_data",
+    "void_signal": 1.065,
+    "manifold_trust": 0.79,
+    "oracle_signal": 0.348,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD012503_pub3_data",
+    "void_signal": 0.547,
+    "manifold_trust": 0.805,
+    "oracle_signal": 0.714,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 2,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD012570_pub2_data",
+    "void_signal": 1.342,
+    "manifold_trust": 0.797,
+    "oracle_signal": 0.965,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD012572_pub3_data",
+    "void_signal": 1.236,
+    "manifold_trust": 0.779,
+    "oracle_signal": 0.93,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD012586_pub2_data",
+    "void_signal": 1.491,
+    "manifold_trust": 0.78,
+    "oracle_signal": 0.285,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 9,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD012589_pub2_data",
+    "void_signal": 1.084,
+    "manifold_trust": 0.802,
+    "oracle_signal": 0.845,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 1,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD012594_pub2_data",
+    "void_signal": 2.0,
+    "manifold_trust": 0.759,
+    "oracle_signal": 0.237,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD012609_pub2_data",
+    "void_signal": 1.459,
+    "manifold_trust": 0.737,
+    "oracle_signal": 0.928,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD012623_pub2_data",
+    "void_signal": 0.707,
+    "manifold_trust": 0.793,
+    "oracle_signal": 0.77,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD012635_pub2_data",
+    "void_signal": 2.026,
+    "manifold_trust": 0.752,
+    "oracle_signal": 0.911,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": -1.043,
+      "required_precision_se": 0.422,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD012642_pub2_data",
+    "void_signal": 2.617,
+    "manifold_trust": 0.794,
+    "oracle_signal": 0.654,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": -1.17,
+      "required_precision_se": 0.409,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 1,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD012693_pub3_data",
+    "void_signal": 0.549,
+    "manifold_trust": 0.785,
+    "oracle_signal": 0.494,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 1,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD012712_pub2_data",
+    "void_signal": 0.639,
+    "manifold_trust": 0.771,
+    "oracle_signal": 0.36,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 2,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD012718_pub2_data",
+    "void_signal": 2.029,
+    "manifold_trust": 0.789,
+    "oracle_signal": 0.505,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": 0.32,
+      "required_precision_se": 0.121,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD012734_pub2_data",
+    "void_signal": 1.397,
+    "manifold_trust": 0.788,
+    "oracle_signal": 0.511,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD012757_pub2_data",
+    "void_signal": 2.104,
+    "manifold_trust": 0.745,
+    "oracle_signal": 0.931,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": -1.711,
+      "required_precision_se": 0.386,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD012905_pub2_data",
+    "void_signal": 2.585,
+    "manifold_trust": 0.734,
+    "oracle_signal": 0.854,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": -2.637,
+      "required_precision_se": 0.645,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 1,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD012925_pub2_data",
+    "void_signal": 1.225,
+    "manifold_trust": 0.78,
+    "oracle_signal": 0.272,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD012942_pub2_data",
+    "void_signal": 2.489,
+    "manifold_trust": 0.778,
+    "oracle_signal": 0.709,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": 2.525,
+      "required_precision_se": 0.343,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 1,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD012993_pub2_data",
+    "void_signal": 1.288,
+    "manifold_trust": 0.739,
+    "oracle_signal": 0.535,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD012997_pub3_data",
+    "void_signal": 1.27,
+    "manifold_trust": 0.76,
+    "oracle_signal": 0.805,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013023_pub2_data",
+    "void_signal": 0.54,
+    "manifold_trust": 0.765,
+    "oracle_signal": 0.793,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013038_pub3_data",
+    "void_signal": 1.89,
+    "manifold_trust": 0.773,
+    "oracle_signal": 0.552,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013042_pub2_data",
+    "void_signal": 1.73,
+    "manifold_trust": 0.771,
+    "oracle_signal": 0.213,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 3,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013051_pub3_data",
+    "void_signal": 2.277,
+    "manifold_trust": 0.846,
+    "oracle_signal": 0.912,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": 2.603,
+      "required_precision_se": 0.446,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013052_pub3_data",
+    "void_signal": 1.964,
+    "manifold_trust": 0.807,
+    "oracle_signal": 0.797,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013053_pub3_data",
+    "void_signal": 0.838,
+    "manifold_trust": 0.836,
+    "oracle_signal": 0.66,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013054_pub3_data",
+    "void_signal": 1.581,
+    "manifold_trust": 0.767,
+    "oracle_signal": 0.912,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013055_pub3_data",
+    "void_signal": 2.433,
+    "manifold_trust": 0.851,
+    "oracle_signal": 0.698,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": 1.358,
+      "required_precision_se": 0.153,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013056_pub3_data",
+    "void_signal": 0.939,
+    "manifold_trust": 0.764,
+    "oracle_signal": 0.914,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013059_pub2_data",
+    "void_signal": 1.052,
+    "manifold_trust": 0.775,
+    "oracle_signal": 0.159,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 9,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013071_pub2_data",
+    "void_signal": 2.064,
+    "manifold_trust": 0.799,
+    "oracle_signal": 0.875,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": -0.558,
+      "required_precision_se": 0.26,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013078_pub2_data",
+    "void_signal": 2.0,
+    "manifold_trust": 0.84,
+    "oracle_signal": 0.746,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013108_pub2_data",
+    "void_signal": 1.956,
+    "manifold_trust": 0.751,
+    "oracle_signal": 0.927,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013111_pub2_data",
+    "void_signal": 2.0,
+    "manifold_trust": 0.793,
+    "oracle_signal": 0.957,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013158_pub2_data",
+    "void_signal": 1.493,
+    "manifold_trust": 0.75,
+    "oracle_signal": 0.922,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013166_pub3_data",
+    "void_signal": 1.52,
+    "manifold_trust": 0.78,
+    "oracle_signal": 0.471,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 1,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013197_pub2_data",
+    "void_signal": 1.669,
+    "manifold_trust": 0.757,
+    "oracle_signal": 0.717,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013232_pub2_data",
+    "void_signal": 1.696,
+    "manifold_trust": 0.79,
+    "oracle_signal": 0.263,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 3,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013255_pub2_data",
+    "void_signal": 0.557,
+    "manifold_trust": 0.754,
+    "oracle_signal": 0.722,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 1,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013278_pub3_data",
+    "void_signal": 1.166,
+    "manifold_trust": 0.768,
+    "oracle_signal": 0.689,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013284_pub2_data",
+    "void_signal": 1.642,
+    "manifold_trust": 0.805,
+    "oracle_signal": 0.531,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013294_pub2_data",
+    "void_signal": 2.263,
+    "manifold_trust": 0.827,
+    "oracle_signal": 0.228,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": -0.08,
+      "required_precision_se": 0.035,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 1,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013295_pub2_data",
+    "void_signal": 0.298,
+    "manifold_trust": 0.748,
+    "oracle_signal": 0.552,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 3,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013331_pub2_data",
+    "void_signal": 1.835,
+    "manifold_trust": 0.758,
+    "oracle_signal": 0.426,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013332_pub2_data",
+    "void_signal": 0.646,
+    "manifold_trust": 0.773,
+    "oracle_signal": 0.668,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 1,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013342_pub2_data",
+    "void_signal": 1.027,
+    "manifold_trust": 0.755,
+    "oracle_signal": 0.36,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 2,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013344_pub2_data",
+    "void_signal": 2.356,
+    "manifold_trust": 0.763,
+    "oracle_signal": 0.931,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": -4.065,
+      "required_precision_se": 0.853,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013353_pub2_data",
+    "void_signal": 0.0,
+    "manifold_trust": 0.76,
+    "oracle_signal": 0.05,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013355_pub2_data",
+    "void_signal": 1.607,
+    "manifold_trust": 0.74,
+    "oracle_signal": 0.433,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013358_pub2_data",
+    "void_signal": 0.674,
+    "manifold_trust": 0.766,
+    "oracle_signal": 0.353,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 2,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013366_pub2_data",
+    "void_signal": 0.842,
+    "manifold_trust": 0.803,
+    "oracle_signal": 0.813,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 1,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013377_pub2_data",
+    "void_signal": 1.702,
+    "manifold_trust": 0.834,
+    "oracle_signal": 0.611,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 1,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013396_pub2_data",
+    "void_signal": 1.679,
+    "manifold_trust": 0.792,
+    "oracle_signal": 0.793,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013408_pub2_data",
+    "void_signal": 2.086,
+    "manifold_trust": 0.807,
+    "oracle_signal": 0.779,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": -0.153,
+      "required_precision_se": 0.186,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013414_pub2_data",
+    "void_signal": 2.19,
+    "manifold_trust": 0.711,
+    "oracle_signal": 0.758,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": 0.356,
+      "required_precision_se": 0.142,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013421_pub2_data",
+    "void_signal": 1.405,
+    "manifold_trust": 0.75,
+    "oracle_signal": 0.775,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013425_pub2_data",
+    "void_signal": 1.151,
+    "manifold_trust": 0.732,
+    "oracle_signal": 0.692,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013429_pub2_data",
+    "void_signal": 1.973,
+    "manifold_trust": 0.757,
+    "oracle_signal": 0.721,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013445_pub2_data",
+    "void_signal": 0.941,
+    "manifold_trust": 0.784,
+    "oracle_signal": 0.667,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 1,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013456_pub2_data",
+    "void_signal": 0.595,
+    "manifold_trust": 0.756,
+    "oracle_signal": 0.621,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 1,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013462_pub3_data",
+    "void_signal": 0.496,
+    "manifold_trust": 0.754,
+    "oracle_signal": 0.698,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 1,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013468_pub2_data",
+    "void_signal": 2.576,
+    "manifold_trust": 0.827,
+    "oracle_signal": 0.681,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": 0.48,
+      "required_precision_se": 0.162,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 1,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013474_pub2_data",
+    "void_signal": 2.253,
+    "manifold_trust": 0.827,
+    "oracle_signal": 0.65,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": -0.427,
+      "required_precision_se": 0.129,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013476_pub2_data",
+    "void_signal": 2.121,
+    "manifold_trust": 0.722,
+    "oracle_signal": 0.416,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": -0.063,
+      "required_precision_se": 0.03,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013508_pub3_data",
+    "void_signal": 2.234,
+    "manifold_trust": 0.788,
+    "oracle_signal": 0.43,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": -0.419,
+      "required_precision_se": 0.102,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 1,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013524_pub2_data",
+    "void_signal": 1.222,
+    "manifold_trust": 0.762,
+    "oracle_signal": 0.445,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 1,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013539_pub2_data",
+    "void_signal": 2.759,
+    "manifold_trust": 0.795,
+    "oracle_signal": 0.59,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": -0.32,
+      "required_precision_se": 0.108,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013541_pub2_data",
+    "void_signal": 1.714,
+    "manifold_trust": 0.712,
+    "oracle_signal": 0.722,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013561_pub2_data",
+    "void_signal": 1.421,
+    "manifold_trust": 0.755,
+    "oracle_signal": 0.976,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013571_pub2_data",
+    "void_signal": 1.419,
+    "manifold_trust": 0.679,
+    "oracle_signal": 0.953,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013590_pub2_data",
+    "void_signal": 2.0,
+    "manifold_trust": 0.928,
+    "oracle_signal": 0.832,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013591_pub2_data",
+    "void_signal": 1.464,
+    "manifold_trust": 0.75,
+    "oracle_signal": 0.417,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013595_pub2_data",
+    "void_signal": 2.0,
+    "manifold_trust": 0.666,
+    "oracle_signal": 0.147,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013613_pub2_data",
+    "void_signal": 1.243,
+    "manifold_trust": 0.709,
+    "oracle_signal": 0.759,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013614_pub2_data",
+    "void_signal": 0.685,
+    "manifold_trust": 0.732,
+    "oracle_signal": 0.769,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 1,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013616_pub2_data",
+    "void_signal": 1.982,
+    "manifold_trust": 0.767,
+    "oracle_signal": 0.221,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 6,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013643_pub2_data",
+    "void_signal": 2.117,
+    "manifold_trust": 0.805,
+    "oracle_signal": 0.838,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": 0.936,
+      "required_precision_se": 0.211,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013672_pub2_data",
+    "void_signal": 1.069,
+    "manifold_trust": 0.787,
+    "oracle_signal": 0.834,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013707_pub2_data",
+    "void_signal": 1.065,
+    "manifold_trust": 0.79,
+    "oracle_signal": 0.852,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013715_pub2_data",
+    "void_signal": 1.78,
+    "manifold_trust": 0.732,
+    "oracle_signal": 0.944,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013719_pub2_data",
+    "void_signal": 0.761,
+    "manifold_trust": 0.765,
+    "oracle_signal": 0.836,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013726_pub2_data",
+    "void_signal": 2.345,
+    "manifold_trust": 0.828,
+    "oracle_signal": 0.395,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": 0.193,
+      "required_precision_se": 0.057,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 1,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013729_pub2_data",
+    "void_signal": 1.819,
+    "manifold_trust": 0.749,
+    "oracle_signal": 0.271,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013745_pub2_data",
+    "void_signal": 1.212,
+    "manifold_trust": 0.789,
+    "oracle_signal": 0.826,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013748_pub2_data",
+    "void_signal": 1.34,
+    "manifold_trust": 0.792,
+    "oracle_signal": 0.681,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013754_pub2_data",
+    "void_signal": 1.634,
+    "manifold_trust": 0.83,
+    "oracle_signal": 0.927,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013757_pub3_data",
+    "void_signal": 1.232,
+    "manifold_trust": 0.76,
+    "oracle_signal": 0.953,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013758_pub2_data",
+    "void_signal": 2.053,
+    "manifold_trust": 0.757,
+    "oracle_signal": 0.686,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": 0.461,
+      "required_precision_se": 0.157,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013763_pub3_data",
+    "void_signal": 6.07,
+    "manifold_trust": 0.795,
+    "oracle_signal": 0.224,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": 0.313,
+      "required_precision_se": 0.047,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 2,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013764_pub2_data",
+    "void_signal": 1.137,
+    "manifold_trust": 0.787,
+    "oracle_signal": 0.559,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013773_pub2_data",
+    "void_signal": 1.405,
+    "manifold_trust": 0.788,
+    "oracle_signal": 0.685,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013774_pub2_data",
+    "void_signal": 2.323,
+    "manifold_trust": 0.767,
+    "oracle_signal": 0.322,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": 0.072,
+      "required_precision_se": 0.028,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD013789_pub2_data",
+    "void_signal": 1.129,
+    "manifold_trust": 0.748,
+    "oracle_signal": 0.579,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013800_pub2_data",
+    "void_signal": 2.0,
+    "manifold_trust": 0.802,
+    "oracle_signal": 0.866,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013810_pub2_data",
+    "void_signal": 1.72,
+    "manifold_trust": 0.797,
+    "oracle_signal": 0.262,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013816_pub2_data",
+    "void_signal": 1.249,
+    "manifold_trust": 0.727,
+    "oracle_signal": 0.874,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013821_pub2_data",
+    "void_signal": 1.316,
+    "manifold_trust": 0.765,
+    "oracle_signal": 0.835,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013822_pub2_data",
+    "void_signal": 2.0,
+    "manifold_trust": 0.859,
+    "oracle_signal": 0.937,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013823_pub2_data",
+    "void_signal": 2.0,
+    "manifold_trust": 0.862,
+    "oracle_signal": 0.424,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013827_pub2_data",
+    "void_signal": 0.855,
+    "manifold_trust": 0.763,
+    "oracle_signal": 0.658,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013830_pub2_data",
+    "void_signal": 1.982,
+    "manifold_trust": 0.68,
+    "oracle_signal": 0.581,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013834_pub2_data",
+    "void_signal": 1.14,
+    "manifold_trust": 0.747,
+    "oracle_signal": 0.511,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013835_pub2_data",
+    "void_signal": 0.0,
+    "manifold_trust": 0.669,
+    "oracle_signal": 0.05,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013844_pub2_data",
+    "void_signal": 1.153,
+    "manifold_trust": 0.748,
+    "oracle_signal": 0.828,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 1,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD013853_pub2_data",
+    "void_signal": 2.019,
+    "manifold_trust": 0.748,
+    "oracle_signal": 0.523,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": -0.156,
+      "required_precision_se": 0.056,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014040_pub2_data",
+    "void_signal": 2.0,
+    "manifold_trust": 0.805,
+    "oracle_signal": 0.706,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD014089_data",
+    "void_signal": 0.0,
+    "manifold_trust": 0.789,
+    "oracle_signal": 0.05,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 2,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD014145_pub2_data",
+    "void_signal": 1.42,
+    "manifold_trust": 0.801,
+    "oracle_signal": 0.971,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD014217_pub2_data",
+    "void_signal": 1.128,
+    "manifold_trust": 0.771,
+    "oracle_signal": 0.772,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD014300_pub2_data",
+    "void_signal": 1.811,
+    "manifold_trust": 0.922,
+    "oracle_signal": 0.806,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD014353_pub2_data",
+    "void_signal": 1.447,
+    "manifold_trust": 0.818,
+    "oracle_signal": 0.809,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 1,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD014428_pub2_data",
+    "void_signal": 0.82,
+    "manifold_trust": 0.775,
+    "oracle_signal": 0.202,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD014541_pub2_data",
+    "void_signal": 1.462,
+    "manifold_trust": 0.799,
+    "oracle_signal": 0.902,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD014544_pub2_data",
+    "void_signal": 0.0,
+    "manifold_trust": 0.729,
+    "oracle_signal": 0.05,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD014580_pub2_data",
+    "void_signal": 2.345,
+    "manifold_trust": 0.863,
+    "oracle_signal": 0.977,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": 2.957,
+      "required_precision_se": 1.053,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014585_pub2_data",
+    "void_signal": 1.431,
+    "manifold_trust": 0.767,
+    "oracle_signal": 0.744,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD014594_pub2_data",
+    "void_signal": 0.889,
+    "manifold_trust": 0.768,
+    "oracle_signal": 0.722,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD014617_pub3_data",
+    "void_signal": 1.98,
+    "manifold_trust": 0.758,
+    "oracle_signal": 0.942,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD014624_pub2_data",
+    "void_signal": 0.635,
+    "manifold_trust": 0.805,
+    "oracle_signal": 0.439,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 12,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD014666_pub2_data",
+    "void_signal": 1.049,
+    "manifold_trust": 0.759,
+    "oracle_signal": 0.49,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 1,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD014678_pub2_data",
+    "void_signal": 2.0,
+    "manifold_trust": 0.746,
+    "oracle_signal": 0.591,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD014688_pub2_data",
+    "void_signal": 1.743,
+    "manifold_trust": 0.733,
+    "oracle_signal": 0.769,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD014713_pub2_data",
+    "void_signal": 2.123,
+    "manifold_trust": 0.792,
+    "oracle_signal": 0.958,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": -1.641,
+      "required_precision_se": 0.665,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014722_pub2_data",
+    "void_signal": 1.075,
+    "manifold_trust": 0.706,
+    "oracle_signal": 0.72,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD014736_pub2_data",
+    "void_signal": 2.444,
+    "manifold_trust": 0.724,
+    "oracle_signal": 0.428,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": -0.105,
+      "required_precision_se": 0.043,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014741_pub2_data",
+    "void_signal": 0.523,
+    "manifold_trust": 0.784,
+    "oracle_signal": 0.72,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 1,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD014755_pub2_data",
+    "void_signal": 2.0,
+    "manifold_trust": 0.742,
+    "oracle_signal": 0.87,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD014758_pub3_data",
+    "void_signal": 1.819,
+    "manifold_trust": 0.786,
+    "oracle_signal": 0.369,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 2,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD014762_pub2_data",
+    "void_signal": 1.548,
+    "manifold_trust": 0.748,
+    "oracle_signal": 0.905,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD014763_pub2_data",
+    "void_signal": 1.269,
+    "manifold_trust": 0.785,
+    "oracle_signal": 0.768,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD014769_pub2_data",
+    "void_signal": 0.941,
+    "manifold_trust": 0.796,
+    "oracle_signal": 0.617,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 1,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD014792_pub2_data",
+    "void_signal": 0.932,
+    "manifold_trust": 0.712,
+    "oracle_signal": 0.858,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD014802_pub2_data",
+    "void_signal": 2.0,
+    "manifold_trust": 0.705,
+    "oracle_signal": 0.832,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD014803_pub2_data",
+    "void_signal": 1.258,
+    "manifold_trust": 0.725,
+    "oracle_signal": 0.501,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD014808_pub2_data",
+    "void_signal": 1.503,
+    "manifold_trust": 0.832,
+    "oracle_signal": 0.857,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 1,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD014811_pub2_data",
+    "void_signal": 1.501,
+    "manifold_trust": 0.799,
+    "oracle_signal": 0.266,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD014820_pub2_data",
+    "void_signal": 1.435,
+    "manifold_trust": 0.778,
+    "oracle_signal": 0.26,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 6,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD014833_pub2_data",
+    "void_signal": 2.0,
+    "manifold_trust": 0.619,
+    "oracle_signal": 0.738,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD014844_pub2_data",
+    "void_signal": 0.901,
+    "manifold_trust": 0.736,
+    "oracle_signal": 0.881,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD014845_pub2_data",
+    "void_signal": 0.972,
+    "manifold_trust": 0.79,
+    "oracle_signal": 0.589,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD014855_pub2_data",
+    "void_signal": 1.7,
+    "manifold_trust": 0.744,
+    "oracle_signal": 0.717,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD014861_pub2_data",
+    "void_signal": 2.099,
+    "manifold_trust": 0.811,
+    "oracle_signal": 0.925,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": 0.804,
+      "required_precision_se": 0.399,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014869_pub2_data",
+    "void_signal": 0.802,
+    "manifold_trust": 0.751,
+    "oracle_signal": 0.897,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD014871_pub2_data",
+    "void_signal": 2.0,
+    "manifold_trust": 0.729,
+    "oracle_signal": 0.508,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD014872_pub2_data",
+    "void_signal": 0.64,
+    "manifold_trust": 0.789,
+    "oracle_signal": 0.372,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 1,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD014889_pub2_data",
+    "void_signal": 1.252,
+    "manifold_trust": 0.815,
+    "oracle_signal": 0.828,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD014891_pub2_data",
+    "void_signal": 2.0,
+    "manifold_trust": 0.786,
+    "oracle_signal": 0.594,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD014914_pub2_data",
+    "void_signal": 0.576,
+    "manifold_trust": 0.778,
+    "oracle_signal": 0.784,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD014920_pub2_data",
+    "void_signal": 2.0,
+    "manifold_trust": 0.827,
+    "oracle_signal": 0.994,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD014923_pub2_data",
+    "void_signal": 1.583,
+    "manifold_trust": 0.79,
+    "oracle_signal": 0.581,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD014932_pub2_data",
+    "void_signal": 1.721,
+    "manifold_trust": 0.746,
+    "oracle_signal": 0.571,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD014935_pub2_data",
+    "void_signal": 1.299,
+    "manifold_trust": 0.748,
+    "oracle_signal": 0.839,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD014937_pub2_data",
+    "void_signal": 0.845,
+    "manifold_trust": 0.772,
+    "oracle_signal": 0.668,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 1,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD014941_pub2_data",
+    "void_signal": 2.0,
+    "manifold_trust": 0.721,
+    "oracle_signal": 0.432,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD014944_pub2_data",
+    "void_signal": 2.095,
+    "manifold_trust": 0.679,
+    "oracle_signal": 0.929,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": -0.064,
+      "required_precision_se": 0.344,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD014960_pub2_data",
+    "void_signal": 1.756,
+    "manifold_trust": 0.774,
+    "oracle_signal": 0.962,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD014965_pub2_data",
+    "void_signal": 0.743,
+    "manifold_trust": 0.765,
+    "oracle_signal": 0.273,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD014966_pub2_data",
+    "void_signal": 1.568,
+    "manifold_trust": 0.761,
+    "oracle_signal": 0.733,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD014967_pub2_data",
+    "void_signal": 1.56,
+    "manifold_trust": 0.722,
+    "oracle_signal": 0.918,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD014999_pub2_data",
+    "void_signal": 2.0,
+    "manifold_trust": 0.736,
+    "oracle_signal": 0.944,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015003_pub2_data",
+    "void_signal": 0.683,
+    "manifold_trust": 0.794,
+    "oracle_signal": 0.713,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015014_pub2_data",
+    "void_signal": 1.53,
+    "manifold_trust": 0.745,
+    "oracle_signal": 0.776,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015022_pub2_data",
+    "void_signal": 0.806,
+    "manifold_trust": 0.804,
+    "oracle_signal": 0.631,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 6,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015033_pub2_data",
+    "void_signal": 2.079,
+    "manifold_trust": 0.83,
+    "oracle_signal": 0.694,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": 1.333,
+      "required_precision_se": 0.104,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015038_pub2_data",
+    "void_signal": 2.246,
+    "manifold_trust": 0.815,
+    "oracle_signal": 0.723,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": -0.364,
+      "required_precision_se": 0.148,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015040_pub2_data",
+    "void_signal": 2.121,
+    "manifold_trust": 0.831,
+    "oracle_signal": 0.805,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": -0.385,
+      "required_precision_se": 0.181,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015042_pub2_data",
+    "void_signal": 1.495,
+    "manifold_trust": 0.881,
+    "oracle_signal": 0.654,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015063_pub2_data",
+    "void_signal": 0.886,
+    "manifold_trust": 0.765,
+    "oracle_signal": 0.604,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015064_pub2_data",
+    "void_signal": 1.093,
+    "manifold_trust": 0.773,
+    "oracle_signal": 0.799,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015066_pub2_data",
+    "void_signal": 1.204,
+    "manifold_trust": 0.697,
+    "oracle_signal": 0.452,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015072_pub2_data",
+    "void_signal": 1.473,
+    "manifold_trust": 0.777,
+    "oracle_signal": 0.655,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 1,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015083_pub2_data",
+    "void_signal": 1.879,
+    "manifold_trust": 0.78,
+    "oracle_signal": 0.269,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 3,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015084_pub2_data",
+    "void_signal": 2.0,
+    "manifold_trust": 0.636,
+    "oracle_signal": 0.988,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015087_pub2_data",
+    "void_signal": 0.841,
+    "manifold_trust": 0.737,
+    "oracle_signal": 0.856,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015101_data",
+    "void_signal": 1.541,
+    "manifold_trust": 0.722,
+    "oracle_signal": 0.686,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015120_pub2_data",
+    "void_signal": 0.639,
+    "manifold_trust": 0.776,
+    "oracle_signal": 0.623,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 3,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015122_pub2_data",
+    "void_signal": 1.094,
+    "manifold_trust": 0.815,
+    "oracle_signal": 0.755,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 1,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015123_pub2_data",
+    "void_signal": 0.0,
+    "manifold_trust": 0.769,
+    "oracle_signal": 0.05,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015124_pub2_data",
+    "void_signal": 5.103,
+    "manifold_trust": 0.784,
+    "oracle_signal": 0.409,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": -0.549,
+      "required_precision_se": 0.108,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 1,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015134_pub2_data",
+    "void_signal": 2.141,
+    "manifold_trust": 0.774,
+    "oracle_signal": 0.939,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": -1.923,
+      "required_precision_se": 0.501,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015140_pub2_data",
+    "void_signal": 1.896,
+    "manifold_trust": 0.625,
+    "oracle_signal": 0.472,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015151_pub2_data",
+    "void_signal": 1.726,
+    "manifold_trust": 0.765,
+    "oracle_signal": 0.852,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 1,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015160_pub2_data",
+    "void_signal": 1.534,
+    "manifold_trust": 0.831,
+    "oracle_signal": 0.871,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015173_pub2_data",
+    "void_signal": 1.194,
+    "manifold_trust": 0.853,
+    "oracle_signal": 0.926,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 1,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015192_pub2_data",
+    "void_signal": 1.258,
+    "manifold_trust": 0.76,
+    "oracle_signal": 0.79,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015213_pub2_data",
+    "void_signal": 1.284,
+    "manifold_trust": 0.789,
+    "oracle_signal": 0.344,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015215_pub2_data",
+    "void_signal": 0.0,
+    "manifold_trust": 0.767,
+    "oracle_signal": 0.05,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015219_pub2_data",
+    "void_signal": 0.965,
+    "manifold_trust": 0.76,
+    "oracle_signal": 0.809,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 1,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015234_pub2_data",
+    "void_signal": 1.383,
+    "manifold_trust": 0.789,
+    "oracle_signal": 0.58,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 2,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015252_pub2_data",
+    "void_signal": 2.0,
+    "manifold_trust": 0.733,
+    "oracle_signal": 0.869,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015284_pub2_data",
+    "void_signal": 1.284,
+    "manifold_trust": 0.77,
+    "oracle_signal": 0.267,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015314_pub2_data",
+    "void_signal": 2.316,
+    "manifold_trust": 0.794,
+    "oracle_signal": 0.773,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": 3.057,
+      "required_precision_se": 0.457,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 1,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015326_pub2_data",
+    "void_signal": 1.493,
+    "manifold_trust": 0.779,
+    "oracle_signal": 0.392,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 1,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015331_pub2_data",
+    "void_signal": 0.807,
+    "manifold_trust": 0.79,
+    "oracle_signal": 0.451,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 1,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015332_pub2_data",
+    "void_signal": 1.362,
+    "manifold_trust": 0.778,
+    "oracle_signal": 0.335,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015350_pub2_data",
+    "void_signal": 2.783,
+    "manifold_trust": 0.771,
+    "oracle_signal": 0.584,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": -0.411,
+      "required_precision_se": 0.125,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015364_pub2_data",
+    "void_signal": 1.763,
+    "manifold_trust": 0.756,
+    "oracle_signal": 0.062,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015376_pub2_data",
+    "void_signal": 0.75,
+    "manifold_trust": 0.723,
+    "oracle_signal": 0.818,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015381_pub2_data",
+    "void_signal": 1.21,
+    "manifold_trust": 0.832,
+    "oracle_signal": 0.867,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 1,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015383_pub2_data",
+    "void_signal": 1.721,
+    "manifold_trust": 0.805,
+    "oracle_signal": 0.837,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015387_pub2_data",
+    "void_signal": 2.196,
+    "manifold_trust": 0.764,
+    "oracle_signal": 0.604,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": -0.969,
+      "required_precision_se": 0.35,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 1,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015395_pub3_data",
+    "void_signal": 2.0,
+    "manifold_trust": 0.944,
+    "oracle_signal": 0.985,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015432_pub2_data",
+    "void_signal": 1.425,
+    "manifold_trust": 0.764,
+    "oracle_signal": 0.328,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015448_pub2_data",
+    "void_signal": 1.916,
+    "manifold_trust": 0.777,
+    "oracle_signal": 0.232,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015462_pub2_data",
+    "void_signal": 2.0,
+    "manifold_trust": 0.786,
+    "oracle_signal": 0.483,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015470_pub2_data",
+    "void_signal": 1.419,
+    "manifold_trust": 0.832,
+    "oracle_signal": 0.623,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 2,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015476_pub2_data",
+    "void_signal": 0.773,
+    "manifold_trust": 0.769,
+    "oracle_signal": 0.495,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015495_data",
+    "void_signal": 1.13,
+    "manifold_trust": 0.709,
+    "oracle_signal": 0.657,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015517_data",
+    "void_signal": 2.235,
+    "manifold_trust": 0.788,
+    "oracle_signal": 0.519,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": -0.456,
+      "required_precision_se": 0.102,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015518_data",
+    "void_signal": 1.164,
+    "manifold_trust": 0.791,
+    "oracle_signal": 0.202,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 4,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015519_pub2_data",
+    "void_signal": 1.867,
+    "manifold_trust": 0.73,
+    "oracle_signal": 0.192,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015520_data",
+    "void_signal": 1.333,
+    "manifold_trust": 0.748,
+    "oracle_signal": 0.669,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015524_pub2_data",
+    "void_signal": 1.531,
+    "manifold_trust": 0.705,
+    "oracle_signal": 0.756,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015530_pub2_data",
+    "void_signal": 2.0,
+    "manifold_trust": 0.884,
+    "oracle_signal": 0.961,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015532_data",
+    "void_signal": 2.227,
+    "manifold_trust": 0.75,
+    "oracle_signal": 0.932,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": 0.9,
+      "required_precision_se": 0.49,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015536_pub2_data",
+    "void_signal": 1.282,
+    "manifold_trust": 0.769,
+    "oracle_signal": 0.711,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015573_data",
+    "void_signal": 2.0,
+    "manifold_trust": 0.739,
+    "oracle_signal": 0.669,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015584_pub2_data",
+    "void_signal": 2.121,
+    "manifold_trust": 0.893,
+    "oracle_signal": 0.222,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": 0.028,
+      "required_precision_se": 0.013,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015588_pub2_data",
+    "void_signal": 1.311,
+    "manifold_trust": 0.767,
+    "oracle_signal": 0.572,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 1,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015592_pub3_data",
+    "void_signal": 1.685,
+    "manifold_trust": 0.792,
+    "oracle_signal": 0.918,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015594_pub2_data",
+    "void_signal": 2.0,
+    "manifold_trust": 0.801,
+    "oracle_signal": 0.535,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015673_pub2_data",
+    "void_signal": 2.264,
+    "manifold_trust": 0.78,
+    "oracle_signal": 0.764,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": -0.244,
+      "required_precision_se": 0.211,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015701_pub2_data",
+    "void_signal": 0.998,
+    "manifold_trust": 0.801,
+    "oracle_signal": 0.665,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015711_pub2_data",
+    "void_signal": 2.0,
+    "manifold_trust": 0.639,
+    "oracle_signal": 0.782,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015721_pub2_data",
+    "void_signal": 1.957,
+    "manifold_trust": 0.703,
+    "oracle_signal": 0.873,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015723_pub2_data",
+    "void_signal": 1.463,
+    "manifold_trust": 0.763,
+    "oracle_signal": 0.928,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015746_pub2_data",
+    "void_signal": 1.679,
+    "manifold_trust": 0.787,
+    "oracle_signal": 0.888,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015749_pub2_data",
+    "void_signal": 1.619,
+    "manifold_trust": 0.748,
+    "oracle_signal": 0.727,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015751_pub2_data",
+    "void_signal": 1.031,
+    "manifold_trust": 0.828,
+    "oracle_signal": 0.666,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015779_data",
+    "void_signal": 1.681,
+    "manifold_trust": 0.826,
+    "oracle_signal": 0.807,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015786_pub2_data",
+    "void_signal": 1.523,
+    "manifold_trust": 0.842,
+    "oracle_signal": 0.219,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015788_pub2_data",
+    "void_signal": 1.848,
+    "manifold_trust": 0.771,
+    "oracle_signal": 0.45,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015790_pub2_data",
+    "void_signal": 2.09,
+    "manifold_trust": 0.675,
+    "oracle_signal": 0.431,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": 0.042,
+      "required_precision_se": 0.029,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015804_pub2_data",
+    "void_signal": 0.936,
+    "manifold_trust": 0.88,
+    "oracle_signal": 0.075,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 1,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015820_pub2_data",
+    "void_signal": 1.594,
+    "manifold_trust": 0.753,
+    "oracle_signal": 0.853,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015824_pub2_data",
+    "void_signal": 0.618,
+    "manifold_trust": 0.802,
+    "oracle_signal": 0.71,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 1,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015839_pub2_data",
+    "void_signal": 1.1,
+    "manifold_trust": 0.766,
+    "oracle_signal": 0.781,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015849_pub2_data",
+    "void_signal": 2.601,
+    "manifold_trust": 0.751,
+    "oracle_signal": 0.513,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": 0.701,
+      "required_precision_se": 0.263,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 2,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015855_data",
+    "void_signal": 1.306,
+    "manifold_trust": 0.774,
+    "oracle_signal": 0.591,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015894_pub2_data",
+    "void_signal": 2.556,
+    "manifold_trust": 0.745,
+    "oracle_signal": 0.493,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": 0.386,
+      "required_precision_se": 0.125,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015906_pub2_data",
+    "void_signal": 1.397,
+    "manifold_trust": 0.807,
+    "oracle_signal": 0.597,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 3,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD015907_pub2_data",
+    "void_signal": 2.598,
+    "manifold_trust": 0.757,
+    "oracle_signal": 0.784,
+    "bridge_protocol": "ACTIVE",
+    "bridge_prescription": {
+      "target_log_or": -0.974,
+      "required_precision_se": 0.275,
+      "target_sdi_affinity": 0.65
+    },
+    "informational_parasites": 0,
+    "integrity_multiplier": 2.0
+  },
+  {
+    "review": "CD015932_pub2_data",
+    "void_signal": 1.178,
+    "manifold_trust": 0.772,
+    "oracle_signal": 0.807,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD016001_data",
+    "void_signal": 1.18,
+    "manifold_trust": 0.787,
+    "oracle_signal": 0.331,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 1,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD016002_data",
+    "void_signal": 1.428,
+    "manifold_trust": 0.774,
+    "oracle_signal": 0.572,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 1,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD016058_pub2_data",
+    "void_signal": 1.798,
+    "manifold_trust": 0.755,
+    "oracle_signal": 0.917,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD016058_pub3_data",
+    "void_signal": 0.666,
+    "manifold_trust": 0.785,
+    "oracle_signal": 0.818,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD016064_data",
+    "void_signal": 1.737,
+    "manifold_trust": 0.783,
+    "oracle_signal": 0.16,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 9,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD016119_data",
+    "void_signal": 0.876,
+    "manifold_trust": 0.76,
+    "oracle_signal": 0.679,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD016120_data",
+    "void_signal": 1.344,
+    "manifold_trust": 0.669,
+    "oracle_signal": 0.957,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD016131_data",
+    "void_signal": 1.116,
+    "manifold_trust": 0.75,
+    "oracle_signal": 0.752,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD016136_data",
+    "void_signal": 1.184,
+    "manifold_trust": 0.783,
+    "oracle_signal": 0.343,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 1,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD016147_data",
+    "void_signal": 1.207,
+    "manifold_trust": 0.668,
+    "oracle_signal": 0.872,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD016148_data",
+    "void_signal": 0.897,
+    "manifold_trust": 0.785,
+    "oracle_signal": 0.728,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD016211_data",
+    "void_signal": 1.716,
+    "manifold_trust": 0.741,
+    "oracle_signal": 0.517,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD016220_pub2_data",
+    "void_signal": 1.507,
+    "manifold_trust": 0.734,
+    "oracle_signal": 0.988,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD016274_data",
+    "void_signal": 0.851,
+    "manifold_trust": 0.775,
+    "oracle_signal": 0.574,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD016278_data",
+    "void_signal": 1.716,
+    "manifold_trust": 0.787,
+    "oracle_signal": 0.843,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  },
+  {
+    "review": "CD016347_data",
+    "void_signal": 1.966,
+    "manifold_trust": 0.765,
+    "oracle_signal": 0.815,
+    "bridge_protocol": "STABLE",
+    "bridge_prescription": null,
+    "informational_parasites": 0,
+    "integrity_multiplier": 1.75
+  }
+]

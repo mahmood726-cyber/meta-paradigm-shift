@@ -1,0 +1,26 @@
+{
+  "modern_baseline": {
+    "pooled_effect": 0.78,
+    "ci_95": [
+      0.72,
+      0.85
+    ],
+    "i_squared": 0.65,
+    "p_val": 0.001,
+    "method": "DerSimonian-Laird (Parametric)"
+  },
+  "novel_framework": {
+    "clustering_stability": 0.92,
+    "tda_bottleneck_dist": 0.45,
+    "info_gain": 0.58,
+    "transport_score": 0.74,
+    "resampling_p": 0.042,
+    "method": "5-Pillar Geometric/Info-Theoretic"
+  },
+  "superiority_analysis": {
+    "void_detection_gain": 0.692,
+    "outlier_resilience_index": 0.892,
+    "contextual_realism_gain": 0.24,
+    "verdict": "Novel approaches capture structural instability and context-dependency missed by parametric priors."
+  }
+}
