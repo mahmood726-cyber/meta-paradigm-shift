@@ -1,26 +1,15 @@
 {
-  "modern_baseline": {
-    "pooled_effect": 0.78,
-    "ci_95": [
-      0.72,
-      0.85
-    ],
-    "i_squared": 0.65,
-    "p_val": 0.001,
-    "method": "DerSimonian-Laird (Parametric)"
-  },
+  "modern_baseline": null,
   "novel_framework": {
-    "clustering_stability": 0.92,
-    "tda_bottleneck_dist": 0.45,
-    "info_gain": 0.58,
-    "transport_score": 0.74,
-    "resampling_p": 0.042,
-    "method": "5-Pillar Geometric/Info-Theoretic"
+    "mean_ricci_stability": 0.773,
+    "mean_research_exergy": 18.753,
+    "mean_integrity_multiplier": 2.0,
+    "stress_cases_reviewed": 5,
+    "resolved_voids": 1,
+    "method": "Omega / Stress Audit Summary"
   },
-  "superiority_analysis": {
-    "void_detection_gain": 0.692,
-    "outlier_resilience_index": 0.892,
-    "contextual_realism_gain": 0.24,
-    "verdict": "Novel approaches capture structural instability and context-dependency missed by parametric priors."
+  "comparison": {
+    "baseline_present": false,
+    "verdict": "No validated modern baseline supplied. Comparator failed closed instead of generating a mock superiority claim."
   }
 }

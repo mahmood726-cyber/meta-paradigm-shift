@@ -1,6 +1,20 @@
 library(tools)
-data_dir <- "C:/Projects/Pairwise70/data"
-output_dir <- "C:/Projects/meta-paradigm-shift/data"
+
+args <- commandArgs(trailingOnly = FALSE)
+file_arg <- grep("^--file=", args, value = TRUE)
+if (length(file_arg) == 0) {
+  stop("Run this script with Rscript so the script path can be resolved.")
+}
+
+script_path <- normalizePath(sub("^--file=", "", file_arg[1]), winslash = "/", mustWork = TRUE)
+project_root <- normalizePath(file.path(dirname(script_path), ".."), winslash = "/", mustWork = TRUE)
+projects_root <- normalizePath(file.path(project_root, ".."), winslash = "/", mustWork = TRUE)
+data_dir <- file.path(projects_root, "Pairwise70", "data")
+output_dir <- file.path(project_root, "data")
+
+if (!dir.exists(data_dir)) {
+  stop(sprintf("Pairwise70 data directory not found at %s", data_dir))
+}
 
 if (!dir.exists(output_dir)) dir.create(output_dir, recursive = TRUE)
 

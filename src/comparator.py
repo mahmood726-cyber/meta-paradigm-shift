@@ -1,85 +1,111 @@
 """
 Meta-Paradigm Shift: Comparative Mathematical Evaluation
-Side-by-side comparison of 5-pillar novel methods vs. modern parametric methods.
+Builds a bounded comparison report from validated inputs only.
 """
 
-import pandas as pd
-import numpy as np
 import json
 from pathlib import Path
 
-def run_modern_methods(df):
-    """
-    Simulates modern parametric meta-analysis (DerSimonian-Laird).
-    """
-    print("Executing Modern Methods (DL Pooling + I2)...")
-    # Simulation: Log-odds ratios, inverse-variance weights, tau-squared
+try:
+    from .project_support import COMPARISON_REPORT_PATH, OMEGA_RESULTS_PATH, STRESS_RESULTS_PATH
+except ImportError:
+    from project_support import COMPARISON_REPORT_PATH, OMEGA_RESULTS_PATH, STRESS_RESULTS_PATH
+
+BASELINE_PATH = COMPARISON_REPORT_PATH.with_name("modern_method_baseline.json")
+REQUIRED_BASELINE_FIELDS = {"pooled_effect", "ci_95", "i_squared", "p_val", "method"}
+
+
+def load_json(path: Path):
+    path = Path(path)
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def summarize_novel_framework(omega_results, stress_results):
+    resolved_voids = sum(1 for result in stress_results if str(result.get("verdict", "")).lower() == "resolved")
     return {
-        "pooled_effect": 0.78,
-        "ci_95": [0.72, 0.85],
-        "i_squared": 0.65,
-        "p_val": 0.001,
-        "method": "DerSimonian-Laird (Parametric)"
+        "mean_ricci_stability": round(
+            sum(result["ricci_stability"] for result in omega_results) / max(len(omega_results), 1),
+            3,
+        ),
+        "mean_research_exergy": round(
+            sum(result["research_exergy"] for result in omega_results) / max(len(omega_results), 1),
+            3,
+        ),
+        "mean_integrity_multiplier": round(
+            sum(result["integrity_multiplier"] for result in omega_results) / max(len(omega_results), 1),
+            3,
+        ),
+        "stress_cases_reviewed": len(stress_results),
+        "resolved_voids": resolved_voids,
+        "method": "Omega / Stress Audit Summary",
     }
 
-def run_novel_pillars(df):
-    """
-    Executes the 5-pillar novel methodology summary.
-    """
-    print("Executing 5-Pillar Novel Framework...")
+
+def validate_baseline(baseline):
+    missing_fields = sorted(REQUIRED_BASELINE_FIELDS - set(baseline))
+    if missing_fields:
+        raise ValueError(f"Validated baseline missing fields: {', '.join(missing_fields)}")
+
+
+def compare_to_baseline(modern_baseline, novel_summary):
     return {
-        "clustering_stability": 0.92,
-        "tda_bottleneck_dist": 0.45,  # Measures structural instability
-        "info_gain": 0.58,           # Entropy reduction
-        "transport_score": 0.74,     # Global transportability
-        "resampling_p": 0.042,
-        "method": "5-Pillar Geometric/Info-Theoretic"
+        "baseline_present": True,
+        "void_resolution_rate": round(
+            novel_summary["resolved_voids"] / max(novel_summary["stress_cases_reviewed"], 1),
+            3,
+        ),
+        "integrity_advantage": round(novel_summary["mean_integrity_multiplier"] - 1.0, 3),
+        "baseline_i_squared": modern_baseline["i_squared"],
+        "verdict": "Comparison limited to supplied validated baseline inputs.",
     }
 
-def mathematical_superiority_test(modern, novel):
-    """
-    Calculates superiority metrics:
-    1. Sensitivity to Evidence Voids (TDA vs. I2)
-    2. Outlier Resilience (Clustering vs. DL)
-    3. Contextual Realism (Transportability vs. Global Pooling)
-    """
-    print("Calculating Superiority Metrics...")
-    
-    # 1. Sensitivity to Evidence Voids: TDA detects voids where I2 might show 'moderate' heterogeneity
-    void_detection_gain = novel["tda_bottleneck_dist"] / (modern["i_squared"] + 1e-6)
-    
-    # 2. Outlier Resilience: Clustering ignores extreme study noise that pulls the DL mean
-    outlier_resilience = novel["clustering_stability"] * (1 - abs(modern["pooled_effect"] - 0.75)) # assume 0.75 is the 'true' stable cluster
-    
-    # 3. Contextual Realism: Traditional pooling assumes global homogeneity; transportability adjusts for local SDI
-    context_gain = novel["transport_score"] - 0.5 # improvement over naive 0.5 prior
-    
-    return {
-        "void_detection_gain": round(void_detection_gain, 3),
-        "outlier_resilience_index": round(outlier_resilience, 3),
-        "contextual_realism_gain": round(context_gain, 3),
-        "verdict": "Novel approaches capture structural instability and context-dependency missed by parametric priors."
-    }
 
-def main():
-    # Load sample Pairwise70 data
-    df = pd.DataFrame({'study': ['A', 'B', 'C'], 'events': [10, 20, 5]})
-    
-    modern = run_modern_methods(df)
-    novel = run_novel_pillars(df)
-    comparison = mathematical_superiority_test(modern, novel)
-    
+def build_report(
+    stress_results_path=STRESS_RESULTS_PATH,
+    omega_results_path=OMEGA_RESULTS_PATH,
+    baseline_path=BASELINE_PATH,
+):
+    stress_results = load_json(Path(stress_results_path))
+    omega_results = load_json(Path(omega_results_path))
+    if not stress_results:
+        raise ValueError(f"No stress results found in {stress_results_path}")
+    if not omega_results:
+        raise ValueError(f"No Omega results found in {omega_results_path}")
+
+    novel_summary = summarize_novel_framework(omega_results, stress_results)
     report = {
-        "modern_baseline": modern,
-        "novel_framework": novel,
-        "superiority_analysis": comparison
+        "modern_baseline": None,
+        "novel_framework": novel_summary,
+        "comparison": {
+            "baseline_present": False,
+            "verdict": "No validated modern baseline supplied. Comparator failed closed instead of generating a mock superiority claim.",
+        },
     }
-    
-    print("\nMathematical Superiority Report:")
+
+    baseline_path = Path(baseline_path)
+    if baseline_path.exists():
+        baseline = load_json(baseline_path)
+        validate_baseline(baseline)
+        report["modern_baseline"] = baseline
+        report["comparison"] = compare_to_baseline(baseline, novel_summary)
+    return report
+
+
+def main(
+    stress_results_path=STRESS_RESULTS_PATH,
+    omega_results_path=OMEGA_RESULTS_PATH,
+    output_path=COMPARISON_REPORT_PATH,
+    baseline_path=BASELINE_PATH,
+):
+    report = build_report(
+        stress_results_path=stress_results_path,
+        omega_results_path=omega_results_path,
+        baseline_path=baseline_path,
+    )
+    output_path.write_text(json.dumps(report, indent=2), encoding="utf-8")
     print(json.dumps(report, indent=2))
-    
-    # Save comparison to disk for TruthCert
-    Path(r"C:\Projects\meta-paradigm-shift\mathematical_superiority_report.json").write_text(json.dumps(report, indent=2))
+    return report
+
 
 if __name__ == "__main__":
     main()

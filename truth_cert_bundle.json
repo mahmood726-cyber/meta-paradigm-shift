@@ -1,6 +1,6 @@
 {
   "project": "meta-paradigm-shift",
-  "timestamp": "2026-04-10T22:00:55.204771",
+  "timestamp": "2026-04-11T03:34:16.735253+00:00",
   "claims": {
     "methodologies_implemented": [
       "Empirical Distribution Clustering",
@@ -11,6 +11,12 @@
     ],
     "data_sources_verified": true,
     "anchor_datasets": {
+      "project_bundle": {
+        "path": "C:\\Projects\\meta-paradigm-shift\\data",
+        "hash": "8759b856b6bc3206af3b139b1c65b9c98922cde0d8123395642511cf10f97bb6",
+        "file_count": 595,
+        "status": "certified"
+      },
       "ihme_sdi": {
         "path": "C:\\Projects\\ihme-data-lakehouse\\datasets\\gbd2021_sdi_1950_2021.parquet",
         "hash": "84038452650713af0d153d407f609a729255cfdb650622a0e5db8c67b6c897ea",
@@ -25,7 +31,7 @@
     ]
   },
   "audit_log": [
-    "Verified Pairwise70 path: C:\\Projects\\Pairwise70\\data",
+    "Certified local bundle: 595 CSV files",
     "Certified IHME SDI anchor: 84038452",
     "Initialized 5-pillar novel methodology framework.",
     "Discarded parametric pooling priors.",

@@ -1,6 +1,7 @@
 [
   {
     "review": "CD000028_pub4_data",
+    "analysis": "All-cause mortality",
     "study_count": 36,
     "total_patients": 61638,
     "ricci_stability": 0.715,
@@ -11,6 +12,7 @@
   },
   {
     "review": "CD000143_pub2_data",
+    "analysis": "Extubation failure",
     "study_count": 47,
     "total_patients": 3281,
     "ricci_stability": 0.822,
@@ -21,6 +23,7 @@
   },
   {
     "review": "CD000214_pub3_data",
+    "analysis": "Smoking abstinence at longest follow-up",
     "study_count": 77,
     "total_patients": 69558,
     "ricci_stability": 0.681,
@@ -31,6 +34,7 @@
   },
   {
     "review": "CD000219_pub5_data",
+    "analysis": "Pain",
     "study_count": 27,
     "total_patients": 6860,
     "ricci_stability": 0.692,
@@ -41,6 +45,7 @@
   },
   {
     "review": "CD000247_pub4_data",
+    "analysis": "Persisting symptoms 1 to 7 days",
     "study_count": 6,
     "total_patients": 1147,
     "ricci_stability": 0.757,
@@ -51,6 +56,7 @@
   },
   {
     "review": "CD000402_pub5_data",
+    "analysis": "Endometrial hyperplasia at 1 year",
     "study_count": 51,
     "total_patients": 20746,
     "ricci_stability": 0.917,
@@ -61,6 +67,7 @@
   },
   {
     "review": "CD000478_pub5_data",
+    "analysis": "Failure to maintain remission",
     "study_count": 13,
     "total_patients": 517,
     "ricci_stability": 0.829,
@@ -71,6 +78,7 @@
   },
   {
     "review": "CD000512_pub3_data",
+    "analysis": "Death OR neurodevelopmental impairment at 18 to 26 months' postmenstrual age (trials adjusted for chronologic age and critical illness)&nbsp;",
     "study_count": 3,
     "total_patients": 3041,
     "ricci_stability": 0.716,
@@ -81,6 +89,7 @@
   },
   {
     "review": "CD000547_pub3_data",
+    "analysis": "Uterine volume (mL) (preoperative)",
     "study_count": 13,
     "total_patients": 884,
     "ricci_stability": 0.64,
@@ -91,6 +100,7 @@
   },
   {
     "review": "CD001059_pub6_data",
+    "analysis": "Pre-eclampsia",
     "study_count": 8,
     "total_patients": 37368,
     "ricci_stability": 0.746,
@@ -101,6 +111,7 @@
   },
   {
     "review": "CD001155_pub3_data",
+    "analysis": "Clinical vertebral fractures",
     "study_count": 53,
     "total_patients": 33190,
     "ricci_stability": 0.791,
@@ -111,6 +122,7 @@
   },
   {
     "review": "CD001321_pub7_data",
+    "analysis": "Symptomatic UTI: culture-verified UTI",
     "study_count": 66,
     "total_patients": 13485,
     "ricci_stability": 0.795,
@@ -121,6 +133,7 @@
   },
   {
     "review": "CD001396_pub4_data",
+    "analysis": "Self-rated overall premenstrual symptoms",
     "study_count": 30,
     "total_patients": 3400,
     "ricci_stability": 0.791,
@@ -131,6 +144,7 @@
   },
   {
     "review": "CD001431_pub6_data",
+    "analysis": "Informed values-choice congruence - all studies",
     "study_count": 22,
     "total_patients": 9379,
     "ricci_stability": 0.826,
@@ -141,6 +155,7 @@
   },
   {
     "review": "CD001533_pub7_data",
+    "analysis": "Number with frequent relapses by 12 to 24 months",
     "study_count": 14,
     "total_patients": 1682,
     "ricci_stability": 0.903,
@@ -151,6 +166,7 @@
   },
   {
     "review": "CD001552_pub3_data",
+    "analysis": "Clinical improvement at short-term follow-up: 3 months or less",
     "study_count": 5,
     "total_patients": 419,
     "ricci_stability": 0.782,
@@ -161,6 +177,7 @@
   },
   {
     "review": "CD001703_pub4_data",
+    "analysis": "Non-specific low back pain: pain intensity (0 to 100) at immediate-term follow-up (\u2264 4 weeks)",
     "study_count": 8,
     "total_patients": 1518,
     "ricci_stability": 0.696,
@@ -171,6 +188,7 @@
   },
   {
     "review": "CD001797_pub4_data",
+    "analysis": "Significant improvement in disability within 6 weeks",
     "study_count": 7,
     "total_patients": 345,
     "ricci_stability": 0.798,
@@ -181,6 +199,7 @@
   },
   {
     "review": "CD001837_pub4_data",
+    "analysis": "Quit at longest follow-up (6 + months)",
     "study_count": 65,
     "total_patients": 24249,
     "ricci_stability": 0.862,
@@ -191,6 +210,7 @@
   },
   {
     "review": "CD001909_pub4_data",
+    "analysis": "\u2265 50% reduction in seizure frequency (intention-to-treat analysis)",
     "study_count": 25,
     "total_patients": 2717,
     "ricci_stability": 0.876,
@@ -201,6 +221,7 @@
   },
   {
     "review": "CD001920_pub4_data",
+    "analysis": "Independence in ADL scales",
     "study_count": 91,
     "total_patients": 8420,
     "ricci_stability": 0.754,
@@ -211,6 +232,7 @@
   },
   {
     "review": "CD001939_pub5_data",
+    "analysis": "All-cause mortality",
     "study_count": 17,
     "total_patients": 879,
     "ricci_stability": 0.769,
@@ -221,6 +243,7 @@
   },
   {
     "review": "CD002042_pub6_data",
+    "analysis": "Participants exposed to blood transfusion (all trials)",
     "study_count": 57,
     "total_patients": 28395,
     "ricci_stability": 0.923,
@@ -231,6 +254,7 @@
   },
   {
     "review": "CD002052_pub4_data",
+    "analysis": "Hypotension",
     "study_count": 2,
     "total_patients": 106,
     "ricci_stability": 0.714,
@@ -241,6 +265,7 @@
   },
   {
     "review": "CD002112_pub2_data",
+    "analysis": "Mean number of wet nights at the end of treatment",
     "study_count": 64,
     "total_patients": 4929,
     "ricci_stability": 0.857,
@@ -251,6 +276,7 @@
   },
   {
     "review": "CD002115_pub6_data",
+    "analysis": "Self-reported improvement in faecal incontinence (continuous data)",
     "study_count": 3,
     "total_patients": 416,
     "ricci_stability": 1.0,
@@ -261,6 +287,7 @@
   },
   {
     "review": "CD002118_pub7_data",
+    "analysis": "Cumulative live birth rate from fresh and frozen transfers",
     "study_count": 3,
     "total_patients": 2328,
     "ricci_stability": 0.787,
@@ -271,6 +298,7 @@
   },
   {
     "review": "CD002203_pub5_data",
+    "analysis": "FEV1 % predicted (mean change from baseline)",
     "study_count": 19,
     "total_patients": 1790,
     "ricci_stability": 0.813,
@@ -281,6 +309,7 @@
   },
   {
     "review": "CD002243_pub5_data",
+    "analysis": "28-day all-cause mortality",
     "study_count": 75,
     "total_patients": 23233,
     "ricci_stability": 0.775,
@@ -291,6 +320,7 @@
   },
   {
     "review": "CD002290_pub6_data",
+    "analysis": "Relapse",
     "study_count": 54,
     "total_patients": 3362,
     "ricci_stability": 0.911,
@@ -301,6 +331,7 @@
   },
   {
     "review": "CD002971_pub6_data",
+    "analysis": "Necrotising enterocolitis",
     "study_count": 11,
     "total_patients": 2267,
     "ricci_stability": 0.822,
@@ -311,6 +342,7 @@
   },
   {
     "review": "CD002974_pub3_data",
+    "analysis": "Failed therapy on assigned mode of ventilation at any time point&nbsp;",
     "study_count": 3,
     "total_patients": 370,
     "ricci_stability": 0.775,
@@ -321,6 +353,7 @@
   },
   {
     "review": "CD003129_pub2_data",
+    "analysis": "Treatment response",
     "study_count": 3,
     "total_patients": 328,
     "ricci_stability": 0.793,
@@ -331,6 +364,7 @@
   },
   {
     "review": "CD003216_pub3_data",
+    "analysis": "Incidence of pressure ulcers",
     "study_count": 11,
     "total_patients": 6206,
     "ricci_stability": 0.809,
@@ -341,6 +375,7 @@
   },
   {
     "review": "CD003218_pub3_data",
+    "analysis": "Mean improvement in the Maintenance of Wakefulness Test",
     "study_count": 3,
     "total_patients": 120,
     "ricci_stability": 0.702,
@@ -351,6 +386,7 @@
   },
   {
     "review": "CD003331_pub6_data",
+    "analysis": "All-cause mortality up to 12 months' follow-up",
     "study_count": 36,
     "total_patients": 3971,
     "ricci_stability": 0.917,
@@ -361,6 +397,7 @@
   },
   {
     "review": "CD003333_pub4_data",
+    "analysis": "All-cause mortality",
     "study_count": 5,
     "total_patients": 4727,
     "ricci_stability": 0.752,
@@ -371,6 +408,7 @@
   },
   {
     "review": "CD003357_pub5_data",
+    "analysis": "Live birth rate per woman",
     "study_count": 10,
     "total_patients": 1542,
     "ricci_stability": 0.829,
@@ -381,6 +419,7 @@
   },
   {
     "review": "CD003376_pub4_data",
+    "analysis": "Clinical vertebral fractures",
     "study_count": 10,
     "total_patients": 780,
     "ricci_stability": 0.711,
@@ -391,6 +430,7 @@
   },
   {
     "review": "CD003414_pub4_data",
+    "analysis": "Live birth rate per woman",
     "study_count": 19,
     "total_patients": 4468,
     "ricci_stability": 0.745,
@@ -401,6 +441,7 @@
   },
   {
     "review": "CD003429_pub5_data",
+    "analysis": "Annualized joint bleeding rates",
     "study_count": 3,
     "total_patients": 132,
     "ricci_stability": 0.708,
@@ -411,6 +452,7 @@
   },
   {
     "review": "CD003451_pub3_data",
+    "analysis": "Overjet",
     "study_count": 19,
     "total_patients": 713,
     "ricci_stability": 0.807,
@@ -421,6 +463,7 @@
   },
   {
     "review": "CD003477_pub5_data",
+    "analysis": "Emotional well-being including quality of life",
     "study_count": 21,
     "total_patients": 710,
     "ricci_stability": 0.876,
@@ -431,6 +474,7 @@
   },
   {
     "review": "CD003511_pub6_data",
+    "analysis": "Miscarriage (all trials)",
     "study_count": 8,
     "total_patients": 1276,
     "ricci_stability": 0.817,
@@ -441,6 +485,7 @@
   },
   {
     "review": "CD003519_pub5_data",
+    "analysis": "Exclusive breastfeeding at hospital discharge to 1 month post birth",
     "study_count": 46,
     "total_patients": 6625,
     "ricci_stability": 0.755,
@@ -451,6 +496,7 @@
   },
   {
     "review": "CD003594_pub7_data",
+    "analysis": "Complete remission",
     "study_count": 18,
     "total_patients": 479,
     "ricci_stability": 0.856,
@@ -461,6 +507,7 @@
   },
   {
     "review": "CD003598_pub3_data",
+    "analysis": "All-cause death",
     "study_count": 51,
     "total_patients": 6400,
     "ricci_stability": 0.826,
@@ -471,6 +518,7 @@
   },
   {
     "review": "CD003774_pub5_data",
+    "analysis": "CMV disease",
     "study_count": 48,
     "total_patients": 6822,
     "ricci_stability": 0.835,
@@ -481,6 +529,7 @@
   },
   {
     "review": "CD003833_pub5_data",
+    "analysis": "Walking distance",
     "study_count": 6,
     "total_patients": 323,
     "ricci_stability": 0.743,
@@ -491,6 +540,7 @@
   },
   {
     "review": "CD003962_pub3_data",
+    "analysis": "Kidney failure or doubling of serum creatinine",
     "study_count": 5,
     "total_patients": 414,
     "ricci_stability": 0.79,
@@ -501,6 +551,7 @@
   },
   {
     "review": "CD004143_pub6_data",
+    "analysis": "Death from any cause: estrogen-only HT",
     "study_count": 9,
     "total_patients": 36038,
     "ricci_stability": 0.699,
@@ -511,6 +562,7 @@
   },
   {
     "review": "CD004184_pub3_data",
+    "analysis": "All-cause mortality",
     "study_count": 2,
     "total_patients": 1470,
     "ricci_stability": 1.0,
@@ -521,6 +573,7 @@
   },
   {
     "review": "CD004307_pub7_data",
+    "analysis": "Smoking cessation (subgrouped by when incentives were provided)",
     "study_count": 42,
     "total_patients": 18309,
     "ricci_stability": 0.906,
@@ -531,6 +584,7 @@
   },
   {
     "review": "CD004372_pub3_data",
+    "analysis": "Mean difference in HADS-D scores at 3-month follow-up",
     "study_count": 2,
     "total_patients": 160,
     "ricci_stability": 0.714,
@@ -541,6 +595,7 @@
   },
   {
     "review": "CD004406_pub6_data",
+    "analysis": "Resolution of symptoms post-treatment (ITT analysis)",
     "study_count": 14,
     "total_patients": 4541,
     "ricci_stability": 0.813,
@@ -551,6 +606,7 @@
   },
   {
     "review": "CD004417_pub6_data",
+    "analysis": "Number of participants with pain on days 3 to 6: delayed versus immediate antibiotics",
     "study_count": 4,
     "total_patients": 825,
     "ricci_stability": 0.725,
@@ -561,6 +617,7 @@
   },
   {
     "review": "CD004508_pub5_data",
+    "analysis": "Postoperative ileus",
     "study_count": 4,
     "total_patients": 420,
     "ricci_stability": 0.785,
@@ -571,16 +628,18 @@
   },
   {
     "review": "CD004661_pub4_data",
-    "study_count": 37,
-    "total_patients": 35062,
-    "ricci_stability": 0.701,
-    "frontier_signal": 0.037,
+    "analysis": "Death (fetal, neonatal, or later (up to 2 years' corrected age))",
+    "study_count": 32,
+    "total_patients": 35052,
+    "ricci_stability": 0.715,
+    "frontier_signal": 0.042,
     "research_exergy": 12.762,
     "frontier_status": "MAPPED",
     "integrity_multiplier": 2.0
   },
   {
     "review": "CD004667_pub6_data",
+    "analysis": "Spontaneous vaginal birth (as defined by trial authors)",
     "study_count": 60,
     "total_patients": 71456,
     "ricci_stability": 0.836,
@@ -591,6 +650,7 @@
   },
   {
     "review": "CD004703_pub3_data",
+    "analysis": "Serious adverse events",
     "study_count": 19,
     "total_patients": 1769,
     "ricci_stability": 0.711,
@@ -601,6 +661,7 @@
   },
   {
     "review": "CD004736_pub6_data",
+    "analysis": "Maternal anaemia at term (Hb less than 110 g/L at 37 weeks' gestation or more) (ALL)",
     "study_count": 38,
     "total_patients": 31266,
     "ricci_stability": 0.891,
@@ -611,6 +672,7 @@
   },
   {
     "review": "CD004871_pub5_data",
+    "analysis": "Pain (short-term)",
     "study_count": 26,
     "total_patients": 1549,
     "ricci_stability": 0.744,
@@ -621,6 +683,7 @@
   },
   {
     "review": "CD004904_pub4_data",
+    "analysis": "Postpartum endometritis",
     "study_count": 4,
     "total_patients": 976,
     "ricci_stability": 0.738,
@@ -631,6 +694,7 @@
   },
   {
     "review": "CD004925_pub4_data",
+    "analysis": "Urine leak and obstruction",
     "study_count": 32,
     "total_patients": 5434,
     "ricci_stability": 0.79,
@@ -641,6 +705,7 @@
   },
   {
     "review": "CD004953_pub5_data",
+    "analysis": "Death in the delivery room",
     "study_count": 6,
     "total_patients": 649,
     "ricci_stability": 0.771,
@@ -651,6 +716,7 @@
   },
   {
     "review": "CD004992_pub4_data",
+    "analysis": "Recurrence of pelvic pain",
     "study_count": 4,
     "total_patients": 271,
     "ricci_stability": 0.792,
@@ -661,6 +727,7 @@
   },
   {
     "review": "CD005133_pub4_data",
+    "analysis": "All symptomatic CMV disease",
     "study_count": 19,
     "total_patients": 1673,
     "ricci_stability": 0.86,
@@ -671,6 +738,7 @@
   },
   {
     "review": "CD005187_pub6_data",
+    "analysis": "Influenza",
     "study_count": 4,
     "total_patients": 1245,
     "ricci_stability": 0.781,
@@ -681,6 +749,7 @@
   },
   {
     "review": "CD005343_pub7_data",
+    "analysis": "Overall survival",
     "study_count": 4,
     "total_patients": 1700,
     "ricci_stability": 0.775,
@@ -691,6 +760,7 @@
   },
   {
     "review": "CD005495_pub5_data",
+    "analysis": "Cognitive outcome in infancy - Developmental Quotient",
     "study_count": 110,
     "total_patients": 13557,
     "ricci_stability": 0.425,
@@ -701,6 +771,7 @@
   },
   {
     "review": "CD005566_pub4_data",
+    "analysis": "Mortality, including 'no major complications'",
     "study_count": 25,
     "total_patients": 14962,
     "ricci_stability": 0.845,
@@ -711,6 +782,7 @@
   },
   {
     "review": "CD005582_pub5_data",
+    "analysis": "The presence of PHN six months after the onset of acute herpetic rash",
     "study_count": 2,
     "total_patients": 114,
     "ricci_stability": 0.714,
@@ -721,6 +793,7 @@
   },
   {
     "review": "CD005595_pub4_data",
+    "analysis": "Activity limitation (using OMAS; at the end of treatment)",
     "study_count": 5,
     "total_patients": 911,
     "ricci_stability": 0.757,
@@ -731,6 +804,7 @@
   },
   {
     "review": "CD005951_pub5_data",
+    "analysis": "Death or dependence (mRS 4\u20136) at day 90",
     "study_count": 13,
     "total_patients": 4327,
     "ricci_stability": 0.821,
@@ -741,6 +815,7 @@
   },
   {
     "review": "CD006023_pub4_data",
+    "analysis": "Death (all causes)",
     "study_count": 73,
     "total_patients": 15725,
     "ricci_stability": 0.88,
@@ -751,6 +826,7 @@
   },
   {
     "review": "CD006027_pub3_data",
+    "analysis": "Pain (change from baseline in pain score (VAS-10 cm) at 30 minutes)",
     "study_count": 5,
     "total_patients": 677,
     "ricci_stability": 0.787,
@@ -761,6 +837,7 @@
   },
   {
     "review": "CD006124_pub3_data",
+    "analysis": "Analgesia requirements",
     "study_count": 8,
     "total_patients": 842,
     "ricci_stability": 0.658,
@@ -771,6 +848,7 @@
   },
   {
     "review": "CD006140_pub3_data",
+    "analysis": "Any illicit opioid use (urine drug screen)",
     "study_count": 9,
     "total_patients": 1561,
     "ricci_stability": 0.769,
@@ -781,6 +859,7 @@
   },
   {
     "review": "CD006182_pub3_data",
+    "analysis": "Mortality or NDI at 18-24 months",
     "study_count": 3,
     "total_patients": 590,
     "ricci_stability": 0.745,
@@ -791,6 +870,7 @@
   },
   {
     "review": "CD006185_pub6_data",
+    "analysis": "Independent walking at end of intervention phase, all electromechanical devices used (critical outcome)",
     "study_count": 51,
     "total_patients": 2200,
     "ricci_stability": 0.867,
@@ -801,6 +881,7 @@
   },
   {
     "review": "CD006257_pub2_data",
+    "analysis": "Death: any cause",
     "study_count": 74,
     "total_patients": 19841,
     "ricci_stability": 0.866,
@@ -811,6 +892,7 @@
   },
   {
     "review": "CD006268_pub3_data",
+    "analysis": "Cecal intubation",
     "study_count": 10,
     "total_patients": 2345,
     "ricci_stability": 0.67,
@@ -821,6 +903,7 @@
   },
   {
     "review": "CD006273_pub4_data",
+    "analysis": "Adverse events",
     "study_count": 2,
     "total_patients": 246,
     "ricci_stability": 0.714,
@@ -831,6 +914,7 @@
   },
   {
     "review": "CD006404_pub5_data",
+    "analysis": "Total failure: day 28 (polymerase chain reaction-adjusted)",
     "study_count": 15,
     "total_patients": 5591,
     "ricci_stability": 0.854,
@@ -841,6 +925,7 @@
   },
   {
     "review": "CD006475_pub3_data",
+    "analysis": "Asthma by 2 years of age",
     "study_count": 4,
     "total_patients": 954,
     "ricci_stability": 0.81,
@@ -851,6 +936,7 @@
   },
   {
     "review": "CD006515_pub2_data",
+    "analysis": "Death",
     "study_count": 2,
     "total_patients": 109,
     "ricci_stability": 0.714,
@@ -861,6 +947,7 @@
   },
   {
     "review": "CD006536_pub5_data",
+    "analysis": "All-cause mortality",
     "study_count": 140,
     "total_patients": 12602,
     "ricci_stability": 0.92,
@@ -871,6 +958,7 @@
   },
   {
     "review": "CD006606_pub5_data",
+    "analysis": "Live birth \u2013 low risk of bias (odds ratio, random-effect)",
     "study_count": 2,
     "total_patients": 739,
     "ricci_stability": 0.714,
@@ -881,6 +969,7 @@
   },
   {
     "review": "CD006632_pub3_data",
+    "analysis": "Inhospital mortality",
     "study_count": 11,
     "total_patients": 12132,
     "ricci_stability": 0.788,
@@ -891,6 +980,7 @@
   },
   {
     "review": "CD006680_pub4_data",
+    "analysis": "6-month primary vessel patency",
     "study_count": 6,
     "total_patients": 300,
     "ricci_stability": 0.793,
@@ -901,6 +991,7 @@
   },
   {
     "review": "CD006689_pub3_data",
+    "analysis": "Maternal peripheral parasitaemia at delivery (amplification techniques)",
     "study_count": 8,
     "total_patients": 3923,
     "ricci_stability": 0.723,
@@ -911,6 +1002,7 @@
   },
   {
     "review": "CD006712_pub3_data",
+    "analysis": "Pain with dilation",
     "study_count": 8,
     "total_patients": 1166,
     "ricci_stability": 0.785,
@@ -921,6 +1013,7 @@
   },
   {
     "review": "CD006714_pub3_data",
+    "analysis": "Abortion completed with intended method (defined as fetal expulsion)",
     "study_count": 3,
     "total_patients": 275,
     "ricci_stability": 0.726,
@@ -931,6 +1024,7 @@
   },
   {
     "review": "CD006742_pub3_data",
+    "analysis": "All-Cause Mortality",
     "study_count": 5,
     "total_patients": 9128,
     "ricci_stability": 0.711,
@@ -941,6 +1035,7 @@
   },
   {
     "review": "CD006742_pub4_data",
+    "analysis": "All-Cause Mortality",
     "study_count": 5,
     "total_patients": 9128,
     "ricci_stability": 0.711,
@@ -951,6 +1046,7 @@
   },
   {
     "review": "CD006839_pub5_data",
+    "analysis": "Proportion of participants with clinical improvement in function compared to baseline",
     "study_count": 5,
     "total_patients": 360,
     "ricci_stability": 0.724,
@@ -961,6 +1057,7 @@
   },
   {
     "review": "CD006913_pub3_data",
+    "analysis": "Quality of life (short-term) -  psychotherapy vs care-as-usual, with Xiao",
     "study_count": 24,
     "total_patients": 1726,
     "ricci_stability": 0.799,
@@ -971,6 +1068,7 @@
   },
   {
     "review": "CD006919_pub5_data",
+    "analysis": "Live birth/ongoing pregnancies primary analysis",
     "study_count": 5,
     "total_patients": 381,
     "ricci_stability": 0.718,
@@ -981,6 +1079,7 @@
   },
   {
     "review": "CD006942_pub4_data",
+    "analysis": "Live birth or ongoing pregnancy rate per couple",
     "study_count": 17,
     "total_patients": 3660,
     "ricci_stability": 0.906,
@@ -991,6 +1090,7 @@
   },
   {
     "review": "CD006982_pub5_data",
+    "analysis": "Growth (g) at 3 and 6 months",
     "study_count": 3,
     "total_patients": 340,
     "ricci_stability": 0.702,
@@ -1001,6 +1101,7 @@
   },
   {
     "review": "CD007024_pub3_data",
+    "analysis": "Frequency of cocaine use",
     "study_count": 15,
     "total_patients": 971,
     "ricci_stability": 0.821,
@@ -1011,6 +1112,7 @@
   },
   {
     "review": "CD007026_pub7_data",
+    "analysis": "All-cause death",
     "study_count": 7,
     "total_patients": 1693,
     "ricci_stability": 0.834,
@@ -1021,6 +1123,7 @@
   },
   {
     "review": "CD007079_pub4_data",
+    "analysis": "Preterm birth < 37 weeks' gestation",
     "study_count": 11,
     "total_patients": 15383,
     "ricci_stability": 0.756,
@@ -1031,6 +1134,7 @@
   },
   {
     "review": "CD007110_pub4_data",
+    "analysis": "All trials",
     "study_count": 17,
     "total_patients": 7117,
     "ricci_stability": 0.642,
@@ -1041,6 +1145,7 @@
   },
   {
     "review": "CD007130_pub5_data",
+    "analysis": "Total mortality",
     "study_count": 14,
     "total_patients": 1667,
     "ricci_stability": 0.779,
@@ -1051,6 +1156,7 @@
   },
   {
     "review": "CD007131_pub5_data",
+    "analysis": "Enrolment",
     "study_count": 31,
     "total_patients": 7218,
     "ricci_stability": 0.82,
@@ -1061,6 +1167,7 @@
   },
   {
     "review": "CD007156_pub3_data",
+    "analysis": "Interincisal distance (mm)",
     "study_count": 46,
     "total_patients": 2962,
     "ricci_stability": 0.679,
@@ -1071,6 +1178,7 @@
   },
   {
     "review": "CD007310_pub3_data",
+    "analysis": "Dilation achieved (mm)",
     "study_count": 14,
     "total_patients": 2337,
     "ricci_stability": 0.698,
@@ -1081,6 +1189,7 @@
   },
   {
     "review": "CD007374_pub3_data",
+    "analysis": "Death",
     "study_count": 7,
     "total_patients": 827,
     "ricci_stability": 0.786,
@@ -1091,6 +1200,7 @@
   },
   {
     "review": "CD007491_pub3_data",
+    "analysis": "Mortality at 3 months using IPD",
     "study_count": 3,
     "total_patients": 426,
     "ricci_stability": 0.702,
@@ -1101,6 +1211,7 @@
   },
   {
     "review": "CD007569_pub4_data",
+    "analysis": "Return to work",
     "study_count": 13,
     "total_patients": 994,
     "ricci_stability": 0.775,
@@ -1111,6 +1222,7 @@
   },
   {
     "review": "CD007572_pub4_data",
+    "analysis": "Failure to induce clinical remission (6 to 12 weeks)",
     "study_count": 10,
     "total_patients": 2166,
     "ricci_stability": 0.855,
@@ -1121,6 +1233,7 @@
   },
   {
     "review": "CD007674_pub3_data",
+    "analysis": "Reduction in anxiety severity",
     "study_count": 30,
     "total_patients": 1726,
     "ricci_stability": 0.82,
@@ -1130,17 +1243,8 @@
     "integrity_multiplier": 2.0
   },
   {
-    "review": "CD007693_pub3_data",
-    "study_count": 52,
-    "total_patients": 225,
-    "ricci_stability": 0.407,
-    "frontier_signal": 0.006,
-    "research_exergy": 24.638,
-    "frontier_status": "MAPPED",
-    "integrity_multiplier": 2.0
-  },
-  {
     "review": "CD007784_pub3_data",
+    "analysis": "Major cardiovascular events",
     "study_count": 16,
     "total_patients": 39384,
     "ricci_stability": 0.753,
@@ -1151,6 +1255,7 @@
   },
   {
     "review": "CD007798_pub6_data",
+    "analysis": "Catheter-related bloodstream infection",
     "study_count": 10,
     "total_patients": 10226,
     "ricci_stability": 0.621,
@@ -1161,6 +1266,7 @@
   },
   {
     "review": "CD007837_pub3_data",
+    "analysis": "Cobb angle (\u00b0)",
     "study_count": 11,
     "total_patients": 508,
     "ricci_stability": 0.59,
@@ -1171,6 +1277,7 @@
   },
   {
     "review": "CD007859_pub5_data",
+    "analysis": "Alignment rate (LII reduction; mm): multistrand StSt versus conventional StSt",
     "study_count": 4,
     "total_patients": 96,
     "ricci_stability": 1.0,
@@ -1181,6 +1288,7 @@
   },
   {
     "review": "CD007872_pub4_data",
+    "analysis": "Estimated blood loss \u2265 500 mL",
     "study_count": 3,
     "total_patients": 18897,
     "ricci_stability": 0.733,
@@ -1191,6 +1299,7 @@
   },
   {
     "review": "CD007895_pub3_data",
+    "analysis": "Systolic blood pressure, measured as change-from-baseline",
     "study_count": 4,
     "total_patients": 792,
     "ricci_stability": 0.814,
@@ -1201,6 +1310,7 @@
   },
   {
     "review": "CD007896_pub4_data",
+    "analysis": "Systolic blood pressure",
     "study_count": 425,
     "total_patients": 78781,
     "ricci_stability": 0.838,
@@ -1211,6 +1321,7 @@
   },
   {
     "review": "CD008063_pub3_data",
+    "analysis": "Extent of substance use",
     "study_count": 148,
     "total_patients": 25278,
     "ricci_stability": 0.719,
@@ -1221,6 +1332,7 @@
   },
   {
     "review": "CD008145_pub4_data",
+    "analysis": "Reception of DTP3 by 1 year of age",
     "study_count": 7,
     "total_patients": 4930,
     "ricci_stability": 0.725,
@@ -1231,6 +1343,7 @@
   },
   {
     "review": "CD008165_pub5_data",
+    "analysis": "Medication appropriateness (as measured by an implicit tool)",
     "study_count": 8,
     "total_patients": 963,
     "ricci_stability": 0.782,
@@ -1241,6 +1354,7 @@
   },
   {
     "review": "CD008176_pub3_data",
+    "analysis": "Cardiovascular death",
     "study_count": 24,
     "total_patients": 11501,
     "ricci_stability": 0.812,
@@ -1251,6 +1365,7 @@
   },
   {
     "review": "CD008309_pub3_data",
+    "analysis": "Composite outcome of death or bronchopulmonary dysplasia (BPD) at 36 weeks' postmenstrual age (PMA)",
     "study_count": 8,
     "total_patients": 465,
     "ricci_stability": 0.672,
@@ -1261,6 +1376,7 @@
   },
   {
     "review": "CD008349_pub5_data",
+    "analysis": "Upper limb function post intervention (composite measure)",
     "study_count": 90,
     "total_patients": 3699,
     "ricci_stability": 0.62,
@@ -1271,6 +1387,7 @@
   },
   {
     "review": "CD008469_pub3_data",
+    "analysis": "Exacerbations leading to emergency department (ED) visits: subgrouped by time frame of follow-up",
     "study_count": 12,
     "total_patients": 1490,
     "ricci_stability": 0.842,
@@ -1281,6 +1398,7 @@
   },
   {
     "review": "CD008493_pub5_data",
+    "analysis": "Short-term mortality",
     "study_count": 6,
     "total_patients": 5266,
     "ricci_stability": 0.745,
@@ -1291,6 +1409,7 @@
   },
   {
     "review": "CD008552_pub8_data",
+    "analysis": "Vegetable intake",
     "study_count": 17,
     "total_patients": 2120,
     "ricci_stability": 0.876,
@@ -1301,6 +1420,7 @@
   },
   {
     "review": "CD008564_pub3_data",
+    "analysis": "Total mortality",
     "study_count": 56,
     "total_patients": 41797,
     "ricci_stability": 0.721,
@@ -1311,6 +1431,7 @@
   },
   {
     "review": "CD008576_pub5_data",
+    "analysis": "Live birth",
     "study_count": 9,
     "total_patients": 1462,
     "ricci_stability": 0.866,
@@ -1321,6 +1442,7 @@
   },
   {
     "review": "CD008628_pub3_data",
+    "analysis": "Function in the long term; measured using AOFAS",
     "study_count": 5,
     "total_patients": 329,
     "ricci_stability": 0.769,
@@ -1331,6 +1453,7 @@
   },
   {
     "review": "CD008688_pub3_data",
+    "analysis": "Pancreatic fistula (free definition)",
     "study_count": 3,
     "total_patients": 515,
     "ricci_stability": 0.708,
@@ -1341,6 +1464,7 @@
   },
   {
     "review": "CD008858_pub5_data",
+    "analysis": "Cumulative incidence of herpes zoster",
     "study_count": 5,
     "total_patients": 168409,
     "ricci_stability": 0.762,
@@ -1351,6 +1475,7 @@
   },
   {
     "review": "CD008879_pub3_data",
+    "analysis": "Non-infectious complications",
     "study_count": 16,
     "total_patients": 1753,
     "ricci_stability": 0.83,
@@ -1361,6 +1486,7 @@
   },
   {
     "review": "CD008940_pub4_data",
+    "analysis": "Participants abstinent at end of treatment",
     "study_count": 20,
     "total_patients": 1072,
     "ricci_stability": 0.834,
@@ -1371,6 +1497,7 @@
   },
   {
     "review": "CD008973_pub3_data",
+    "analysis": "Complete resolution of phimosis",
     "study_count": 10,
     "total_patients": 834,
     "ricci_stability": 0.843,
@@ -1381,6 +1508,7 @@
   },
   {
     "review": "CD009022_pub4_data",
+    "analysis": "Postoperative pain at 12 hours",
     "study_count": 6,
     "total_patients": 612,
     "ricci_stability": 0.77,
@@ -1391,6 +1519,7 @@
   },
   {
     "review": "CD009102_pub2_data",
+    "analysis": "Death before discharge",
     "study_count": 3,
     "total_patients": 1124,
     "ricci_stability": 0.752,
@@ -1401,6 +1530,7 @@
   },
   {
     "review": "CD009106_pub3_data",
+    "analysis": "Neonatal mortality in first 24 hours of life",
     "study_count": 2,
     "total_patients": 353527,
     "ricci_stability": 0.714,
@@ -1411,6 +1541,7 @@
   },
   {
     "review": "CD009235_pub4_data",
+    "analysis": "Duration of mechanical ventilation",
     "study_count": 51,
     "total_patients": 4031,
     "ricci_stability": 0.593,
@@ -1421,6 +1552,7 @@
   },
   {
     "review": "CD009244_pub3_data",
+    "analysis": "Development of anal cancer",
     "study_count": 4,
     "total_patients": 4652,
     "ricci_stability": 0.771,
@@ -1431,6 +1563,7 @@
   },
   {
     "review": "CD009252_pub2_data",
+    "analysis": "Lower urinary tract symptom-specific quality of life",
     "study_count": 13,
     "total_patients": 1286,
     "ricci_stability": 0.831,
@@ -1441,6 +1574,7 @@
   },
   {
     "review": "CD009298_pub3_data",
+    "analysis": "Operative delivery",
     "study_count": 6,
     "total_patients": 1002,
     "ricci_stability": 0.807,
@@ -1451,16 +1585,18 @@
   },
   {
     "review": "CD009362_pub4_data",
-    "study_count": 48,
-    "total_patients": 12045,
-    "ricci_stability": 0.911,
-    "frontier_signal": 0.079,
-    "research_exergy": 14.213,
+    "analysis": "Pressure ulcer",
+    "study_count": 56,
+    "total_patients": 13185,
+    "ricci_stability": 0.907,
+    "frontier_signal": 0.069,
+    "research_exergy": 14.077,
     "frontier_status": "MAPPED",
     "integrity_multiplier": 2.0
   },
   {
     "review": "CD009417_pub3_data",
+    "analysis": "Mortality (any cause during hospitalisation or follow-up)",
     "study_count": 4,
     "total_patients": 317,
     "ricci_stability": 0.71,
@@ -1471,6 +1607,7 @@
   },
   {
     "review": "CD009508_pub2_data",
+    "analysis": "Incontinence quality of life",
     "study_count": 35,
     "total_patients": 2545,
     "ricci_stability": 0.694,
@@ -1481,6 +1618,7 @@
   },
   {
     "review": "CD009531_pub3_data",
+    "analysis": "Quality of life: average change in mental health component - 12 months",
     "study_count": 3,
     "total_patients": 233,
     "ricci_stability": 0.703,
@@ -1491,6 +1629,7 @@
   },
   {
     "review": "CD009535_pub3_data",
+    "analysis": "Cardiovascular death",
     "study_count": 2,
     "total_patients": 30900,
     "ricci_stability": 0.714,
@@ -1501,6 +1640,7 @@
   },
   {
     "review": "CD009679_pub3_data",
+    "analysis": "Generic quality of life (SF-36 scores) at 24 months",
     "study_count": 8,
     "total_patients": 544,
     "ricci_stability": 1.0,
@@ -1511,6 +1651,7 @@
   },
   {
     "review": "CD009730_pub3_data",
+    "analysis": "FVC % predicted (relative change)",
     "study_count": 7,
     "total_patients": 138,
     "ricci_stability": 0.752,
@@ -1521,6 +1662,7 @@
   },
   {
     "review": "CD009733_pub4_data",
+    "analysis": "WHO grade 1 bleeding or higher \u2013 'any' bleeding&nbsp;",
     "study_count": 3,
     "total_patients": 896,
     "ricci_stability": 0.72,
@@ -1531,6 +1673,7 @@
   },
   {
     "review": "CD009749_pub3_data",
+    "analysis": "Live birth/ongoing pregnancy rate - DHEA",
     "study_count": 9,
     "total_patients": 1435,
     "ricci_stability": 0.799,
@@ -1541,6 +1684,7 @@
   },
   {
     "review": "CD009752_pub3_data",
+    "analysis": "All-cause mortality: short term (0 to 30 days post surgery)",
     "study_count": 5,
     "total_patients": 495,
     "ricci_stability": 0.676,
@@ -1551,6 +1695,7 @@
   },
   {
     "review": "CD009788_pub3_data",
+    "analysis": "Service use: hospitalization",
     "study_count": 4,
     "total_patients": 464,
     "ricci_stability": 0.749,
@@ -1561,6 +1706,7 @@
   },
   {
     "review": "CD009945_pub3_data",
+    "analysis": "50% responder",
     "study_count": 3,
     "total_patients": 172,
     "ricci_stability": 0.724,
@@ -1571,6 +1717,7 @@
   },
   {
     "review": "CD010001_pub4_data",
+    "analysis": "Live birth or ongoing pregnancy",
     "study_count": 7,
     "total_patients": 784,
     "ricci_stability": 0.862,
@@ -1581,6 +1728,7 @@
   },
   {
     "review": "CD010136_pub4_data",
+    "analysis": "Swelling at 7 days",
     "study_count": 2,
     "total_patients": 115,
     "ricci_stability": 0.714,
@@ -1591,6 +1739,7 @@
   },
   {
     "review": "CD010189_pub3_data",
+    "analysis": "Overall survival",
     "study_count": 6,
     "total_patients": 1342,
     "ricci_stability": 0.822,
@@ -1601,6 +1750,7 @@
   },
   {
     "review": "CD010216_pub10_data",
+    "analysis": "Smoking cessation",
     "study_count": 47,
     "total_patients": 19218,
     "ricci_stability": 0.742,
@@ -1611,6 +1761,7 @@
   },
   {
     "review": "CD010216_pub9_data",
+    "analysis": "Smoking cessation",
     "study_count": 41,
     "total_patients": 18144,
     "ricci_stability": 0.722,
@@ -1621,6 +1772,7 @@
   },
   {
     "review": "CD010290_pub4_data",
+    "analysis": "Live birth rate per woman by urinary gonadotropins",
     "study_count": 5,
     "total_patients": 507,
     "ricci_stability": 0.737,
@@ -1631,6 +1783,7 @@
   },
   {
     "review": "CD010441_pub3_data",
+    "analysis": "Incidence of perineal trauma (tears or episiotomy or both)",
     "study_count": 6,
     "total_patients": 799,
     "ricci_stability": 0.771,
@@ -1641,6 +1794,7 @@
   },
   {
     "review": "CD010533_pub3_data",
+    "analysis": "Overall survival (OS)",
     "study_count": 5,
     "total_patients": 2527,
     "ricci_stability": 0.716,
@@ -1651,6 +1805,7 @@
   },
   {
     "review": "CD010583_pub6_data",
+    "analysis": "Mortality (30 days)",
     "study_count": 7,
     "total_patients": 1418,
     "ricci_stability": 0.677,
@@ -1661,6 +1816,7 @@
   },
   {
     "review": "CD010779_pub2_data",
+    "analysis": "Passive range of motion without standardised force",
     "study_count": 4,
     "total_patients": 264,
     "ricci_stability": 0.794,
@@ -1671,6 +1827,7 @@
   },
   {
     "review": "CD010856_pub3_data",
+    "analysis": "Change in the number of decayed, missing or filled primary teeth (dmft)",
     "study_count": 7,
     "total_patients": 8631,
     "ricci_stability": 0.848,
@@ -1681,26 +1838,29 @@
   },
   {
     "review": "CD010861_pub3_data",
-    "study_count": 3,
-    "total_patients": 578,
-    "ricci_stability": 0.716,
-    "frontier_signal": 0.215,
-    "research_exergy": 20.994,
+    "analysis": "Maternal mortality",
+    "study_count": 4,
+    "total_patients": 593,
+    "ricci_stability": 0.695,
+    "frontier_signal": 0.173,
+    "research_exergy": 20.91,
     "frontier_status": "MAPPED",
     "integrity_multiplier": 2.0
   },
   {
     "review": "CD010966_pub4_data",
-    "study_count": 36,
-    "total_patients": 8138,
-    "ricci_stability": 0.88,
-    "frontier_signal": 0.031,
-    "research_exergy": 14.832,
+    "analysis": "FEV1 % predicted (absolute change from baseline)",
+    "study_count": 44,
+    "total_patients": 9654,
+    "ricci_stability": 0.888,
+    "frontier_signal": 0.028,
+    "research_exergy": 14.555,
     "frontier_status": "MAPPED",
     "integrity_multiplier": 2.0
   },
   {
     "review": "CD011039_pub2_data",
+    "analysis": "All-cause mortality",
     "study_count": 2,
     "total_patients": 130,
     "ricci_stability": 0.714,
@@ -1711,6 +1871,7 @@
   },
   {
     "review": "CD011044_pub3_data",
+    "analysis": "Overall survival",
     "study_count": 52,
     "total_patients": 11486,
     "ricci_stability": 0.693,
@@ -1721,6 +1882,7 @@
   },
   {
     "review": "CD011120_pub3_data",
+    "analysis": "Tobacco use cessation",
     "study_count": 19,
     "total_patients": 4147,
     "ricci_stability": 0.871,
@@ -1731,6 +1893,7 @@
   },
   {
     "review": "CD011197_pub3_data",
+    "analysis": "Mortality",
     "study_count": 9,
     "total_patients": 1187,
     "ricci_stability": 0.619,
@@ -1741,6 +1904,7 @@
   },
   {
     "review": "CD011204_pub3_data",
+    "analysis": "Cognitive function, assessed with ADAS-cog: change from baseline at 3 months",
     "study_count": 14,
     "total_patients": 4182,
     "ricci_stability": 0.846,
@@ -1751,6 +1915,7 @@
   },
   {
     "review": "CD011218_pub2_data",
+    "analysis": "Frequency of wearing a seat belt (Fernandez 2008)",
     "study_count": 6,
     "total_patients": 1273,
     "ricci_stability": 0.675,
@@ -1761,6 +1926,7 @@
   },
   {
     "review": "CD011305_pub3_data",
+    "analysis": "All-cause mortality at 0 to 7 days",
     "study_count": 4,
     "total_patients": 376,
     "ricci_stability": 0.731,
@@ -1771,6 +1937,7 @@
   },
   {
     "review": "CD011330_pub2_data",
+    "analysis": "Global symptoms score",
     "study_count": 11,
     "total_patients": 360,
     "ricci_stability": 0.648,
@@ -1781,6 +1948,7 @@
   },
   {
     "review": "CD011381_pub3_data",
+    "analysis": "Comparisons for relapse (12 months)",
     "study_count": 18,
     "total_patients": 9312,
     "ricci_stability": 0.877,
@@ -1791,6 +1959,7 @@
   },
   {
     "review": "CD011468_pub2_data",
+    "analysis": "Secondary patency",
     "study_count": 5,
     "total_patients": 333,
     "ricci_stability": 0.767,
@@ -1801,6 +1970,7 @@
   },
   {
     "review": "CD011506_pub3_data",
+    "analysis": "All-cause mortality prior to discharge",
     "study_count": 5,
     "total_patients": 2419,
     "ricci_stability": 0.791,
@@ -1811,6 +1981,7 @@
   },
   {
     "review": "CD011535_pub7_data",
+    "analysis": "Non-targeted treatments versus placebo",
     "study_count": 31,
     "total_patients": 8080,
     "ricci_stability": 0.795,
@@ -1821,6 +1992,7 @@
   },
   {
     "review": "CD011575_pub3_data",
+    "analysis": "All-cause mortality",
     "study_count": 4,
     "total_patients": 16732,
     "ricci_stability": 0.801,
@@ -1831,6 +2003,7 @@
   },
   {
     "review": "CD011600_pub3_data",
+    "analysis": "Moderate-to-severe exacerbations (Rate)",
     "study_count": 9,
     "total_patients": 29280,
     "ricci_stability": 0.706,
@@ -1841,6 +2014,7 @@
   },
   {
     "review": "CD011624_pub3_data",
+    "analysis": "Hypertensive disorders of pregnancy (including pre-eclampsia, pregnancy-induced hypertension, eclampsia)",
     "study_count": 2,
     "total_patients": 1495,
     "ricci_stability": 0.714,
@@ -1851,6 +2025,7 @@
   },
   {
     "review": "CD011626_pub3_data",
+    "analysis": "Cardiac T2* value (ms)",
     "study_count": 8,
     "total_patients": 329,
     "ricci_stability": 0.705,
@@ -1861,6 +2036,7 @@
   },
   {
     "review": "CD011627_pub3_data",
+    "analysis": "Number of participants with incontinence-associated dermatitis",
     "study_count": 20,
     "total_patients": 1196,
     "ricci_stability": 0.897,
@@ -1871,6 +2047,7 @@
   },
   {
     "review": "CD011670_pub3_data",
+    "analysis": "Overall morbidity",
     "study_count": 3,
     "total_patients": 148,
     "ricci_stability": 0.732,
@@ -1881,6 +2058,7 @@
   },
   {
     "review": "CD011671_pub3_data",
+    "analysis": "Delayed graft function",
     "study_count": 16,
     "total_patients": 3078,
     "ricci_stability": 0.794,
@@ -1891,6 +2069,7 @@
   },
   {
     "review": "CD011689_pub4_data",
+    "analysis": "Death",
     "study_count": 153,
     "total_patients": 265200,
     "ricci_stability": 0.82,
@@ -1901,6 +2080,7 @@
   },
   {
     "review": "CD011762_pub2_data",
+    "analysis": "All-cause mortality",
     "study_count": 165,
     "total_patients": 257455,
     "ricci_stability": 0.824,
@@ -1911,6 +2091,7 @@
   },
   {
     "review": "CD011778_pub2_data",
+    "analysis": "PPD (change from baseline (mm)); 3 months",
     "study_count": 44,
     "total_patients": 1795,
     "ricci_stability": 0.458,
@@ -1921,6 +2102,7 @@
   },
   {
     "review": "CD011793_pub3_data",
+    "analysis": "Mortality",
     "study_count": 10,
     "total_patients": 995,
     "ricci_stability": 0.874,
@@ -1931,6 +2113,7 @@
   },
   {
     "review": "CD011841_pub3_data",
+    "analysis": "Mean change in BCVA between baseline and 12 months (\u00b1 6)",
     "study_count": 16,
     "total_patients": 916,
     "ricci_stability": 0.77,
@@ -1941,6 +2124,7 @@
   },
   {
     "review": "CD011851_pub3_data",
+    "analysis": "Fatal cardiovascular events",
     "study_count": 4,
     "total_patients": 1656,
     "ricci_stability": 0.72,
@@ -1951,6 +2135,7 @@
   },
   {
     "review": "CD011858_pub2_data",
+    "analysis": "Extracorporeal circuit thrombosis",
     "study_count": 13,
     "total_patients": 806,
     "ricci_stability": 0.907,
@@ -1961,6 +2146,7 @@
   },
   {
     "review": "CD011866_pub3_data",
+    "analysis": "Dropouts",
     "study_count": 48,
     "total_patients": 6028,
     "ricci_stability": 0.709,
@@ -1971,6 +2157,7 @@
   },
   {
     "review": "CD011885_pub2_data",
+    "analysis": "Clinically relevant response, as defined by study authors",
     "study_count": 7,
     "total_patients": 695,
     "ricci_stability": 0.856,
@@ -1981,6 +2168,7 @@
   },
   {
     "review": "CD012067_pub3_data",
+    "analysis": "Serum creatinine [mg/dL]",
     "study_count": 14,
     "total_patients": 1577,
     "ricci_stability": 0.778,
@@ -1991,6 +2179,7 @@
   },
   {
     "review": "CD012079_pub2_data",
+    "analysis": "Awareness of prolapse (0.5 to 7 years)",
     "study_count": 18,
     "total_patients": 2934,
     "ricci_stability": 0.742,
@@ -2001,6 +2190,7 @@
   },
   {
     "review": "CD012152_pub4_data",
+    "analysis": "Hypoglycaemia",
     "study_count": 2,
     "total_patients": 2548,
     "ricci_stability": 0.714,
@@ -2011,6 +2201,7 @@
   },
   {
     "review": "CD012170_pub2_data",
+    "analysis": "Amount of physical activity",
     "study_count": 4,
     "total_patients": 1221,
     "ricci_stability": 0.814,
@@ -2021,6 +2212,7 @@
   },
   {
     "review": "CD012178_pub2_data",
+    "analysis": "Incidence of ROP at any stage",
     "study_count": 4,
     "total_patients": 532,
     "ricci_stability": 0.767,
@@ -2031,6 +2223,7 @@
   },
   {
     "review": "CD012182_pub3_data",
+    "analysis": "Pain relief of 50% or greater",
     "study_count": 20,
     "total_patients": 1496,
     "ricci_stability": 0.75,
@@ -2041,6 +2234,7 @@
   },
   {
     "review": "CD012186_pub2_data",
+    "analysis": "SAEs",
     "study_count": 91,
     "total_patients": 54948,
     "ricci_stability": 0.761,
@@ -2051,6 +2245,7 @@
   },
   {
     "review": "CD012214_pub3_data",
+    "analysis": "Regression of endometrial hyperplasia (with or without atypia) to proliferative, secretory, or atrophic endometrium",
     "study_count": 3,
     "total_patients": 131,
     "ricci_stability": 0.714,
@@ -2061,6 +2256,7 @@
   },
   {
     "review": "CD012268_pub2_data",
+    "analysis": "Body weight",
     "study_count": 21,
     "total_patients": 1359,
     "ricci_stability": 0.707,
@@ -2071,6 +2267,7 @@
   },
   {
     "review": "CD012335_pub2_data",
+    "analysis": "All\u2010cause mortality",
     "study_count": 2,
     "total_patients": 740,
     "ricci_stability": 0.714,
@@ -2080,17 +2277,8 @@
     "integrity_multiplier": 2.0
   },
   {
-    "review": "CD012397_pub2_data",
-    "study_count": 2,
-    "total_patients": 4,
-    "ricci_stability": 1.0,
-    "frontier_signal": 0.0,
-    "research_exergy": 82.979,
-    "frontier_status": "MAPPED",
-    "integrity_multiplier": 2.0
-  },
-  {
     "review": "CD012426_pub2_data",
+    "analysis": "Unfavourable functional outcome at 90 days",
     "study_count": 3,
     "total_patients": 1408,
     "ricci_stability": 0.759,
@@ -2101,6 +2289,7 @@
   },
   {
     "review": "CD012429_pub2_data",
+    "analysis": "Change in mental state (BPRS)",
     "study_count": 3,
     "total_patients": 287,
     "ricci_stability": 0.773,
@@ -2111,6 +2300,7 @@
   },
   {
     "review": "CD012445_pub2_data",
+    "analysis": "Child emotional and behavioural adjustment \u2013 postintervention",
     "study_count": 8,
     "total_patients": 489,
     "ricci_stability": 0.824,
@@ -2121,6 +2311,7 @@
   },
   {
     "review": "CD012503_pub3_data",
+    "analysis": "Mortality during follow-up (for all studies)",
     "study_count": 15,
     "total_patients": 7211,
     "ricci_stability": 0.901,
@@ -2131,6 +2322,7 @@
   },
   {
     "review": "CD012570_pub2_data",
+    "analysis": "All-cause mortality",
     "study_count": 3,
     "total_patients": 1936,
     "ricci_stability": 0.788,
@@ -2141,6 +2333,7 @@
   },
   {
     "review": "CD012572_pub3_data",
+    "analysis": "All-cause mortality",
     "study_count": 4,
     "total_patients": 632,
     "ricci_stability": 0.802,
@@ -2151,6 +2344,7 @@
   },
   {
     "review": "CD012586_pub2_data",
+    "analysis": "Live birth or ongoing pregnancy",
     "study_count": 186,
     "total_patients": 44077,
     "ricci_stability": 0.77,
@@ -2161,6 +2355,7 @@
   },
   {
     "review": "CD012589_pub2_data",
+    "analysis": "Survival of implant",
     "study_count": 9,
     "total_patients": 703,
     "ricci_stability": 0.822,
@@ -2171,6 +2366,7 @@
   },
   {
     "review": "CD012594_pub2_data",
+    "analysis": "Number of unexpected (previously unknown) adverse drug reaction reports",
     "study_count": 2,
     "total_patients": 268,
     "ricci_stability": 0.714,
@@ -2181,6 +2377,7 @@
   },
   {
     "review": "CD012609_pub2_data",
+    "analysis": "Clinical relapse",
     "study_count": 5,
     "total_patients": 731,
     "ricci_stability": 0.774,
@@ -2191,26 +2388,29 @@
   },
   {
     "review": "CD012623_pub2_data",
-    "study_count": 16,
-    "total_patients": 1355,
-    "ricci_stability": 0.876,
-    "frontier_signal": 0.139,
-    "research_exergy": 18.517,
+    "analysis": "Macular hole closure",
+    "study_count": 25,
+    "total_patients": 1823,
+    "ricci_stability": 0.887,
+    "frontier_signal": 0.116,
+    "research_exergy": 17.786,
     "frontier_status": "MAPPED",
     "integrity_multiplier": 2.0
   },
   {
     "review": "CD012635_pub2_data",
-    "study_count": 5,
-    "total_patients": 782,
-    "ricci_stability": 0.712,
-    "frontier_signal": 0.26,
-    "research_exergy": 20.043,
+    "analysis": "All-cause mortality at 24 hours",
+    "study_count": 7,
+    "total_patients": 1263,
+    "ricci_stability": 0.78,
+    "frontier_signal": 0.204,
+    "research_exergy": 18.699,
     "frontier_status": "MAPPED",
     "integrity_multiplier": 2.0
   },
   {
     "review": "CD012642_pub2_data",
+    "analysis": "Mortality (latest time reported up to hospital discharge)",
     "study_count": 20,
     "total_patients": 641,
     "ricci_stability": 0.656,
@@ -2221,6 +2421,7 @@
   },
   {
     "review": "CD012693_pub3_data",
+    "analysis": "Live birth or ongoing pregnancy",
     "study_count": 21,
     "total_patients": 7780,
     "ricci_stability": 0.901,
@@ -2231,6 +2432,7 @@
   },
   {
     "review": "CD012712_pub2_data",
+    "analysis": "Mortality before hospital discharge",
     "study_count": 59,
     "total_patients": 12313,
     "ricci_stability": 0.887,
@@ -2241,16 +2443,18 @@
   },
   {
     "review": "CD012718_pub2_data",
-    "study_count": 13,
-    "total_patients": 3674,
-    "ricci_stability": 0.711,
-    "frontier_signal": 0.051,
-    "research_exergy": 16.268,
+    "analysis": "Primary caries prevention (at end of study follow-up)",
+    "study_count": 11,
+    "total_patients": 3670,
+    "ricci_stability": 0.726,
+    "frontier_signal": 0.059,
+    "research_exergy": 16.27,
     "frontier_status": "MAPPED",
     "integrity_multiplier": 2.0
   },
   {
     "review": "CD012734_pub2_data",
+    "analysis": "All-cause mortality",
     "study_count": 7,
     "total_patients": 409,
     "ricci_stability": 0.782,
@@ -2261,6 +2465,7 @@
   },
   {
     "review": "CD012757_pub2_data",
+    "analysis": "Mortality at longest follow-up",
     "study_count": 3,
     "total_patients": 238,
     "ricci_stability": 0.704,
@@ -2271,6 +2476,7 @@
   },
   {
     "review": "CD012905_pub2_data",
+    "analysis": "Development of AKI",
     "study_count": 22,
     "total_patients": 2542,
     "ricci_stability": 0.659,
@@ -2281,6 +2487,7 @@
   },
   {
     "review": "CD012925_pub2_data",
+    "analysis": "Provider adherence to recommended practice (dichotomous outcomes)",
     "study_count": 13,
     "total_patients": 19731,
     "ricci_stability": 0.803,
@@ -2291,6 +2498,7 @@
   },
   {
     "review": "CD012942_pub2_data",
+    "analysis": "Comparison 1 All antidepressants versus placebo, Outcome 1 Rate of treatment response measured as a reduction of at least 50% on the HAM-A",
     "study_count": 23,
     "total_patients": 7267,
     "ricci_stability": 0.668,
@@ -2301,6 +2509,7 @@
   },
   {
     "review": "CD012993_pub2_data",
+    "analysis": "Change in 6MWT from baseline",
     "study_count": 5,
     "total_patients": 131,
     "ricci_stability": 0.795,
@@ -2311,6 +2520,7 @@
   },
   {
     "review": "CD012997_pub3_data",
+    "analysis": "Incidence of HUS",
     "study_count": 5,
     "total_patients": 576,
     "ricci_stability": 0.797,
@@ -2321,6 +2531,7 @@
   },
   {
     "review": "CD013023_pub2_data",
+    "analysis": "Arterial catheter failure",
     "study_count": 14,
     "total_patients": 1348,
     "ricci_stability": 0.903,
@@ -2331,6 +2542,7 @@
   },
   {
     "review": "CD013038_pub3_data",
+    "analysis": "Time to reach full sucking feeds (days)",
     "study_count": 3,
     "total_patients": 668,
     "ricci_stability": 0.726,
@@ -2341,6 +2553,7 @@
   },
   {
     "review": "CD013042_pub2_data",
+    "analysis": "Mean pain (0 to 10, 0 is no pain)",
     "study_count": 79,
     "total_patients": 6034,
     "ricci_stability": 0.743,
@@ -2351,6 +2564,7 @@
   },
   {
     "review": "CD013051_pub3_data",
+    "analysis": "Resolution of ear discharge",
     "study_count": 4,
     "total_patients": 225,
     "ricci_stability": 0.687,
@@ -2361,6 +2575,7 @@
   },
   {
     "review": "CD013052_pub3_data",
+    "analysis": "Resolution of ear discharge at 1 to 2 weeks",
     "study_count": 3,
     "total_patients": 84,
     "ricci_stability": 0.718,
@@ -2371,6 +2586,7 @@
   },
   {
     "review": "CD013053_pub3_data",
+    "analysis": "Resolution of ear discharge",
     "study_count": 6,
     "total_patients": 441,
     "ricci_stability": 0.856,
@@ -2381,6 +2597,7 @@
   },
   {
     "review": "CD013054_pub3_data",
+    "analysis": "Resolution of ear discharge 2 to 4 weeks",
     "study_count": 8,
     "total_patients": 508,
     "ricci_stability": 0.76,
@@ -2391,6 +2608,7 @@
   },
   {
     "review": "CD013055_pub3_data",
+    "analysis": "Resolution of ear discharge (2 to 4 weeks)",
     "study_count": 5,
     "total_patients": 799,
     "ricci_stability": 0.673,
@@ -2401,6 +2619,7 @@
   },
   {
     "review": "CD013056_pub3_data",
+    "analysis": "Resolution of ear discharge (1\u20132 weeks)",
     "study_count": 7,
     "total_patients": 908,
     "ricci_stability": 0.842,
@@ -2411,6 +2630,7 @@
   },
   {
     "review": "CD013059_pub2_data",
+    "analysis": "Depressive symptomatology",
     "study_count": 185,
     "total_patients": 6882,
     "ricci_stability": 0.826,
@@ -2421,6 +2641,7 @@
   },
   {
     "review": "CD013071_pub2_data",
+    "analysis": "Erectile function (AMS sexual)",
     "study_count": 3,
     "total_patients": 798,
     "ricci_stability": 0.708,
@@ -2431,6 +2652,7 @@
   },
   {
     "review": "CD013078_pub2_data",
+    "analysis": "Pain intensity at the end of the treatment (6 months)",
     "study_count": 2,
     "total_patients": 40,
     "ricci_stability": 0.714,
@@ -2440,7 +2662,19 @@
     "integrity_multiplier": 2.0
   },
   {
+    "review": "CD013105_pub2_data",
+    "analysis": "Awareness of prolapse",
+    "study_count": 3,
+    "total_patients": 527,
+    "ricci_stability": 0.731,
+    "frontier_signal": 0.136,
+    "research_exergy": 21.303,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
     "review": "CD013108_pub2_data",
+    "analysis": "Vaginal native tissue repair with vs without concomitant midurethral sling (MUS)",
     "study_count": 3,
     "total_patients": 455,
     "ricci_stability": 0.719,
@@ -2451,6 +2685,7 @@
   },
   {
     "review": "CD013111_pub2_data",
+    "analysis": "Metformin plus progestin compared to progestin. Live birth rate. RCTs",
     "study_count": 2,
     "total_patients": 74,
     "ricci_stability": 0.714,
@@ -2461,6 +2696,7 @@
   },
   {
     "review": "CD013158_pub2_data",
+    "analysis": "Mortality prior to hospital discharge",
     "study_count": 3,
     "total_patients": 564,
     "ricci_stability": 0.77,
@@ -2471,16 +2707,18 @@
   },
   {
     "review": "CD013166_pub3_data",
-    "study_count": 24,
-    "total_patients": 1581,
-    "ricci_stability": 0.767,
-    "frontier_signal": 0.044,
-    "research_exergy": 18.129,
+    "analysis": "Erectile function",
+    "study_count": 32,
+    "total_patients": 2042,
+    "ricci_stability": 0.808,
+    "frontier_signal": 0.046,
+    "research_exergy": 17.521,
     "frontier_status": "MAPPED",
     "integrity_multiplier": 2.0
   },
   {
     "review": "CD013197_pub2_data",
+    "analysis": "All-cause mortality short-term",
     "study_count": 12,
     "total_patients": 1414,
     "ricci_stability": 0.75,
@@ -2491,6 +2729,7 @@
   },
   {
     "review": "CD013232_pub2_data",
+    "analysis": "Irritability",
     "study_count": 74,
     "total_patients": 3766,
     "ricci_stability": 0.747,
@@ -2501,6 +2740,7 @@
   },
   {
     "review": "CD013255_pub2_data",
+    "analysis": "Sinus rhythm until hospital discharge or end of study follow-up (paroxysmal AF)",
     "study_count": 36,
     "total_patients": 4217,
     "ricci_stability": 0.9,
@@ -2511,6 +2751,7 @@
   },
   {
     "review": "CD013278_pub3_data",
+    "analysis": "All-cause mortality during hospital stay",
     "study_count": 18,
     "total_patients": 2299,
     "ricci_stability": 0.811,
@@ -2521,6 +2762,7 @@
   },
   {
     "review": "CD013284_pub2_data",
+    "analysis": "Rate of moderate or severe exacerbations",
     "study_count": 5,
     "total_patients": 990,
     "ricci_stability": 0.753,
@@ -2531,6 +2773,7 @@
   },
   {
     "review": "CD013294_pub2_data",
+    "analysis": "Time (%) in target oxygen saturation range",
     "study_count": 12,
     "total_patients": 521,
     "ricci_stability": 0.688,
@@ -2541,6 +2784,7 @@
   },
   {
     "review": "CD013295_pub2_data",
+    "analysis": "Need for allogeneic blood transfusion (only trials included in the NMA)",
     "study_count": 66,
     "total_patients": 5499,
     "ricci_stability": 0.944,
@@ -2551,6 +2795,7 @@
   },
   {
     "review": "CD013331_pub2_data",
+    "analysis": "Pain relief: high-frequency TENS versus placebo or no treatment",
     "study_count": 10,
     "total_patients": 365,
     "ricci_stability": 0.732,
@@ -2561,6 +2806,7 @@
   },
   {
     "review": "CD013332_pub2_data",
+    "analysis": "SSI",
     "study_count": 35,
     "total_patients": 10028,
     "ricci_stability": 0.886,
@@ -2571,6 +2817,7 @@
   },
   {
     "review": "CD013342_pub2_data",
+    "analysis": "Mean overall pain (0 to 10, 0 is no pain)",
     "study_count": 59,
     "total_patients": 3408,
     "ricci_stability": 0.83,
@@ -2581,6 +2828,7 @@
   },
   {
     "review": "CD013344_pub2_data",
+    "analysis": "Graft loss",
     "study_count": 12,
     "total_patients": 2333,
     "ricci_stability": 0.68,
@@ -2591,6 +2839,7 @@
   },
   {
     "review": "CD013353_pub2_data",
+    "analysis": "PIPP during endotracheal suctioning",
     "study_count": 12,
     "total_patients": 588,
     "ricci_stability": 1.0,
@@ -2601,6 +2850,7 @@
   },
   {
     "review": "CD013355_pub2_data",
+    "analysis": "PIPP during endotracheal suctioning",
     "study_count": 4,
     "total_patients": 1131,
     "ricci_stability": 0.757,
@@ -2611,6 +2861,7 @@
   },
   {
     "review": "CD013358_pub2_data",
+    "analysis": "Systolic blood pressure (mmHg), change from baseline",
     "study_count": 44,
     "total_patients": 2921,
     "ricci_stability": 0.881,
@@ -2621,16 +2872,18 @@
   },
   {
     "review": "CD013366_pub2_data",
-    "study_count": 8,
-    "total_patients": 1336,
-    "ricci_stability": 0.856,
-    "frontier_signal": 0.168,
-    "research_exergy": 18.553,
+    "analysis": "Venous thromboembolism",
+    "study_count": 9,
+    "total_patients": 1503,
+    "ricci_stability": 0.854,
+    "frontier_signal": 0.153,
+    "research_exergy": 18.255,
     "frontier_status": "MAPPED",
     "integrity_multiplier": 2.0
   },
   {
     "review": "CD013377_pub2_data",
+    "analysis": "Overall survival",
     "study_count": 7,
     "total_patients": 1397,
     "ricci_stability": 0.746,
@@ -2641,6 +2894,7 @@
   },
   {
     "review": "CD013396_pub2_data",
+    "analysis": "Asthma",
     "study_count": 8,
     "total_patients": 2382,
     "ricci_stability": 0.749,
@@ -2651,6 +2905,7 @@
   },
   {
     "review": "CD013408_pub2_data",
+    "analysis": "All-cause mortality",
     "study_count": 5,
     "total_patients": 4664,
     "ricci_stability": 0.706,
@@ -2661,6 +2916,7 @@
   },
   {
     "review": "CD013414_pub2_data",
+    "analysis": "eGFR: change",
     "study_count": 4,
     "total_patients": 4427,
     "ricci_stability": 0.695,
@@ -2671,6 +2927,7 @@
   },
   {
     "review": "CD013421_pub2_data",
+    "analysis": "Mean time to hemostasis",
     "study_count": 7,
     "total_patients": 512,
     "ricci_stability": 0.781,
@@ -2681,6 +2938,7 @@
   },
   {
     "review": "CD013425_pub2_data",
+    "analysis": "Global state: clinically important change",
     "study_count": 6,
     "total_patients": 3078,
     "ricci_stability": 0.813,
@@ -2691,6 +2949,7 @@
   },
   {
     "review": "CD013429_pub2_data",
+    "analysis": "Primary: Obstructive Eustachian tube dysfunction symptoms - severity (patient-reported): change in ETDQ-7: 0 to 3 months",
     "study_count": 4,
     "total_patients": 326,
     "ricci_stability": 0.717,
@@ -2701,6 +2960,7 @@
   },
   {
     "review": "CD013445_pub2_data",
+    "analysis": "Stone-free rate",
     "study_count": 39,
     "total_patients": 4094,
     "ricci_stability": 0.842,
@@ -2711,6 +2971,7 @@
   },
   {
     "review": "CD013456_pub2_data",
+    "analysis": "Psychosocial interventions versus inactive control; outcome 1: PTSD symptoms, post-treatment",
     "study_count": 21,
     "total_patients": 1172,
     "ricci_stability": 0.894,
@@ -2721,6 +2982,7 @@
   },
   {
     "review": "CD013462_pub3_data",
+    "analysis": "Rate of postoperative pancreatic fistula (grade B or C defined according to the 2005 ISGPF definition)",
     "study_count": 36,
     "total_patients": 4810,
     "ricci_stability": 0.91,
@@ -2731,6 +2993,7 @@
   },
   {
     "review": "CD013468_pub2_data",
+    "analysis": "Change in burn\u2010related pruritus",
     "study_count": 7,
     "total_patients": 328,
     "ricci_stability": 0.66,
@@ -2741,6 +3004,7 @@
   },
   {
     "review": "CD013474_pub2_data",
+    "analysis": "Overall survival (time to event)",
     "study_count": 6,
     "total_patients": 1625,
     "ricci_stability": 0.689,
@@ -2751,6 +3015,7 @@
   },
   {
     "review": "CD013476_pub2_data",
+    "analysis": "Disease-specific health-related quality of life scores at 6 months follow-up (SNOT-score)",
     "study_count": 3,
     "total_patients": 91,
     "ricci_stability": 0.702,
@@ -2761,6 +3026,7 @@
   },
   {
     "review": "CD013508_pub3_data",
+    "analysis": "Depression",
     "study_count": 21,
     "total_patients": 2573,
     "ricci_stability": 0.691,
@@ -2771,6 +3037,7 @@
   },
   {
     "review": "CD013524_pub2_data",
+    "analysis": "N\u00b0 of participants with at least one serious adverse event at the end of follow-up",
     "study_count": 37,
     "total_patients": 11516,
     "ricci_stability": 0.804,
@@ -2781,6 +3048,7 @@
   },
   {
     "review": "CD013539_pub2_data",
+    "analysis": "Progression-free survival",
     "study_count": 9,
     "total_patients": 4959,
     "ricci_stability": 0.644,
@@ -2791,6 +3059,7 @@
   },
   {
     "review": "CD013541_pub2_data",
+    "analysis": "Relapse (\u2264 1 month postintervention)",
     "study_count": 4,
     "total_patients": 229,
     "ricci_stability": 0.745,
@@ -2801,6 +3070,7 @@
   },
   {
     "review": "CD013561_pub2_data",
+    "analysis": "Adverse events",
     "study_count": 6,
     "total_patients": 293,
     "ricci_stability": 0.779,
@@ -2811,6 +3081,7 @@
   },
   {
     "review": "CD013571_pub2_data",
+    "analysis": "Participant-reported cure or improvement: immediately after treatment",
     "study_count": 7,
     "total_patients": 844,
     "ricci_stability": 0.779,
@@ -2821,6 +3092,7 @@
   },
   {
     "review": "CD013590_pub2_data",
+    "analysis": "Frequency of crisis (mean number of pain crises)",
     "study_count": 2,
     "total_patients": 364,
     "ricci_stability": 0.714,
@@ -2831,6 +3103,7 @@
   },
   {
     "review": "CD013591_pub2_data",
+    "analysis": "Physical activity (moderate to vigorous physical activity)",
     "study_count": 8,
     "total_patients": 1810,
     "ricci_stability": 0.774,
@@ -2841,6 +3114,7 @@
   },
   {
     "review": "CD013595_pub2_data",
+    "analysis": "Overall survival",
     "study_count": 2,
     "total_patients": 1447,
     "ricci_stability": 0.714,
@@ -2851,6 +3125,7 @@
   },
   {
     "review": "CD013613_pub2_data",
+    "analysis": "PTSD severity at three months",
     "study_count": 5,
     "total_patients": 276,
     "ricci_stability": 0.801,
@@ -2861,6 +3136,7 @@
   },
   {
     "review": "CD013614_pub2_data",
+    "analysis": "Clinical improvement as measured by the ACR50 response criteria or by the EULAR good response criteria at 12 weeks",
     "study_count": 25,
     "total_patients": 8399,
     "ricci_stability": 0.88,
@@ -2871,6 +3147,7 @@
   },
   {
     "review": "CD013616_pub2_data",
+    "analysis": "Mortality",
     "study_count": 131,
     "total_patients": 57318,
     "ricci_stability": 0.716,
@@ -2881,6 +3158,7 @@
   },
   {
     "review": "CD013643_pub2_data",
+    "analysis": "Number of continent women (objective measure as reported by the trialists), short term (< 1 year)",
     "study_count": 3,
     "total_patients": 196,
     "ricci_stability": 0.703,
@@ -2891,6 +3169,7 @@
   },
   {
     "review": "CD013672_pub2_data",
+    "analysis": "Treatment retention",
     "study_count": 7,
     "total_patients": 1954,
     "ricci_stability": 0.824,
@@ -2901,6 +3180,7 @@
   },
   {
     "review": "CD013707_pub2_data",
+    "analysis": "All-cause mortality within 30 days",
     "study_count": 6,
     "total_patients": 392,
     "ricci_stability": 0.824,
@@ -2911,16 +3191,18 @@
   },
   {
     "review": "CD013715_pub2_data",
-    "study_count": 4,
-    "total_patients": 245,
-    "ricci_stability": 0.737,
-    "frontier_signal": 0.314,
-    "research_exergy": 24.258,
+    "analysis": "PedACR70 at up to 16 weeks",
+    "study_count": 6,
+    "total_patients": 353,
+    "ricci_stability": 0.716,
+    "frontier_signal": 0.24,
+    "research_exergy": 22.754,
     "frontier_status": "MAPPED",
     "integrity_multiplier": 2.0
   },
   {
     "review": "CD013719_pub2_data",
+    "analysis": "Short-term hair regrowth \u2265 75%",
     "study_count": 16,
     "total_patients": 2330,
     "ricci_stability": 0.868,
@@ -2931,6 +3213,7 @@
   },
   {
     "review": "CD013726_pub2_data",
+    "analysis": "Pain",
     "study_count": 9,
     "total_patients": 712,
     "ricci_stability": 0.681,
@@ -2941,6 +3224,7 @@
   },
   {
     "review": "CD013729_pub2_data",
+    "analysis": "Change in systolic blood pressure (medium-term follow-up)",
     "study_count": 5,
     "total_patients": 1085,
     "ricci_stability": 0.733,
@@ -2951,6 +3235,7 @@
   },
   {
     "review": "CD013745_pub2_data",
+    "analysis": "Rivaroxaban versus antiplatelet therapy",
     "study_count": 9,
     "total_patients": 13350,
     "ricci_stability": 0.805,
@@ -2961,6 +3246,7 @@
   },
   {
     "review": "CD013748_pub2_data",
+    "analysis": "Poor functional outcome",
     "study_count": 16,
     "total_patients": 865,
     "ricci_stability": 0.789,
@@ -2971,6 +3257,7 @@
   },
   {
     "review": "CD013754_pub2_data",
+    "analysis": "Mortality in the first month of life",
     "study_count": 4,
     "total_patients": 157,
     "ricci_stability": 0.754,
@@ -2981,6 +3268,7 @@
   },
   {
     "review": "CD013757_pub3_data",
+    "analysis": "Hospitalisation due to RSV infection",
     "study_count": 6,
     "total_patients": 3441,
     "ricci_stability": 0.802,
@@ -2991,6 +3279,7 @@
   },
   {
     "review": "CD013758_pub2_data",
+    "analysis": "Underweight (weight-for-age z-score)",
     "study_count": 11,
     "total_patients": 1907,
     "ricci_stability": 0.709,
@@ -3001,6 +3290,7 @@
   },
   {
     "review": "CD013763_pub3_data",
+    "analysis": "Mean difference in postoperative pain intensity at rest (24 hours postoperatively) (VAS)",
     "study_count": 42,
     "total_patients": 2529,
     "ricci_stability": 0.452,
@@ -3011,6 +3301,7 @@
   },
   {
     "review": "CD013764_pub2_data",
+    "analysis": "Successful abortion",
     "study_count": 6,
     "total_patients": 5908,
     "ricci_stability": 0.815,
@@ -3021,6 +3312,7 @@
   },
   {
     "review": "CD013773_pub2_data",
+    "analysis": "Refractive error (D)",
     "study_count": 9,
     "total_patients": 4857,
     "ricci_stability": 0.781,
@@ -3031,6 +3323,7 @@
   },
   {
     "review": "CD013774_pub2_data",
+    "analysis": "Time to death from any cause",
     "study_count": 5,
     "total_patients": 3551,
     "ricci_stability": 0.683,
@@ -3041,6 +3334,7 @@
   },
   {
     "review": "CD013789_pub2_data",
+    "analysis": "Scar improvement (VSS) (PGT vs other scar management therapy)",
     "study_count": 16,
     "total_patients": 870,
     "ricci_stability": 0.816,
@@ -3051,6 +3345,7 @@
   },
   {
     "review": "CD013800_pub2_data",
+    "analysis": "Residual kidney function at 6 months [mL/min/1.73 m2]",
     "study_count": 2,
     "total_patients": 150,
     "ricci_stability": 0.714,
@@ -3061,6 +3356,7 @@
   },
   {
     "review": "CD013810_pub2_data",
+    "analysis": "Sleepiness (Epworth Sleepiness Scale)",
     "study_count": 4,
     "total_patients": 1282,
     "ricci_stability": 0.744,
@@ -3071,6 +3367,7 @@
   },
   {
     "review": "CD013816_pub2_data",
+    "analysis": "Thromboembolic events (composite)",
     "study_count": 8,
     "total_patients": 2123,
     "ricci_stability": 0.8,
@@ -3081,6 +3378,7 @@
   },
   {
     "review": "CD013821_pub2_data",
+    "analysis": "Postoperative psychosocial well-being",
     "study_count": 6,
     "total_patients": 3347,
     "ricci_stability": 0.792,
@@ -3091,6 +3389,7 @@
   },
   {
     "review": "CD013822_pub2_data",
+    "analysis": "Knowledge",
     "study_count": 2,
     "total_patients": 140,
     "ricci_stability": 0.714,
@@ -3101,6 +3400,7 @@
   },
   {
     "review": "CD013823_pub2_data",
+    "analysis": "Maternal anaemia",
     "study_count": 2,
     "total_patients": 284,
     "ricci_stability": 0.714,
@@ -3111,6 +3411,7 @@
   },
   {
     "review": "CD013827_pub2_data",
+    "analysis": "Live birth or ongoing pregnancy",
     "study_count": 6,
     "total_patients": 1800,
     "ricci_stability": 0.854,
@@ -3121,6 +3422,7 @@
   },
   {
     "review": "CD013830_pub2_data",
+    "analysis": "Death or major neurodevelopmental disability",
     "study_count": 4,
     "total_patients": 3735,
     "ricci_stability": 0.716,
@@ -3131,6 +3433,7 @@
   },
   {
     "review": "CD013834_pub2_data",
+    "analysis": "TUG",
     "study_count": 10,
     "total_patients": 391,
     "ricci_stability": 0.814,
@@ -3140,17 +3443,8 @@
     "integrity_multiplier": 2.0
   },
   {
-    "review": "CD013835_pub2_data",
-    "study_count": 2,
-    "total_patients": 4,
-    "ricci_stability": 1.0,
-    "frontier_signal": 0.0,
-    "research_exergy": 82.979,
-    "frontier_status": "MAPPED",
-    "integrity_multiplier": 2.0
-  },
-  {
     "review": "CD013844_pub2_data",
+    "analysis": "Acceptability (dropouts)",
     "study_count": 27,
     "total_patients": 19389,
     "ricci_stability": 0.813,
@@ -3161,6 +3455,7 @@
   },
   {
     "review": "CD013853_pub2_data",
+    "analysis": "Exergaming vs control at the end of treatment: change in global physical functioning (composite)",
     "study_count": 4,
     "total_patients": 155,
     "ricci_stability": 0.712,
@@ -3170,7 +3465,19 @@
     "integrity_multiplier": 2.0
   },
   {
+    "review": "CD013874_pub3_data",
+    "analysis": "Disability worsening over 24 months",
+    "study_count": 2,
+    "total_patients": 636,
+    "ricci_stability": 0.714,
+    "frontier_signal": 0.341,
+    "research_exergy": 20.684,
+    "frontier_status": "MAPPED",
+    "integrity_multiplier": 2.0
+  },
+  {
     "review": "CD014040_pub2_data",
+    "analysis": "Live birth per participant randomized (low risk of bias studies)",
     "study_count": 2,
     "total_patients": 343,
     "ricci_stability": 0.714,
@@ -3180,17 +3487,8 @@
     "integrity_multiplier": 2.0
   },
   {
-    "review": "CD014089_data",
-    "study_count": 51,
-    "total_patients": 102,
-    "ricci_stability": 1.0,
-    "frontier_signal": 0.0,
-    "research_exergy": 28.815,
-    "frontier_status": "MAPPED",
-    "integrity_multiplier": 2.0
-  },
-  {
     "review": "CD014145_pub2_data",
+    "analysis": "Failed apnea reduction after 2 to 7 days",
     "study_count": 6,
     "total_patients": 117,
     "ricci_stability": 0.779,
@@ -3201,6 +3499,7 @@
   },
   {
     "review": "CD014217_pub2_data",
+    "analysis": "&nbsp;Outcome 1: Parasite clearance on day 3",
     "study_count": 9,
     "total_patients": 1999,
     "ricci_stability": 0.816,
@@ -3211,6 +3510,7 @@
   },
   {
     "review": "CD014300_pub2_data",
+    "analysis": "Mental well-being at study endpoint: children",
     "study_count": 3,
     "total_patients": 3384,
     "ricci_stability": 0.734,
@@ -3221,6 +3521,7 @@
   },
   {
     "review": "CD014353_pub2_data",
+    "analysis": "Feeding intolerance",
     "study_count": 8,
     "total_patients": 484,
     "ricci_stability": 0.776,
@@ -3231,6 +3532,7 @@
   },
   {
     "review": "CD014428_pub2_data",
+    "analysis": "Pain intensity",
     "study_count": 18,
     "total_patients": 1584,
     "ricci_stability": 0.859,
@@ -3241,6 +3543,7 @@
   },
   {
     "review": "CD014541_pub2_data",
+    "analysis": "Symptomatic VTE: short-term (45 days or fewer)",
     "study_count": 4,
     "total_patients": 24773,
     "ricci_stability": 0.774,
@@ -3251,6 +3554,7 @@
   },
   {
     "review": "CD014544_pub2_data",
+    "analysis": "Annualized Bleeding Rates (ABR)",
     "study_count": 5,
     "total_patients": 275,
     "ricci_stability": 1.0,
@@ -3261,6 +3565,7 @@
   },
   {
     "review": "CD014580_pub2_data",
+    "analysis": "Treatment success",
     "study_count": 5,
     "total_patients": 1053,
     "ricci_stability": 0.681,
@@ -3271,6 +3576,7 @@
   },
   {
     "review": "CD014585_pub2_data",
+    "analysis": "Global symptoms of dyspepsia (dichotomous)",
     "study_count": 8,
     "total_patients": 4944,
     "ricci_stability": 0.778,
@@ -3281,6 +3587,7 @@
   },
   {
     "review": "CD014594_pub2_data",
+    "analysis": "First-pass success",
     "study_count": 7,
     "total_patients": 4274,
     "ricci_stability": 0.849,
@@ -3291,6 +3598,7 @@
   },
   {
     "review": "CD014617_pub3_data",
+    "analysis": "Risk of ocular infection within one month of corneal abrasion",
     "study_count": 4,
     "total_patients": 973,
     "ricci_stability": 0.716,
@@ -3301,6 +3609,7 @@
   },
   {
     "review": "CD014624_pub2_data",
+    "analysis": "Depression response (early phase)",
     "study_count": 80,
     "total_patients": 7762,
     "ricci_stability": 0.887,
@@ -3311,6 +3620,7 @@
   },
   {
     "review": "CD014666_pub2_data",
+    "analysis": "Fear of falling: subgrouped according to intervention approach",
     "study_count": 27,
     "total_patients": 5380,
     "ricci_stability": 0.827,
@@ -3321,6 +3631,7 @@
   },
   {
     "review": "CD014678_pub2_data",
+    "analysis": "All-cause mortality (apixaban versus placebo)",
     "study_count": 2,
     "total_patients": 8638,
     "ricci_stability": 0.714,
@@ -3331,6 +3642,7 @@
   },
   {
     "review": "CD014688_pub2_data",
+    "analysis": "Child/adolescent quality of life between baseline and 12 months (self-reported)",
     "study_count": 4,
     "total_patients": 679,
     "ricci_stability": 0.742,
@@ -3341,6 +3653,7 @@
   },
   {
     "review": "CD014713_pub2_data",
+    "analysis": "Unplanned hospital presentation rates - unplanned hospital admissions within one month (30 days)",
     "study_count": 5,
     "total_patients": 3490,
     "ricci_stability": 0.702,
@@ -3351,6 +3664,7 @@
   },
   {
     "review": "CD014722_pub2_data",
+    "analysis": "Diagnosis of mental disorders at 1-6 months",
     "study_count": 7,
     "total_patients": 1489,
     "ricci_stability": 0.823,
@@ -3361,6 +3675,7 @@
   },
   {
     "review": "CD014736_pub2_data",
+    "analysis": "Maximum Walking Distance (metres)",
     "study_count": 6,
     "total_patients": 316,
     "ricci_stability": 0.672,
@@ -3371,6 +3686,7 @@
   },
   {
     "review": "CD014741_pub2_data",
+    "analysis": "All-cause mortality",
     "study_count": 22,
     "total_patients": 14709,
     "ricci_stability": 0.905,
@@ -3381,6 +3697,7 @@
   },
   {
     "review": "CD014755_pub2_data",
+    "analysis": "Number of chemotherapy cycles to remission",
     "study_count": 2,
     "total_patients": 129,
     "ricci_stability": 0.714,
@@ -3391,16 +3708,18 @@
   },
   {
     "review": "CD014758_pub3_data",
-    "study_count": 53,
-    "total_patients": 8152,
-    "ricci_stability": 0.733,
-    "frontier_signal": 0.029,
-    "research_exergy": 14.829,
+    "analysis": "Change in refractive error from baseline",
+    "study_count": 62,
+    "total_patients": 9587,
+    "ricci_stability": 0.827,
+    "frontier_signal": 0.025,
+    "research_exergy": 14.567,
     "frontier_status": "MAPPED",
     "integrity_multiplier": 2.0
   },
   {
     "review": "CD014762_pub2_data",
+    "analysis": "Short-term resolution of symptoms (days 1 to 4 after randomisation)",
     "study_count": 4,
     "total_patients": 1144,
     "ricci_stability": 0.764,
@@ -3411,6 +3730,7 @@
   },
   {
     "review": "CD014763_pub2_data",
+    "analysis": "Surgical site infection",
     "study_count": 15,
     "total_patients": 1266,
     "ricci_stability": 0.798,
@@ -3421,6 +3741,7 @@
   },
   {
     "review": "CD014769_pub2_data",
+    "analysis": "Any VTE",
     "study_count": 27,
     "total_patients": 122609,
     "ricci_stability": 0.842,
@@ -3431,6 +3752,7 @@
   },
   {
     "review": "CD014792_pub2_data",
+    "analysis": "Mortality (Grade V Clavien-Dindo)",
     "study_count": 8,
     "total_patients": 905,
     "ricci_stability": 0.843,
@@ -3441,6 +3763,7 @@
   },
   {
     "review": "CD014802_pub2_data",
+    "analysis": "Functional outcome, measured by mRS (0 to 4), at 90 days",
     "study_count": 2,
     "total_patients": 508,
     "ricci_stability": 0.714,
@@ -3451,6 +3774,7 @@
   },
   {
     "review": "CD014803_pub2_data",
+    "analysis": "Self-reported depression symptoms (continuous measure)",
     "study_count": 5,
     "total_patients": 195,
     "ricci_stability": 0.799,
@@ -3461,6 +3785,7 @@
   },
   {
     "review": "CD014808_pub2_data",
+    "analysis": "Comparison 1: Colchicine vs comparison, Outcome 1: All-cause mortality",
     "study_count": 10,
     "total_patients": 22747,
     "ricci_stability": 0.769,
@@ -3471,6 +3796,7 @@
   },
   {
     "review": "CD014811_pub2_data",
+    "analysis": "Net weight loss (kg)",
     "study_count": 8,
     "total_patients": 891,
     "ricci_stability": 0.769,
@@ -3481,6 +3807,7 @@
   },
   {
     "review": "CD014820_pub2_data",
+    "analysis": "Acute kidney injury",
     "study_count": 121,
     "total_patients": 35173,
     "ricci_stability": 0.777,
@@ -3491,6 +3818,7 @@
   },
   {
     "review": "CD014833_pub2_data",
+    "analysis": "Incidence of depression immediately post-intervention",
     "study_count": 2,
     "total_patients": 90,
     "ricci_stability": 0.714,
@@ -3501,6 +3829,7 @@
   },
   {
     "review": "CD014844_pub2_data",
+    "analysis": "Uterine infection",
     "study_count": 6,
     "total_patients": 4373,
     "ricci_stability": 0.847,
@@ -3511,6 +3840,7 @@
   },
   {
     "review": "CD014845_pub2_data",
+    "analysis": "Food selection/purchasing (kcal)",
     "study_count": 19,
     "total_patients": 9888,
     "ricci_stability": 0.837,
@@ -3521,6 +3851,7 @@
   },
   {
     "review": "CD014855_pub2_data",
+    "analysis": "Intraperitoneal abscess",
     "study_count": 18,
     "total_patients": 1747,
     "ricci_stability": 0.746,
@@ -3531,6 +3862,7 @@
   },
   {
     "review": "CD014861_pub2_data",
+    "analysis": "Adverse events (proportion of participants with at least one AE)",
     "study_count": 3,
     "total_patients": 221,
     "ricci_stability": 0.704,
@@ -3541,6 +3873,7 @@
   },
   {
     "review": "CD014869_pub2_data",
+    "analysis": "All-cause mortality (between  1 and 5 years)",
     "study_count": 8,
     "total_patients": 1368,
     "ricci_stability": 0.862,
@@ -3551,6 +3884,7 @@
   },
   {
     "review": "CD014871_pub2_data",
+    "analysis": "Walking energy cost",
     "study_count": 2,
     "total_patients": 98,
     "ricci_stability": 0.714,
@@ -3561,16 +3895,18 @@
   },
   {
     "review": "CD014872_pub2_data",
-    "study_count": 32,
-    "total_patients": 7407,
-    "ricci_stability": 0.887,
-    "frontier_signal": 0.03,
-    "research_exergy": 14.988,
+    "analysis": "Progression-free survival",
+    "study_count": 35,
+    "total_patients": 8981,
+    "ricci_stability": 0.89,
+    "frontier_signal": 0.029,
+    "research_exergy": 14.671,
     "frontier_status": "MAPPED",
     "integrity_multiplier": 2.0
   },
   {
     "review": "CD014889_pub2_data",
+    "analysis": "All-cause mortality",
     "study_count": 6,
     "total_patients": 394,
     "ricci_stability": 0.8,
@@ -3581,6 +3917,7 @@
   },
   {
     "review": "CD014891_pub2_data",
+    "analysis": "Uncorrected distance visual acuity worse than 6/6",
     "study_count": 2,
     "total_patients": 254,
     "ricci_stability": 0.714,
@@ -3591,6 +3928,7 @@
   },
   {
     "review": "CD014914_pub2_data",
+    "analysis": "Proportion of participants developing colds/URTI: primary analysis",
     "study_count": 9,
     "total_patients": 1449,
     "ricci_stability": 0.897,
@@ -3601,6 +3939,7 @@
   },
   {
     "review": "CD014920_pub2_data",
+    "analysis": "Acute myocardial infarction (short term < 30 days)",
     "study_count": 2,
     "total_patients": 890,
     "ricci_stability": 0.714,
@@ -3611,6 +3950,7 @@
   },
   {
     "review": "CD014923_pub2_data",
+    "analysis": "Gait speed - unpaired, parallel assessment < 12 months",
     "study_count": 3,
     "total_patients": 122,
     "ricci_stability": 0.759,
@@ -3621,6 +3961,7 @@
   },
   {
     "review": "CD014932_pub2_data",
+    "analysis": "Reduction in disease severity, as measured by clinical signs (SCORAD)",
     "study_count": 3,
     "total_patients": 98,
     "ricci_stability": 0.744,
@@ -3631,6 +3972,7 @@
   },
   {
     "review": "CD014935_pub2_data",
+    "analysis": "All-cause mortality",
     "study_count": 3,
     "total_patients": 123,
     "ricci_stability": 0.794,
@@ -3641,6 +3983,7 @@
   },
   {
     "review": "CD014937_pub2_data",
+    "analysis": "Acute kidney injury",
     "study_count": 38,
     "total_patients": 5550,
     "ricci_stability": 0.855,
@@ -3651,6 +3994,7 @@
   },
   {
     "review": "CD014941_pub2_data",
+    "analysis": "50% responder rate",
     "study_count": 2,
     "total_patients": 605,
     "ricci_stability": 0.714,
@@ -3661,6 +4005,7 @@
   },
   {
     "review": "CD014944_pub2_data",
+    "analysis": "Proportion of participants without treatment success at the longest follow-up (1\u20134 years)",
     "study_count": 3,
     "total_patients": 340,
     "ricci_stability": 0.705,
@@ -3671,6 +4016,7 @@
   },
   {
     "review": "CD014960_pub2_data",
+    "analysis": "All-cause mortality",
     "study_count": 3,
     "total_patients": 369,
     "ricci_stability": 0.74,
@@ -3681,6 +4027,7 @@
   },
   {
     "review": "CD014965_pub2_data",
+    "analysis": "Irritability",
     "study_count": 14,
     "total_patients": 959,
     "ricci_stability": 0.871,
@@ -3691,6 +4038,7 @@
   },
   {
     "review": "CD014966_pub2_data",
+    "analysis": "Kidney graft loss",
     "study_count": 19,
     "total_patients": 15595,
     "ricci_stability": 0.761,
@@ -3701,6 +4049,7 @@
   },
   {
     "review": "CD014967_pub2_data",
+    "analysis": "Proportion of infants who achieve seizure control after the first loading dose of ASM",
     "study_count": 9,
     "total_patients": 756,
     "ricci_stability": 0.762,
@@ -3711,6 +4060,7 @@
   },
   {
     "review": "CD014999_pub2_data",
+    "analysis": "Rebleeding",
     "study_count": 2,
     "total_patients": 346,
     "ricci_stability": 0.714,
@@ -3721,6 +4071,7 @@
   },
   {
     "review": "CD015003_pub2_data",
+    "analysis": "All-cause mortality",
     "study_count": 9,
     "total_patients": 1277,
     "ricci_stability": 0.88,
@@ -3731,6 +4082,7 @@
   },
   {
     "review": "CD015014_pub2_data",
+    "analysis": "ED visits (proportion of residents with at least one ED visit)",
     "study_count": 7,
     "total_patients": 1276,
     "ricci_stability": 0.766,
@@ -3741,6 +4093,7 @@
   },
   {
     "review": "CD015022_pub2_data",
+    "analysis": "Graft infection rate",
     "study_count": 44,
     "total_patients": 7934,
     "ricci_stability": 0.861,
@@ -3751,6 +4104,7 @@
   },
   {
     "review": "CD015033_pub2_data",
+    "analysis": "All-cause mortality (range from18 months to 24 months)",
     "study_count": 3,
     "total_patients": 357,
     "ricci_stability": 0.706,
@@ -3761,6 +4115,7 @@
   },
   {
     "review": "CD015038_pub2_data",
+    "analysis": "Mortality",
     "study_count": 5,
     "total_patients": 2385,
     "ricci_stability": 0.69,
@@ -3771,6 +4126,7 @@
   },
   {
     "review": "CD015040_pub2_data",
+    "analysis": "PTSD symptom severity: immediately after treatment, SMD (ITT, endpoint)",
     "study_count": 3,
     "total_patients": 105,
     "ricci_stability": 0.702,
@@ -3781,6 +4137,7 @@
   },
   {
     "review": "CD015042_pub2_data",
+    "analysis": "Number of continuously abstinent women",
     "study_count": 3,
     "total_patients": 378,
     "ricci_stability": 0.77,
@@ -3791,6 +4148,7 @@
   },
   {
     "review": "CD015063_pub2_data",
+    "analysis": "Bronchopulmonary dysplasia at 36 weeks' postmenstrual age (requiring oxygen or respiratory support at 36 weeks' postmenstrual age)",
     "study_count": 12,
     "total_patients": 2082,
     "ricci_stability": 0.849,
@@ -3801,6 +4159,7 @@
   },
   {
     "review": "CD015064_pub2_data",
+    "analysis": "Pimecrolimus 1% versus vehicle",
     "study_count": 11,
     "total_patients": 4317,
     "ricci_stability": 0.821,
@@ -3811,6 +4170,7 @@
   },
   {
     "review": "CD015066_pub2_data",
+    "analysis": "Personal attenuation rating (PAR; dB) (immediate, short-term, long-term)",
     "study_count": 4,
     "total_patients": 617,
     "ricci_stability": 0.806,
@@ -3821,6 +4181,7 @@
   },
   {
     "review": "CD015072_pub2_data",
+    "analysis": "Pathological complete response",
     "study_count": 28,
     "total_patients": 6075,
     "ricci_stability": 0.772,
@@ -3831,6 +4192,7 @@
   },
   {
     "review": "CD015083_pub2_data",
+    "analysis": "Referral for or receipt of any lumbar spine imaging at last follow-up within 12 months",
     "study_count": 73,
     "total_patients": 65556,
     "ricci_stability": 0.727,
@@ -3841,6 +4203,7 @@
   },
   {
     "review": "CD015084_pub2_data",
+    "analysis": "Clinical remission",
     "study_count": 2,
     "total_patients": 50,
     "ricci_stability": 0.714,
@@ -3851,6 +4214,7 @@
   },
   {
     "review": "CD015087_pub2_data",
+    "analysis": "Adverse events",
     "study_count": 15,
     "total_patients": 825,
     "ricci_stability": 0.856,
@@ -3861,6 +4225,7 @@
   },
   {
     "review": "CD015101_data",
+    "analysis": "All symptoms",
     "study_count": 9,
     "total_patients": 558,
     "ricci_stability": 0.764,
@@ -3871,16 +4236,18 @@
   },
   {
     "review": "CD015120_pub2_data",
-    "study_count": 62,
-    "total_patients": 58060,
-    "ricci_stability": 0.887,
-    "frontier_signal": 0.077,
+    "analysis": "Smoking cessation",
+    "study_count": 59,
+    "total_patients": 58054,
+    "ricci_stability": 0.889,
+    "frontier_signal": 0.081,
     "research_exergy": 12.175,
     "frontier_status": "MAPPED",
     "integrity_multiplier": 2.0
   },
   {
     "review": "CD015122_pub2_data",
+    "analysis": "Blood transfusion",
     "study_count": 10,
     "total_patients": 1753,
     "ricci_stability": 0.821,
@@ -3890,27 +4257,8 @@
     "integrity_multiplier": 2.0
   },
   {
-    "review": "CD015123_pub2_data",
-    "study_count": 2,
-    "total_patients": 4,
-    "ricci_stability": 1.0,
-    "frontier_signal": 0.0,
-    "research_exergy": 82.979,
-    "frontier_status": "MAPPED",
-    "integrity_multiplier": 2.0
-  },
-  {
-    "review": "CD015124_pub2_data",
-    "study_count": 25,
-    "total_patients": 51,
-    "ricci_stability": 0.495,
-    "frontier_signal": 0.035,
-    "research_exergy": 33.799,
-    "frontier_status": "MAPPED",
-    "integrity_multiplier": 2.0
-  },
-  {
     "review": "CD015134_pub2_data",
+    "analysis": "Infant hospitalisation with laboratory-confirmed RSV disease",
     "study_count": 4,
     "total_patients": 12220,
     "ricci_stability": 0.7,
@@ -3921,6 +4269,7 @@
   },
   {
     "review": "CD015140_pub2_data",
+    "analysis": "Overall survival (OS) - fixed-effect model",
     "study_count": 3,
     "total_patients": 870,
     "ricci_stability": 0.725,
@@ -3931,6 +4280,7 @@
   },
   {
     "review": "CD015151_pub2_data",
+    "analysis": "Death (any cause)",
     "study_count": 23,
     "total_patients": 24632,
     "ricci_stability": 0.743,
@@ -3941,6 +4291,7 @@
   },
   {
     "review": "CD015160_pub2_data",
+    "analysis": "Surgical site infections (as defined by the included studies) within 30 days of repair",
     "study_count": 5,
     "total_patients": 908,
     "ricci_stability": 0.765,
@@ -3951,6 +4302,7 @@
   },
   {
     "review": "CD015173_pub2_data",
+    "analysis": "All-cause mortality (maximum follow-up between 3 months and 75 months)",
     "study_count": 7,
     "total_patients": 579,
     "ricci_stability": 0.807,
@@ -3961,6 +4313,7 @@
   },
   {
     "review": "CD015192_pub2_data",
+    "analysis": "Graft infection rate",
     "study_count": 19,
     "total_patients": 3407,
     "ricci_stability": 0.799,
@@ -3971,6 +4324,7 @@
   },
   {
     "review": "CD015213_pub2_data",
+    "analysis": "Time to wound healing",
     "study_count": 12,
     "total_patients": 1390,
     "ricci_stability": 0.796,
@@ -3980,17 +4334,8 @@
     "integrity_multiplier": 2.0
   },
   {
-    "review": "CD015215_pub2_data",
-    "study_count": 2,
-    "total_patients": 4,
-    "ricci_stability": 1.0,
-    "frontier_signal": 0.0,
-    "research_exergy": 82.979,
-    "frontier_status": "MAPPED",
-    "integrity_multiplier": 2.0
-  },
-  {
     "review": "CD015219_pub2_data",
+    "analysis": "All-cause mortality \u2013 at 28 to 30 days, or in\u2010hospital",
     "study_count": 20,
     "total_patients": 6507,
     "ricci_stability": 0.838,
@@ -4001,6 +4346,7 @@
   },
   {
     "review": "CD015234_pub2_data",
+    "analysis": "Failure to achieve vaginal delivery within 24 hours",
     "study_count": 49,
     "total_patients": 11650,
     "ricci_stability": 0.783,
@@ -4011,6 +4357,7 @@
   },
   {
     "review": "CD015252_pub2_data",
+    "analysis": "Proportion of children whose hearing has returned to normal",
     "study_count": 2,
     "total_patients": 84,
     "ricci_stability": 0.714,
@@ -4021,6 +4368,7 @@
   },
   {
     "review": "CD015284_pub2_data",
+    "analysis": "Seizure frequency per month",
     "study_count": 10,
     "total_patients": 542,
     "ricci_stability": 0.796,
@@ -4031,6 +4379,7 @@
   },
   {
     "review": "CD015314_pub2_data",
+    "analysis": "Tobacco cessation at longest follow-up",
     "study_count": 22,
     "total_patients": 7423,
     "ricci_stability": 0.683,
@@ -4041,6 +4390,7 @@
   },
   {
     "review": "CD015326_pub2_data",
+    "analysis": "BMI (Short-term)",
     "study_count": 20,
     "total_patients": 4827,
     "ricci_stability": 0.77,
@@ -4051,6 +4401,7 @@
   },
   {
     "review": "CD015331_pub2_data",
+    "analysis": "Mental state - general: mean endpoint PANSS total (high = poor)",
     "study_count": 30,
     "total_patients": 2280,
     "ricci_stability": 0.861,
@@ -4061,6 +4412,7 @@
   },
   {
     "review": "CD015332_pub2_data",
+    "analysis": "Mental state \u2013 general: mean endpoint PANSS total (high = poor)",
     "study_count": 11,
     "total_patients": 418,
     "ricci_stability": 0.786,
@@ -4071,6 +4423,7 @@
   },
   {
     "review": "CD015350_pub2_data",
+    "analysis": "Days to healing",
     "study_count": 13,
     "total_patients": 1064,
     "ricci_stability": 0.642,
@@ -4081,6 +4434,7 @@
   },
   {
     "review": "CD015364_pub2_data",
+    "analysis": "Invasive cervical cancer",
     "study_count": 5,
     "total_patients": 46640,
     "ricci_stability": 0.739,
@@ -4091,6 +4445,7 @@
   },
   {
     "review": "CD015376_pub2_data",
+    "analysis": "Initial management versus control: short-term follow-up. Outcome: cure",
     "study_count": 15,
     "total_patients": 1927,
     "ricci_stability": 0.87,
@@ -4101,6 +4456,7 @@
   },
   {
     "review": "CD015381_pub2_data",
+    "analysis": "All cause mortality up to day 28-30",
     "study_count": 7,
     "total_patients": 29248,
     "ricci_stability": 0.805,
@@ -4111,6 +4467,7 @@
   },
   {
     "review": "CD015383_pub2_data",
+    "analysis": "Anxiety on STAI-T (scale 20 to 80)",
     "study_count": 6,
     "total_patients": 152,
     "ricci_stability": 0.744,
@@ -4121,6 +4478,7 @@
   },
   {
     "review": "CD015387_pub2_data",
+    "analysis": "Good functional outcome at the end of scheduled follow-up",
     "study_count": 35,
     "total_patients": 7300,
     "ricci_stability": 0.695,
@@ -4131,6 +4489,7 @@
   },
   {
     "review": "CD015395_pub3_data",
+    "analysis": "All-cause mortality at day 28",
     "study_count": 2,
     "total_patients": 2490,
     "ricci_stability": 0.714,
@@ -4141,6 +4500,7 @@
   },
   {
     "review": "CD015432_pub2_data",
+    "analysis": "Pain intensity \u2013 as reported by the child, less than 2 hours postintervention",
     "study_count": 5,
     "total_patients": 369,
     "ricci_stability": 0.778,
@@ -4151,6 +4511,7 @@
   },
   {
     "review": "CD015448_pub2_data",
+    "analysis": "Mean change from baseline in symptom scores at 4 weeks",
     "study_count": 13,
     "total_patients": 1528,
     "ricci_stability": 0.723,
@@ -4161,6 +4522,7 @@
   },
   {
     "review": "CD015462_pub2_data",
+    "analysis": "All-cause mortality prior to hospital discharge",
     "study_count": 2,
     "total_patients": 396,
     "ricci_stability": 0.714,
@@ -4171,6 +4533,7 @@
   },
   {
     "review": "CD015470_pub2_data",
+    "analysis": "Recurrence",
     "study_count": 18,
     "total_patients": 2218,
     "ricci_stability": 0.779,
@@ -4181,6 +4544,7 @@
   },
   {
     "review": "CD015476_pub2_data",
+    "analysis": "Adenoma detection rate",
     "study_count": 15,
     "total_patients": 12877,
     "ricci_stability": 0.866,
@@ -4191,6 +4555,7 @@
   },
   {
     "review": "CD015495_data",
+    "analysis": "Overall survival (hazard ratio) in people aged 65 years and older, at any time point",
     "study_count": 8,
     "total_patients": 2109,
     "ricci_stability": 0.816,
@@ -4201,6 +4566,7 @@
   },
   {
     "review": "CD015517_data",
+    "analysis": "CRF at 12 weeks or less after the intervention",
     "study_count": 12,
     "total_patients": 1114,
     "ricci_stability": 0.691,
@@ -4211,6 +4577,7 @@
   },
   {
     "review": "CD015518_data",
+    "analysis": "Cancer-related fatigue \u2264 12 weeks",
     "study_count": 88,
     "total_patients": 7757,
     "ricci_stability": 0.811,
@@ -4221,6 +4588,7 @@
   },
   {
     "review": "CD015519_pub2_data",
+    "analysis": "Cancer-related fatigue (CRF) \u2264 12 weeks",
     "study_count": 13,
     "total_patients": 1054,
     "ricci_stability": 0.728,
@@ -4231,16 +4599,18 @@
   },
   {
     "review": "CD015520_data",
-    "study_count": 6,
-    "total_patients": 518,
-    "ricci_stability": 0.79,
-    "frontier_signal": 0.089,
-    "research_exergy": 21.361,
+    "analysis": "CRF \u2264 12 weeks",
+    "study_count": 31,
+    "total_patients": 3578,
+    "ricci_stability": 0.811,
+    "frontier_signal": 0.021,
+    "research_exergy": 16.321,
     "frontier_status": "MAPPED",
     "integrity_multiplier": 2.0
   },
   {
     "review": "CD015524_pub2_data",
+    "analysis": "Analysis 1.1. Outcome 1: Proportion of participants with serious adverse events",
     "study_count": 4,
     "total_patients": 310,
     "ricci_stability": 0.766,
@@ -4251,6 +4621,7 @@
   },
   {
     "review": "CD015530_pub2_data",
+    "analysis": "Incidence of herpes zoster (up to 21 months after final dose)",
     "study_count": 2,
     "total_patients": 3067,
     "ricci_stability": 0.714,
@@ -4261,6 +4632,7 @@
   },
   {
     "review": "CD015532_data",
+    "analysis": "Overall mortality",
     "study_count": 5,
     "total_patients": 1080,
     "ricci_stability": 0.692,
@@ -4271,6 +4643,7 @@
   },
   {
     "review": "CD015536_pub2_data",
+    "analysis": "All-cause mortality",
     "study_count": 10,
     "total_patients": 1399,
     "ricci_stability": 0.796,
@@ -4281,6 +4654,7 @@
   },
   {
     "review": "CD015573_data",
+    "analysis": "Recurrence",
     "study_count": 2,
     "total_patients": 124,
     "ricci_stability": 0.714,
@@ -4291,6 +4665,7 @@
   },
   {
     "review": "CD015584_pub2_data",
+    "analysis": "Pain: during tenaculum placement",
     "study_count": 3,
     "total_patients": 267,
     "ricci_stability": 0.702,
@@ -4301,6 +4676,7 @@
   },
   {
     "review": "CD015588_pub2_data",
+    "analysis": "All-cause death",
     "study_count": 30,
     "total_patients": 45574,
     "ricci_stability": 0.792,
@@ -4311,6 +4687,7 @@
   },
   {
     "review": "CD015592_pub3_data",
+    "analysis": "Successful lumbar puncture procedure at the first attempt",
     "study_count": 3,
     "total_patients": 1420,
     "ricci_stability": 0.748,
@@ -4321,6 +4698,7 @@
   },
   {
     "review": "CD015594_pub2_data",
+    "analysis": "Neonatal Facial Coding System pain score during the procedure",
     "study_count": 2,
     "total_patients": 116,
     "ricci_stability": 0.714,
@@ -4331,6 +4709,7 @@
   },
   {
     "review": "CD015673_pub2_data",
+    "analysis": "Number of participants with continuous abstinence",
     "study_count": 7,
     "total_patients": 1425,
     "ricci_stability": 0.688,
@@ -4341,6 +4720,7 @@
   },
   {
     "review": "CD015701_pub2_data",
+    "analysis": "HIV acquisition",
     "study_count": 5,
     "total_patients": 17170,
     "ricci_stability": 0.834,
@@ -4351,6 +4731,7 @@
   },
   {
     "review": "CD015711_pub2_data",
+    "analysis": "Spectacle independence for near vision",
     "study_count": 2,
     "total_patients": 200,
     "ricci_stability": 0.714,
@@ -4361,6 +4742,7 @@
   },
   {
     "review": "CD015721_pub2_data",
+    "analysis": "Functional independence: mRS score < 3 within 90 days",
     "study_count": 6,
     "total_patients": 2338,
     "ricci_stability": 0.719,
@@ -4371,6 +4753,7 @@
   },
   {
     "review": "CD015723_pub2_data",
+    "analysis": "Corneal re-epithelialization at 1 to 3 months post-intervention&nbsp;",
     "study_count": 6,
     "total_patients": 464,
     "ricci_stability": 0.774,
@@ -4381,6 +4764,7 @@
   },
   {
     "review": "CD015746_pub2_data",
+    "analysis": "Acute typhoid fever",
     "study_count": 7,
     "total_patients": 101976,
     "ricci_stability": 0.749,
@@ -4391,6 +4775,7 @@
   },
   {
     "review": "CD015749_pub2_data",
+    "analysis": "Changes in physical function and strength",
     "study_count": 8,
     "total_patients": 906,
     "ricci_stability": 0.755,
@@ -4401,6 +4786,7 @@
   },
   {
     "review": "CD015751_pub2_data",
+    "analysis": "Contact lens discomfort",
     "study_count": 6,
     "total_patients": 329,
     "ricci_stability": 0.829,
@@ -4411,6 +4797,7 @@
   },
   {
     "review": "CD015779_data",
+    "analysis": "Recurrence of rheumatic fever",
     "study_count": 6,
     "total_patients": 1725,
     "ricci_stability": 0.748,
@@ -4421,6 +4808,7 @@
   },
   {
     "review": "CD015786_pub2_data",
+    "analysis": "Overall survival",
     "study_count": 5,
     "total_patients": 3852,
     "ricci_stability": 0.767,
@@ -4431,6 +4819,7 @@
   },
   {
     "review": "CD015788_pub2_data",
+    "analysis": "Difference in mean change in adherence",
     "study_count": 4,
     "total_patients": 1249,
     "ricci_stability": 0.73,
@@ -4441,6 +4830,7 @@
   },
   {
     "review": "CD015790_pub2_data",
+    "analysis": "Overall health-related quality of life \u2013 change score",
     "study_count": 3,
     "total_patients": 574,
     "ricci_stability": 0.705,
@@ -4451,6 +4841,7 @@
   },
   {
     "review": "CD015804_pub2_data",
+    "analysis": "Change from baseline in best-corrected visual acuity (BCVA) at 8 to 12 weeks",
     "study_count": 8,
     "total_patients": 3619,
     "ricci_stability": 0.842,
@@ -4461,6 +4852,7 @@
   },
   {
     "review": "CD015820_pub2_data",
+    "analysis": "Objective adherence (1 week to 3 months)",
     "study_count": 6,
     "total_patients": 515,
     "ricci_stability": 0.758,
@@ -4471,6 +4863,7 @@
   },
   {
     "review": "CD015824_pub2_data",
+    "analysis": "Clinical worsening",
     "study_count": 12,
     "total_patients": 3155,
     "ricci_stability": 0.89,
@@ -4481,6 +4874,7 @@
   },
   {
     "review": "CD015839_pub2_data",
+    "analysis": "Presence of AOM (mid term)",
     "study_count": 6,
     "total_patients": 1046,
     "ricci_stability": 0.82,
@@ -4491,6 +4885,7 @@
   },
   {
     "review": "CD015849_pub2_data",
+    "analysis": "All-cause death",
     "study_count": 40,
     "total_patients": 39293,
     "ricci_stability": 0.658,
@@ -4501,6 +4896,7 @@
   },
   {
     "review": "CD015855_data",
+    "analysis": "Improvement in function or disability (assessed with change in NSS, ADL and HAQ)",
     "study_count": 3,
     "total_patients": 142,
     "ricci_stability": 0.793,
@@ -4511,6 +4907,7 @@
   },
   {
     "review": "CD015894_pub2_data",
+    "analysis": "Pain assessed with a validated scale for procedural pain in newborns during the procedure",
     "study_count": 14,
     "total_patients": 929,
     "ricci_stability": 0.662,
@@ -4521,6 +4918,7 @@
   },
   {
     "review": "CD015906_pub2_data",
+    "analysis": "Cardiovascular death",
     "study_count": 21,
     "total_patients": 16828,
     "ricci_stability": 0.782,
@@ -4531,6 +4929,7 @@
   },
   {
     "review": "CD015907_pub2_data",
+    "analysis": "Cardiovascular death",
     "study_count": 13,
     "total_patients": 937,
     "ricci_stability": 0.658,
@@ -4541,6 +4940,7 @@
   },
   {
     "review": "CD015932_pub2_data",
+    "analysis": "All-cause mortality",
     "study_count": 15,
     "total_patients": 2419,
     "ricci_stability": 0.809,
@@ -4551,6 +4951,7 @@
   },
   {
     "review": "CD016001_data",
+    "analysis": "Death",
     "study_count": 29,
     "total_patients": 1136,
     "ricci_stability": 0.809,
@@ -4561,6 +4962,7 @@
   },
   {
     "review": "CD016002_data",
+    "analysis": "Death",
     "study_count": 34,
     "total_patients": 1943,
     "ricci_stability": 0.778,
@@ -4571,6 +4973,7 @@
   },
   {
     "review": "CD016058_pub2_data",
+    "analysis": "Vaping cessation at 6 months or longer",
     "study_count": 4,
     "total_patients": 188,
     "ricci_stability": 0.736,
@@ -4581,6 +4984,7 @@
   },
   {
     "review": "CD016058_pub3_data",
+    "analysis": "Vaping cessation at 6 months or longer",
     "study_count": 8,
     "total_patients": 4652,
     "ricci_stability": 0.882,
@@ -4591,6 +4995,7 @@
   },
   {
     "review": "CD016064_data",
+    "analysis": "Rate of falls",
     "study_count": 182,
     "total_patients": 60520,
     "ricci_stability": 0.742,
@@ -4601,6 +5006,7 @@
   },
   {
     "review": "CD016119_data",
+    "analysis": "Requirement for blood transfusion",
     "study_count": 18,
     "total_patients": 6901,
     "ricci_stability": 0.851,
@@ -4611,6 +5017,7 @@
   },
   {
     "review": "CD016120_data",
+    "analysis": "Allogenic (donor) blood transfusion",
     "study_count": 3,
     "total_patients": 3117,
     "ricci_stability": 0.788,
@@ -4621,6 +5028,7 @@
   },
   {
     "review": "CD016131_data",
+    "analysis": "RSV-associated lower respiratory tract illness",
     "study_count": 4,
     "total_patients": 99931,
     "ricci_stability": 0.818,
@@ -4631,6 +5039,7 @@
   },
   {
     "review": "CD016136_data",
+    "analysis": "Implementation outcome",
     "study_count": 30,
     "total_patients": 4972,
     "ricci_stability": 0.808,
@@ -4641,6 +5050,7 @@
   },
   {
     "review": "CD016147_data",
+    "analysis": "Manual removal of the placenta (end of treatment)",
     "study_count": 7,
     "total_patients": 841,
     "ricci_stability": 0.806,
@@ -4651,6 +5061,7 @@
   },
   {
     "review": "CD016148_data",
+    "analysis": "2nd degree tears",
     "study_count": 14,
     "total_patients": 9720,
     "ricci_stability": 0.848,
@@ -4661,6 +5072,7 @@
   },
   {
     "review": "CD016211_data",
+    "analysis": "Maternal sepsis",
     "study_count": 4,
     "total_patients": 42430,
     "ricci_stability": 0.745,
@@ -4671,6 +5083,7 @@
   },
   {
     "review": "CD016220_pub2_data",
+    "analysis": "Smoking cessation at longest follow-up",
     "study_count": 3,
     "total_patients": 97,
     "ricci_stability": 0.768,
@@ -4681,6 +5094,7 @@
   },
   {
     "review": "CD016274_data",
+    "analysis": "Chronic lung disease (CLD/BPD) 36 weeks' postmenstrual age, defined as need for oxygen or respiratory support",
     "study_count": 8,
     "total_patients": 619,
     "ricci_stability": 0.855,
@@ -4691,6 +5105,7 @@
   },
   {
     "review": "CD016278_data",
+    "analysis": "Estimated blood loss \u2265 1000ml",
     "study_count": 4,
     "total_patients": 13042,
     "ricci_stability": 0.744,
@@ -4701,6 +5116,7 @@
   },
   {
     "review": "CD016347_data",
+    "analysis": "New HIV infections",
     "study_count": 6,
     "total_patients": 17271,
     "ricci_stability": 0.718,

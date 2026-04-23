@@ -1,3 +1,5 @@
+<!-- sentinel:skip-file — hardcoded paths are fixture/registry/audit-narrative data for this repo's research workflow, not portable application configuration. Same pattern as push_all_repos.py and E156 workbook files. -->
+
 # Meta-Paradigm Shift: Re-imagining Evidence Synthesis
 
 Re-imagining meta-analysis from scratch using the Pairwise70 dataset, explicitly discarding traditional methods like statistical pooling, heterogeneity metrics ($I^2/\tau^2$), publication bias tests, and meta-regression.
@@ -22,5 +24,10 @@ This project integrates covariates from:
 
 ## Verification
 ```bash
+python -m pytest -q
+python src/main.py
+python src/stress_test.py
+python src/comparator.py
+python src/update_dashboard.py
 python src/truth_cert.py
 ```
