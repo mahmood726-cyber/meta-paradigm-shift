@@ -22,6 +22,14 @@ This project integrates covariates from:
 - **TruthCert**: Managed via `src/truth_cert.py`
 - **Dashboard**: Interactive HTML served at [mahmood726-cyber.github.io/meta-paradigm-shift/](https://mahmood726-cyber.github.io/meta-paradigm-shift/)
 
+## Installation
+```bash
+pip install -r requirements.txt
+# Optional: the headless dashboard check (src/check_dashboard.py) also needs a browser
+pip install pytest playwright
+playwright install chromium
+```
+
 ## Verification
 ```bash
 python -m pytest -q

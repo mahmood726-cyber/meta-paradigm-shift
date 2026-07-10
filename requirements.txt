@@ -1,0 +1,14 @@
+# Core runtime dependencies for the Meta-Paradigm Shift pipeline.
+# Lower bounds reflect the versions validated locally; pin exactly for a
+# reproducible environment if needed.
+numpy>=2.0
+pandas>=2.0
+# Parquet reader for the IHME SDI anchor in src/truth_cert.py.
+pyarrow>=15.0
+
+# --- Optional / dev extras --------------------------------------------------
+# Test suite:
+#   pytest>=8.0
+# Headless dashboard check (src/check_dashboard.py) additionally needs the
+# browser binary:  playwright install chromium
+#   playwright>=1.40
